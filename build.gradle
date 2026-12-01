@@ -619,3 +619,54 @@ tasks.named('jar', Jar) {
 tasks.withType(JavaCompile).configureEach {
     options.encoding = 'UTF-8'
 }
+
+
+// Opt-in packaging of NeoOrigins 2.2.44 maintenance deltas.
+// Keep the default historical build reproducible until maintenance is promoted.
+def maintenance2244 = (project.findProperty('maintenance_2244') ?: 'false').toBoolean()
+def maintenanceTarget = minecraft_version.toString().startsWith('26.1') ? '26.1' : minecraft_version.toString()
+if (maintenance2244) {
+    def maintenanceDir = file('maintenance/2.2.44/' + maintenanceTarget)
+    tasks.named('processResources', ProcessResources) {
+        inputs.dir maintenanceDir
+        doLast {
+            def parser = new groovy.json.JsonSlurper()
+            def spec = parser.parse(new File(maintenanceDir, 'packaging.json'))
+            def assets = new File(destinationDir, 'resourcepacks/fallback_localizations/assets')
+            def replacements = [:]
+            new File(maintenanceDir, 'lang').eachFileMatch(~/.*[.]json/) { f ->
+                def locale = f.name[0..-6]
+                def data = parser.parse(f)
+                def official = (spec.official_delta_keys[locale] ?: []) as Set
+                if (!spec.source.keySet().containsAll(data.keySet()) || data.keySet().any { official.contains(it) }) {
+                    throw new GradleException('Invalid maintenance locale: ' + locale)
+                }
+                replacements[locale] = data
+            }
+            def removed = spec.removed as Set
+            def changed = spec.changed as Set
+            assets.eachDir { ns ->
+                if (!ns.name.startsWith('neoorigins')) return
+                def lang = new File(ns, 'lang')
+                if (!lang.isDirectory()) return
+                lang.eachFileMatch(~/.*[.]json/) { f ->
+                    def locale = f.name[0..-6]
+                    def data = parser.parse(f)
+                    def replaced = replacements[locale]?.keySet() ?: []
+                    def official = spec.official_delta_keys[locale] ?: []
+                    def keys = data.keySet().findAll { removed.contains(it) || changed.contains(it) || replaced.contains(it) || official.contains(it) }
+                    if (!keys.isEmpty()) {
+                        keys.each { data.remove(it) }
+                        f.setText(groovy.json.JsonOutput.prettyPrint(groovy.json.JsonOutput.toJson(data)) + '\n', 'UTF-8')
+                    }
+                }
+            }
+            def output = new File(assets, 'neoorigins_2244/lang')
+            output.mkdirs()
+            replacements.each { locale, data ->
+                new File(output, locale + '.json').setText(groovy.json.JsonOutput.prettyPrint(groovy.json.JsonOutput.toJson(data)) + '\n', 'UTF-8')
+            }
+            logger.lifecycle('Packaged 2.2.44 maintenance deltas for ' + maintenanceTarget + ': ' + replacements.size() + ' locales')
+        }
+    }
+}

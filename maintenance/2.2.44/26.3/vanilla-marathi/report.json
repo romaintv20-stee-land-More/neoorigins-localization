@@ -1,0 +1,19 @@
+{
+  "client_sha1": "e877b6a07acd633fb3bb475002175cec036e7b87",
+  "complete": true,
+  "minecraft": "26.3",
+  "new_keys": 8559,
+  "old_keys": 8123,
+  "pending": 492,
+  "publication_ready": false,
+  "removed": 0,
+  "resolved": 492,
+  "resource_pack": {
+    "data_major": 121,
+    "data_minor": 0,
+    "resource_major": 97,
+    "resource_minor": 1
+  },
+  "retained": 8067,
+  "still_pending": 0
+}

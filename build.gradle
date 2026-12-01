@@ -14,7 +14,7 @@ base {
 def targetJavaVersion = (project.findProperty('java_version') ?: '21') as int
 def targetResourcePackFormat = project.property('resource_pack_format').toString()
 def sourceVariant = project.findProperty('source_variant') ?: 'mc1_21_1'
-def minecraftMarathiTarget = (sourceVariant == 'mc1_21_1') ? '1.21.1' : (project.property('minecraft_version').toString() == '26.2' ? '26.2' : '26.1.2')
+def minecraftMarathiTarget = (sourceVariant == 'mc1_21_1') ? '1.21.1' : (project.property('minecraft_version').toString() == '26.3' ? '26.3' : (project.property('minecraft_version').toString() == '26.2' ? '26.2' : '26.1.2'))
 def includeAddonTranslations = (project.findProperty('include_addon_translations') ?: 'true').toBoolean()
 def legacyExpanded = project.findProperty('include_121_expanded_translations')
 def include121BatchTranslations = (sourceVariant == 'mc1_21_1') && (project.findProperty('include_121_batch_translations') ?: legacyExpanded ?: 'true').toBoolean()
@@ -632,6 +632,13 @@ if (maintenance2244) {
         doLast {
             def parser = new groovy.json.JsonSlurper()
             def spec = parser.parse(new File(maintenanceDir, 'packaging.json'))
+            if (maintenanceTarget == '26.3') {
+                def packFile = new File(destinationDir, 'resourcepacks/fallback_localizations/pack.mcmeta')
+                def meta = parser.parse(packFile)
+                meta.pack.min_format = [97, 1]
+                meta.pack.max_format = [97, 1]
+                packFile.setText(groovy.json.JsonOutput.prettyPrint(groovy.json.JsonOutput.toJson(meta)) + '\n', 'UTF-8')
+            }
             def assets = new File(destinationDir, 'resourcepacks/fallback_localizations/assets')
             def replacements = [:]
             new File(maintenanceDir, 'lang').eachFileMatch(~/.*[.]json/) { f ->

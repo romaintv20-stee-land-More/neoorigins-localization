@@ -1,0 +1,2224 @@
+{
+  "upstream_version": "2.2.44",
+  "targets": {
+    "1.21.1": {
+      "english_old": 2532,
+      "english_new": 2767,
+      "added": {
+        "biome.neoorigins.personal_space": "Personal Space",
+        "gui.neoorigins.editor.bar_sizes_header": "Resource Bar Sizes",
+        "gui.neoorigins.info.other_powers": "Other Powers",
+        "gui.neoorigins.info.other_powers.description": "Powers that don't come from your origins, such as ones granted by a command, the server or another mod.",
+        "message.neoorigins.build_protected": "You can't build here",
+        "neoorigins.classic_mode.hidden_class": "Your class, %s, is not part of classic mode. Reset it to choose a classic class: use an Orb of Class, or ask an admin to run %s.",
+        "neoorigins.classic_mode.hidden_origin": "Your origin, %s, is not part of classic mode. Reset it to choose a classic origin: use an Orb of Origin, or ask an admin to run %s.",
+        "neoorigins.configuration.air_mage_apex_speed": "Air Mage Apex Speed",
+        "neoorigins.configuration.air_mage_zephyr": "Air Mage Zephyr",
+        "neoorigins.configuration.armor_items": "Armor items",
+        "neoorigins.configuration.avian_apex_speed": "Avian Apex Speed",
+        "neoorigins.configuration.bonus_armor_toughness": "Bonus armor toughness",
+        "neoorigins.configuration.bonus_attack_damage": "Bonus attack damage",
+        "neoorigins.configuration.bonus_mining_speed": "Bonus mining speed",
+        "neoorigins.configuration.class_farmer": "Farmer",
+        "neoorigins.configuration.class_rancher": "Rancher",
+        "neoorigins.configuration.class_titan_heavy_steps": "Class Titan Heavy Steps",
+        "neoorigins.configuration.classic_mode": "Classic mode",
+        "neoorigins.configuration.draconic_apex_speed": "Draconic Apex Speed",
+        "neoorigins.configuration.durability_multiplier": "Durability multiplier",
+        "neoorigins.configuration.elytrian_ascended_speed": "Elytrian Ascended Speed",
+        "neoorigins.configuration.enderite_ascended_speed": "Enderite Ascended Speed",
+        "neoorigins.configuration.excluded_items": "Excluded items",
+        "neoorigins.configuration.feline_apex_speed": "Feline Apex Speed",
+        "neoorigins.configuration.gorgon_apex_speed": "Gorgon Apex Speed",
+        "neoorigins.configuration.hide_folded_wings": "Hide folded wings",
+        "neoorigins.configuration.hiveling_ascended_speed": "Hiveling Ascended Speed",
+        "neoorigins.configuration.human_ascended_speed": "Human Ascended Speed",
+        "neoorigins.configuration.inchling_ascended_speed": "Inchling Ascended Speed",
+        "neoorigins.configuration.monster_tamer_apex_speed": "Monster Tamer Apex Speed",
+        "neoorigins.configuration.phantom_ascended_speed": "Phantom Ascended Speed",
+        "neoorigins.configuration.respect_build_protection": "Respect build protection",
+        "neoorigins.configuration.show_resource_labels": "Show resource bar names",
+        "neoorigins.configuration.show_resource_values": "Show resource bar values",
+        "neoorigins.configuration.stamina_change": "Stamina change",
+        "neoorigins.configuration.strider_ascended_speed": "Strider Ascended Speed",
+        "neoorigins.configuration.sylvan_apex_speed": "Sylvan Apex Speed",
+        "neoorigins.configuration.tiny_ascended_speed": "Tiny Ascended Speed",
+        "neoorigins.configuration.tool_items": "Tool items",
+        "neoorigins.configuration.umbral_apex_speed": "Umbral Apex Speed",
+        "neoorigins.configuration.upgrade_announcements": "Upgrade announcements",
+        "neoorigins.configuration.upgrade_announcements.mode": "Announcement audience",
+        "neoorigins.configuration.upkeep_interval": "Upkeep interval (ticks)",
+        "neoorigins.configuration.vampire_evolved_speed": "Vampire Evolved Speed",
+        "neoorigins.configuration.verdant_ascended_speed": "Verdant Ascended Speed",
+        "neoorigins.configuration.weapon_items": "Weapon items",
+        "neoorigins.configuration.wings": "Wings",
+        "neoorigins.configuration.world_protection": "World protection",
+        "origins.neoorigins.class_farmer.description": "Farmers have been known to provide everyone with food for as long as anyone can remember.",
+        "origins.neoorigins.class_farmer.name": "Farmer",
+        "origins.neoorigins.class_rancher.description": "Making the most of animals, Ranchers are able to gather many useful resources.",
+        "origins.neoorigins.class_rancher.name": "Rancher",
+        "origins.neoorigins.classic.arachnid.description": "Their climbing abilities and the ability to trap their foes in spiderweb make the Arachnid perfect hunters.",
+        "origins.neoorigins.classic.arachnid.name": "Arachnid",
+        "origins.neoorigins.classic.avian.description": "The Avian race has lost their ability to fly a long time ago. Now these peaceful creatures can be seen gliding from one place to another.",
+        "origins.neoorigins.classic.avian.name": "Avian",
+        "origins.neoorigins.classic.blazeling.description": "Late descendants of the Blaze, the Blazeborn are naturally immune to the perils of the Nether.",
+        "origins.neoorigins.classic.blazeling.name": "Blazeborn",
+        "origins.neoorigins.classic.class_archer.description": "One shot, one kill.",
+        "origins.neoorigins.classic.class_archer.name": "Archer",
+        "origins.neoorigins.classic.class_beastmaster.description": "Beastmasters are solitary people who prefer the company of animals.",
+        "origins.neoorigins.classic.class_beastmaster.name": "Beastmaster",
+        "origins.neoorigins.classic.class_blacksmith.description": "Valued friends of anyone, Blacksmiths are able to create better tools, weapons and armor.",
+        "origins.neoorigins.classic.class_blacksmith.name": "Blacksmith",
+        "origins.neoorigins.classic.class_cleric.description": "They have learned how to channel the magic present in the world and use that to their advantage.",
+        "origins.neoorigins.classic.class_cleric.name": "Cleric",
+        "origins.neoorigins.classic.class_cook.description": "There is no one better to prepare your food than a Cook.",
+        "origins.neoorigins.classic.class_cook.name": "Cook",
+        "origins.neoorigins.classic.class_explorer.description": "Explorers find their way through the most difficult terrain easily and discover hidden landmarks.",
+        "origins.neoorigins.classic.class_explorer.name": "Explorer",
+        "origins.neoorigins.classic.class_lumberjack.description": "Trees should watch out when Lumberjacks are around.",
+        "origins.neoorigins.classic.class_lumberjack.name": "Lumberjack",
+        "origins.neoorigins.classic.class_merchant.description": "Always looking for an additional emerald, Merchants are proficient traders.",
+        "origins.neoorigins.classic.class_merchant.name": "Merchant",
+        "origins.neoorigins.classic.class_miner.description": "Miners are the most proficient at digging up the earth's treasures.",
+        "origins.neoorigins.classic.class_miner.name": "Miner",
+        "origins.neoorigins.classic.class_nitwit.description": "Nitwits aren't really good at anything.",
+        "origins.neoorigins.classic.class_nitwit.name": "Nitwit",
+        "origins.neoorigins.classic.class_rogue.description": "Usually known to be thieves and robbers, rogues are proficient in ambushes and stealth attacks.",
+        "origins.neoorigins.classic.class_rogue.name": "Rogue",
+        "origins.neoorigins.classic.class_warrior.description": "These honorable fighters favor the sword and shield to take down their foes.",
+        "origins.neoorigins.classic.class_warrior.name": "Warrior",
+        "origins.neoorigins.classic.elytrian.description": "Often flying around in the winds, Elytrians are uncomfortable when they don't have enough space above their head.",
+        "origins.neoorigins.classic.elytrian.name": "Elytrian",
+        "origins.neoorigins.classic.enderian.description": "Born as children of the Ender Dragon, Enderians are capable of teleporting but are vulnerable to water.",
+        "origins.neoorigins.classic.enderian.name": "Enderian",
+        "origins.neoorigins.classic.feline.description": "With their cat-like appearance, the Feline scare creepers away. With the dexterity of cats, they always land safely on their feet.",
+        "origins.neoorigins.classic.feline.name": "Feline",
+        "origins.neoorigins.classic.human.description": "A regular human. Your ordinary Minecraft experience awaits.",
+        "origins.neoorigins.classic.human.name": "Human",
+        "origins.neoorigins.classic.merling.description": "These natural inhabitants of the ocean are not used to being out of the water for too long.",
+        "origins.neoorigins.classic.merling.name": "Merling",
+        "origins.neoorigins.classic.phantom.description": "As half-human and half-phantom beings, these creatures can switch between a Phantom and a normal form.",
+        "origins.neoorigins.classic.phantom.name": "Phantom",
+        "origins.neoorigins.classic.shulk.description": "Related to Shulkers, the bodies of the Shulk are outfitted with a protective shell-like skin.",
+        "origins.neoorigins.classic.shulk.name": "Shulk",
+        "power.neoorigins.classic_arachnid_carnivore.description": "Your diet is restricted to meat, you can't eat vegetables.",
+        "power.neoorigins.classic_arachnid_carnivore.name": "Carnivore",
+        "power.neoorigins.classic_arachnid_climbing.description": "You are able to climb up any kind of wall, not just ladders. Press your ability key to turn climbing on or off.",
+        "power.neoorigins.classic_arachnid_climbing.name": "Climbing",
+        "power.neoorigins.classic_arachnid_climbing_toggle.description": "Whether climbing is on.",
+        "power.neoorigins.classic_arachnid_climbing_toggle.name": "Climbing Toggle",
+        "power.neoorigins.classic_arachnid_master_of_webs.description": "You navigate cobweb perfectly, and are able to climb in them. When you hit an enemy in melee, they get stuck in cobweb for a while. Non-arthropods stuck in cobweb will be sensed by you. You are able to craft cobweb from string.",
+        "power.neoorigins.classic_arachnid_master_of_webs.name": "Master of Webs",
+        "power.neoorigins.classic_arachnid_wall_climbing.description": "Climb walls while climbing is on.",
+        "power.neoorigins.classic_arachnid_wall_climbing.name": "Wall Climbing",
+        "power.neoorigins.classic_arachnid_web_climbing.description": "Climb inside cobweb while climbing is on.",
+        "power.neoorigins.classic_arachnid_web_climbing.name": "Web Climbing",
+        "power.neoorigins.classic_arachnid_web_sense.description": "Non-arthropods stuck in cobweb glow for you.",
+        "power.neoorigins.classic_arachnid_web_sense.name": "Web Sense",
+        "power.neoorigins.classic_arachnid_webbing.description": "When you hit an enemy in melee, they get stuck in cobweb. Six second cooldown.",
+        "power.neoorigins.classic_arachnid_webbing.name": "Webbing",
+        "power.neoorigins.classic_archer_agility.description": "You can move quicker than others while drawing your bow.",
+        "power.neoorigins.classic_archer_agility.name": "Agility",
+        "power.neoorigins.classic_avian_featherweight.description": "You fall as gently to the ground as a feather would, unless you sneak.",
+        "power.neoorigins.classic_avian_featherweight.name": "Featherweight",
+        "power.neoorigins.classic_avian_fresh_air.description": "When sleeping, your bed needs to be at an altitude of at least 86 blocks, so you can breathe fresh air.",
+        "power.neoorigins.classic_avian_fresh_air.name": "Fresh Air",
+        "power.neoorigins.classic_avian_lay_eggs.description": "Whenever you wake up in the morning, you will lay an egg.",
+        "power.neoorigins.classic_avian_lay_eggs.name": "Oviparous",
+        "power.neoorigins.classic_avian_like_air.description": "Modifiers to your walking speed also apply while you're airborne.",
+        "power.neoorigins.classic_avian_like_air.name": "Like Air",
+        "power.neoorigins.classic_avian_tailwind.description": "You are a little bit quicker on foot than others.",
+        "power.neoorigins.classic_avian_tailwind.name": "Tailwind",
+        "power.neoorigins.classic_avian_vegetarian.description": "You can't digest any meat.",
+        "power.neoorigins.classic_avian_vegetarian.name": "Vegetarian",
+        "power.neoorigins.classic_beastmaster_fauna_friends.description": "Animals you tame permanently gain +2 hearts of max health and extra movement speed.",
+        "power.neoorigins.classic_beastmaster_fauna_friends.name": "Fauna Friends",
+        "power.neoorigins.classic_blazeling_burning_wrath.description": "When on fire, you deal additional damage with your attacks.",
+        "power.neoorigins.classic_blazeling_burning_wrath.name": "Burning Wrath",
+        "power.neoorigins.classic_blazeling_flame_particles.description": "Particles drift off your body.",
+        "power.neoorigins.classic_blazeling_flame_particles.name": "Flame Particles",
+        "power.neoorigins.classic_blazeling_hotblooded.description": "Due to your hot body, venoms burn up, making you immune to poison and hunger status effects.",
+        "power.neoorigins.classic_blazeling_hotblooded.name": "Hotblooded",
+        "power.neoorigins.classic_blazeling_nether_inhabitant.description": "Your natural spawn will be in the Nether.",
+        "power.neoorigins.classic_blazeling_nether_inhabitant.name": "Nether Inhabitant",
+        "power.neoorigins.classic_blazeling_snowball_damage.description": "Snowballs hurt you.",
+        "power.neoorigins.classic_blazeling_snowball_damage.name": "Snowball Weakness",
+        "power.neoorigins.classic_damage_from_potions.description": "Drinking a potion hurts you.",
+        "power.neoorigins.classic_damage_from_potions.name": "Potion Sickness",
+        "power.neoorigins.classic_elytrian_aerial_combatant.description": "You deal substantially more damage while in Elytra flight.",
+        "power.neoorigins.classic_elytrian_aerial_combatant.name": "Aerial Combatant",
+        "power.neoorigins.classic_elytrian_brittle_bones.description": "You take more damage from falling and flying into blocks.",
+        "power.neoorigins.classic_elytrian_brittle_bones.name": "Brittle Bones",
+        "power.neoorigins.classic_elytrian_claustrophobia.description": "Being somewhere with a low ceiling will weaken you and make you slower.",
+        "power.neoorigins.classic_elytrian_claustrophobia.name": "Claustrophobia",
+        "power.neoorigins.classic_elytrian_gift_of_the_winds.description": "Every 30 seconds, you are able to launch about 20 blocks up into the air.",
+        "power.neoorigins.classic_elytrian_gift_of_the_winds.name": "Gift of the Winds",
+        "power.neoorigins.classic_elytrian_need_for_mobility.description": "You can not wear any heavy armor (armor with protection values higher than chainmail).",
+        "power.neoorigins.classic_elytrian_need_for_mobility.name": "Need for Mobility",
+        "power.neoorigins.classic_enderian_ender_particles.description": "Particles drift off your body.",
+        "power.neoorigins.classic_enderian_ender_particles.name": "Ender Particles",
+        "power.neoorigins.classic_enderian_gourd_blindness.description": "Anyone wearing a carved pumpkin is invisible to you.",
+        "power.neoorigins.classic_enderian_gourd_blindness.name": "Gourd Blindness",
+        "power.neoorigins.classic_enderian_scared_of_gourds.description": "You are afraid of pumpkins. For a good reason. You can't eat pumpkin pie, and you can't see anyone wearing a carved pumpkin.",
+        "power.neoorigins.classic_enderian_scared_of_gourds.name": "Scared of Gourds",
+        "power.neoorigins.classic_enderian_slender_body.description": "You can reach blocks and entities further away.",
+        "power.neoorigins.classic_enderian_slender_body.name": "Slender Body",
+        "power.neoorigins.classic_enderian_slender_reach.description": "You can reach entities further away.",
+        "power.neoorigins.classic_enderian_slender_reach.name": "Slender Reach",
+        "power.neoorigins.classic_enderian_teleportation.description": "Whenever you want, you may throw an ender pearl which deals no damage, allowing you to teleport.",
+        "power.neoorigins.classic_enderian_teleportation.name": "Teleportation",
+        "power.neoorigins.classic_explorer_fit.description": "Sprinting doesn't cause you to exhaust.",
+        "power.neoorigins.classic_explorer_fit.name": "Fit",
+        "power.neoorigins.classic_farmer_bountiful_harvest.description": "Breaking a fully grown crop or a naturally grown log drops its loot one extra time.",
+        "power.neoorigins.classic_farmer_bountiful_harvest.name": "Bountiful Harvest",
+        "power.neoorigins.classic_feline_catlike_appearance.description": "Creepers are scared of you and will only explode if you attack them first.",
+        "power.neoorigins.classic_feline_catlike_appearance.name": "Catlike Appearance",
+        "power.neoorigins.classic_feline_nine_lives.description": "You have 1 less heart of health than humans.",
+        "power.neoorigins.classic_feline_nine_lives.name": "Nine Lives",
+        "power.neoorigins.classic_feline_nocturnal.description": "You can slightly see in the dark when not in water. Toggle with the Night Vision key (default K).",
+        "power.neoorigins.classic_feline_nocturnal.name": "Nocturnal",
+        "power.neoorigins.classic_feline_strong_ankles.description": "You are able to jump higher by jumping while sprinting.",
+        "power.neoorigins.classic_feline_strong_ankles.name": "Strong Ankles",
+        "power.neoorigins.classic_feline_velvet_paws.description": "Your footsteps don't cause any vibrations which could otherwise be picked up by nearby lifeforms.",
+        "power.neoorigins.classic_feline_velvet_paws.name": "Velvet Paws",
+        "power.neoorigins.classic_feline_weak_arms.description": "When not under the effect of a strength potion, you can only mine natural stone if there are at most 2 other natural stone blocks adjacent to it.",
+        "power.neoorigins.classic_feline_weak_arms.name": "Weak Arms",
+        "power.neoorigins.classic_fragile.description": "You have 3 less hearts of health than humans.",
+        "power.neoorigins.classic_fragile.name": "Fragile",
+        "power.neoorigins.classic_merling_air_from_potions.description": "Drinking a potion restores some air.",
+        "power.neoorigins.classic_merling_air_from_potions.name": "Refreshing Drink",
+        "power.neoorigins.classic_merling_aquatic.description": "You count as an aquatic creature, so Impaling hurts you more.",
+        "power.neoorigins.classic_merling_aquatic.name": "Aquatic",
+        "power.neoorigins.classic_merling_conduit_power_on_land.description": "An active conduit gives you Conduit Power on land too, not only in water or rain.",
+        "power.neoorigins.classic_merling_conduit_power_on_land.name": "Conduit Power on Land",
+        "power.neoorigins.classic_merling_fins.description": "Your underwater speed is increased.",
+        "power.neoorigins.classic_merling_fins.name": "Fins",
+        "power.neoorigins.classic_merling_like_water.description": "When underwater, you do not sink to the ground unless you want to.",
+        "power.neoorigins.classic_merling_like_water.name": "Like Water",
+        "power.neoorigins.classic_merling_wet_eyes.description": "Your vision underwater is perfect.",
+        "power.neoorigins.classic_merling_wet_eyes.name": "Wet Eyes",
+        "power.neoorigins.classic_miner_experienced_excavator.description": "Breaking blocks doesn't cause you to exhaust.",
+        "power.neoorigins.classic_miner_experienced_excavator.name": "Experienced Excavator",
+        "power.neoorigins.classic_miner_mining_expert.description": "You mine material quicker than others with your pickaxe.",
+        "power.neoorigins.classic_miner_mining_expert.name": "Mining Expert",
+        "power.neoorigins.classic_phantom_fast_metabolism.description": "Being phantomized causes you to become hungry.",
+        "power.neoorigins.classic_phantom_fast_metabolism.name": "Fast Metabolism",
+        "power.neoorigins.classic_phantom_form_hunger_gate.description": "Phantom form ends when you are too hungry to sprint.",
+        "power.neoorigins.classic_phantom_form_hunger_gate.name": "Phantom Form Hunger",
+        "power.neoorigins.classic_phantom_form_state.description": "Whether you are phantomized.",
+        "power.neoorigins.classic_phantom_form_state.name": "Phantom Form State",
+        "power.neoorigins.classic_phantom_invisibility.description": "While phantomized, you are invisible.",
+        "power.neoorigins.classic_phantom_invisibility.name": "Invisibility",
+        "power.neoorigins.classic_phantom_phantom_form.description": "You can switch between human and phantom form at will, but only while you are saturated enough to sprint.",
+        "power.neoorigins.classic_phantom_phantom_form.name": "Phantom Form",
+        "power.neoorigins.classic_phantom_phasing.description": "While phantomized, you can walk through solid material, except Obsidian.",
+        "power.neoorigins.classic_phantom_phasing.name": "Phasing",
+        "power.neoorigins.classic_phantom_photoallergic.description": "You begin to burn in daylight if you are not invisible.",
+        "power.neoorigins.classic_phantom_photoallergic.name": "Photoallergic",
+        "power.neoorigins.classic_phantom_translucent.description": "Your skin is translucent.",
+        "power.neoorigins.classic_phantom_translucent.name": "Translucent",
+        "power.neoorigins.classic_rancher_scavenging.description": "Animals you kill drop twice the material.",
+        "power.neoorigins.classic_rancher_scavenging.name": "Scavenging",
+        "power.neoorigins.classic_rancher_twin_births.description": "Animals you breed always produce two babies.",
+        "power.neoorigins.classic_rancher_twin_births.name": "Twin Births",
+        "power.neoorigins.classic_rogue_stealth_descriptor.description": "Sneak for 10 seconds to turn invisible. You stay invisible while sneaking and for 2 seconds after you stand up.",
+        "power.neoorigins.classic_rogue_stealth_descriptor.name": "Vanish",
+        "power.neoorigins.classic_shulk_hoarder.description": "You have access to an additional 9 slots of inventory, which keep the items on death.",
+        "power.neoorigins.classic_shulk_hoarder.name": "Hoarder",
+        "power.neoorigins.classic_shulk_large_appetite.description": "You exhaust much quicker than others, thus requiring you to eat more.",
+        "power.neoorigins.classic_shulk_large_appetite.name": "Large Appetite",
+        "power.neoorigins.classic_shulk_strong_arms.description": "You are strong enough to break natural stones without using a pickaxe.",
+        "power.neoorigins.classic_shulk_strong_arms.name": "Strong Arms",
+        "power.neoorigins.classic_shulk_sturdy_skin.description": "Even without wearing armor, your skin provides natural protection.",
+        "power.neoorigins.classic_shulk_sturdy_skin.name": "Sturdy Skin",
+        "power.neoorigins.classic_shulk_unwieldy.description": "The way your hands are formed provide no way of holding a shield upright.",
+        "power.neoorigins.classic_shulk_unwieldy.name": "Unwieldy",
+        "power.neoorigins.classic_warrior_shield_wield.description": "You are slowed down less when protecting yourself with a shield.",
+        "power.neoorigins.classic_warrior_shield_wield.name": "Shield Wield",
+        "power.neoorigins.classic_water_vulnerability.description": "You receive damage over time while in contact with water.",
+        "power.neoorigins.classic_water_vulnerability.name": "Hydrophobia",
+        "power.neoorigins.personal_dimension.not_enough_xp": "You need %s experience levels to enter your personal space.",
+        "power.neoorigins.personal_dimension.unavailable": "The personal space dimension is not loaded on this server.",
+        "power.neoorigins.summon_minion.no_resource": "Not enough power to summon!"
+      },
+      "changed": {
+        "origins.neoorigins.class_cook.description": [
+          "A culinary expert whose crafted food is more nourishing and who gains bonus XP from smoking.",
+          "A culinary expert whose crafted and cooked food is more nourishing."
+        ],
+        "power.neoorigins.abyssal_summon_guardian.description": [
+          "Summons a guardian to fight for you. Max 2 at once. Costs 5 essence. 20-second cooldown. You take 1 damage if it dies in combat.",
+          "Summons a guardian to fight for you. Max 2 at once. 20-second cooldown. You take 1 damage if it dies in combat."
+        ],
+        "power.neoorigins.air_mage_whirlwind.description": [
+          "Hurl an air bolt that spawns a tornado on impact — pulls, lifts, and spins nearby entities for four seconds. Costs 4 mana.",
+          "Hurl an air bolt that spawns a tornado on impact: it pulls, lifts, and spins nearby entities for four seconds. Costs 40 mana."
+        ],
+        "power.neoorigins.arachnid_cobweb_projectile.description": [
+          "Throws a cobweb that places itself on impact, tangling anything it lands on. Costs 2 energy.",
+          "Throws a cobweb that places itself on impact, tangling anything it lands on. Costs 20 energy."
+        ],
+        "power.neoorigins.avian_keen_sight.description": [
+          "Sharpened eyes — see a little better in the dark.",
+          "Sharpened eyes — see a little better in the dark. Toggle with the Night Vision key (default K)."
+        ],
+        "power.neoorigins.blazeling_firebolt.description": [
+          "Hurl a small fireball in the direction you're looking. Costs 2 energy. 4-second cooldown.",
+          "Hurl a small fireball in the direction you're looking. Costs 20 energy. 4-second cooldown."
+        ],
+        "power.neoorigins.cinderborn_fireball.description": [
+          "Hurls a burst of 4 small fireballs in the direction you're looking. Costs 3 stamina. 5-second cooldown.",
+          "Hurls a burst of 4 small fireballs in the direction you're looking. Costs 30 stamina. 5-second cooldown."
+        ],
+        "power.neoorigins.class_archer_hawk_eye.description": [
+          "Sees more clearly in low light — the hunter's gift.",
+          "Sees more clearly in low light — the hunter's gift. Toggle with the Night Vision key (default K)."
+        ],
+        "power.neoorigins.class_beastmaster_diffusal.description": [
+          "Potion effects you receive are shared with nearby tamed animals.",
+          "Beneficial effects you receive are shared with your tamed animals within 16 blocks."
+        ],
+        "power.neoorigins.class_beastmaster_potions.description": [
+          "All potion effects last 50% longer.",
+          "Every effect on you lasts 50% longer, harmful ones included."
+        ],
+        "power.neoorigins.class_berserker_damage.description": [
+          "+3 attack damage with all weapons.",
+          "+3 melee attack damage."
+        ],
+        "power.neoorigins.class_berserker_reckless.description": [
+          "-2 natural armor — the rage forgets to guard.",
+          "-2 armor: the rage forgets to guard."
+        ],
+        "power.neoorigins.class_blacksmith_quality.description": [
+          "Equipment you craft is superior — tools mine faster, weapons hit harder, armor is tougher, and everything lasts longer.",
+          "Equipment you craft is superior: weapons gain +20% attack damage, each armor piece +1 armor toughness, tools +25% mining efficiency (boosts the Efficiency enchantment), and everything +10% durability."
+        ],
+        "power.neoorigins.class_blacksmith_repairs.description": [
+          "Anvil repairs cost less and restore more durability.",
+          "Anvil work costs half the experience levels (minimum 1)."
+        ],
+        "power.neoorigins.class_cleric_divine_sight.description": [
+          "Sees more clearly in low light — a gift from above.",
+          "Sees more clearly in low light — a gift from above. Toggle with the Night Vision key (default K)."
+        ],
+        "power.neoorigins.class_cleric_potions.description": [
+          "All potion effects last twice as long.",
+          "Every effect on you lasts twice as long, harmful ones included."
+        ],
+        "power.neoorigins.class_cook_food.description": [
+          "Food you craft provides bonus hunger and saturation.",
+          "Food you craft or take out of a furnace or smoker gives +1 hunger point and +0.5 saturation."
+        ],
+        "power.neoorigins.class_cook_seasoned_palate.description": [
+          "Potion effects on you last 25% longer.",
+          "Every effect on you lasts 25% longer, harmful ones included."
+        ],
+        "power.neoorigins.class_cook_smoker_xp.description": [
+          "Food cooked in a smoker or furnace receives extra nutrition.",
+          "Food you take out of a furnace or smoker gives an extra +2 hunger points and +0.5 saturation."
+        ],
+        "power.neoorigins.class_fisher_swim_speed.description": [
+          "+15% movement speed while in water.",
+          "+15% swim speed."
+        ],
+        "power.neoorigins.class_herbalist_green_thumb.description": [
+          "Bone meal applications grow an extra stage.",
+          "Each use of bone meal applies twice."
+        ],
+        "power.neoorigins.class_herbalist_harvest_bonus.description": [
+          "Crops yield 50% more when harvested.",
+          "Breaking a fully grown crop or a naturally grown log drops its loot one extra time."
+        ],
+        "power.neoorigins.class_herbalist_starting_seeds.description": [
+          "Spawn with wheat seeds to start your garden.",
+          "Start with a wheat seed to begin your garden."
+        ],
+        "power.neoorigins.class_mason_block_reach.description": [
+          "+1 block placement reach — a mason's arm knows where the wall ends.",
+          "+1 block reach for breaking, placing and using blocks: a mason's arm knows where the wall ends."
+        ],
+        "power.neoorigins.class_merchant_lucky_trader.description": [
+          "+1 Luck — good fortune finds a good haggler.",
+          "+1 Luck for better fishing catches, and trades cost about 10% less: at least 1 off anything costing 2 or more."
+        ],
+        "power.neoorigins.class_merchant_rare_loot.description": [
+          "Wandering traders offer you master-tier villager trades and a chance at rare treasure.",
+          "Each wandering trader you meet adds up to 3 Expert or Master villager trades for you, with a 25% chance of a rare treasure trade."
+        ],
+        "power.neoorigins.class_merchant_silver_tongue.description": [
+          "Potion effects on you last 15% longer — hospitality lingers.",
+          "Every effect on you lasts 15% longer, harmful ones included: hospitality lingers."
+        ],
+        "power.neoorigins.class_merchant_trades.description": [
+          "Villager trades never deplete for you.",
+          "Every 2 seconds, villagers within 8 blocks of you restock their trades, for anyone trading with them."
+        ],
+        "power.neoorigins.class_miner_deep_sense.description": [
+          "Sees more clearly in the dark — years underground sharpen the eyes.",
+          "Sees more clearly in the dark — years underground sharpen the eyes. Toggle with the Night Vision key (default K)."
+        ],
+        "power.neoorigins.class_miner_efficiency.description": [
+          "Uses 30% less hunger while mining and exploring.",
+          "Uses 30% less hunger from every source."
+        ],
+        "power.neoorigins.class_paladin_beacon_regen.description": [
+          "Slowly regenerates while within 8 blocks of a beacon.",
+          "Slowly regenerates while within 8 blocks of an active beacon."
+        ],
+        "power.neoorigins.class_rogue_sneaky.description": [
+          "Your nameplate is never visible through walls and mobs have a much harder time detecting you.",
+          "Mobs only notice you from within 30% of their usual range."
+        ],
+        "power.neoorigins.class_scout_trail_rations.description": [
+          "Spawn with a loaf of bread for the road.",
+          "Start with a loaf of bread for the road, given once when you pick this class."
+        ],
+        "power.neoorigins.class_warrior_battle_stance.description": [
+          "+2 natural armor — a fighter's poise turns lesser blows.",
+          "+2 armor: a fighter's poise turns lesser blows."
+        ],
+        "power.neoorigins.class_warrior_battle_stance.name": [
+          "Battle Stance",
+          "Battle-Hardened"
+        ],
+        "power.neoorigins.class_warrior_damage.description": [
+          "+1 attack damage with all weapons.",
+          "+1 melee attack damage."
+        ],
+        "power.neoorigins.darkness_mage_shadow_orb.description": [
+          "Place a shadow orb at your location that inflicts Darkness and Blindness on nearby enemies. Up to 3 orbs active at once. Costs 3 mana. 5-second cooldown.",
+          "Place a shadow orb at your location that inflicts Darkness and Blindness on nearby enemies. Up to 3 orbs active at once. 5-second cooldown."
+        ],
+        "power.neoorigins.darkness_mage_shadow_step.description": [
+          "Teleport to where you're looking, up to 24 blocks away. Costs 2 mana. 4-second cooldown.",
+          "Teleport to where you're looking, up to 24 blocks away. 4-second cooldown."
+        ],
+        "power.neoorigins.draconic_active_fireball.description": [
+          "Breathes a burst of 4 small fireballs in the direction you're looking. Costs 3 stamina. 4-second cooldown.",
+          "Breathes a burst of 4 small fireballs in the direction you're looking. Costs 30 stamina. 4-second cooldown."
+        ],
+        "power.neoorigins.earth_mage_ground_slam.description": [
+          "Slam the earth, dealing 6 damage and knocking back all nearby entities. Costs 3 mana. 6-second cooldown.",
+          "Slam the earth, dealing 6 damage and knocking back all nearby entities. 6-second cooldown."
+        ],
+        "power.neoorigins.enderian_teleport.description": [
+          "Teleport to where you're looking — up to 50 blocks. Costs 2 energy. 3-second cooldown.",
+          "Teleport to where you're looking — up to 50 blocks. 3-second cooldown."
+        ],
+        "power.neoorigins.enderite_phase.description": [
+          "Phases through solid walls. Costs 3 energy. 10-second cooldown.",
+          "Phases through solid walls. 10-second cooldown."
+        ],
+        "power.neoorigins.enderite_teleport.description": [
+          "Teleports up to 32 blocks in the direction you're looking. Costs 2 energy. 3-second cooldown.",
+          "Teleports up to 32 blocks in the direction you're looking. 3-second cooldown."
+        ],
+        "power.neoorigins.feline_active_launch.description": [
+          "Pounces you powerfully in the direction you're looking. Costs 2 energy. 4-second cooldown.",
+          "Pounces you powerfully in the direction you're looking. Costs 20 energy. 4-second cooldown."
+        ],
+        "power.neoorigins.fire_mage_fireball.description": [
+          "Hurl a volley of four small fireballs in the direction you're looking. Costs 3 mana. 4-second cooldown.",
+          "Hurl a volley of four small fireballs in the direction you're looking. Costs 30 mana. 4-second cooldown."
+        ],
+        "power.neoorigins.fire_mage_inferno_burst.description": [
+          "Release a burst of flame that damages all nearby enemies. Costs 3 mana. 8-second cooldown.",
+          "Release a burst of flame that damages all nearby enemies. Costs 30 mana. 8-second cooldown."
+        ],
+        "power.neoorigins.frostborn_freeze_aura.description": [
+          "Blasts nearby enemies with extreme slowness. Costs 2 stamina. 10-second cooldown.",
+          "Blasts nearby enemies with extreme slowness. Costs 20 stamina. 10-second cooldown."
+        ],
+        "power.neoorigins.golem_ground_slam.description": [
+          "Slam the earth with iron fists — 4 damage and Slowness II for 4 seconds to all nearby enemies in a 5-block radius. Costs 3 stamina. 7-second cooldown.",
+          "Slam the earth with iron fists — 4 damage and Slowness II for 4 seconds to all nearby enemies in a 5-block radius. Costs 30 stamina. 7-second cooldown."
+        ],
+        "power.neoorigins.gorgon_petrifying_gaze.description": [
+          "Freezes all nearby enemies with Slowness V. Costs 3 stamina. 15-second cooldown.",
+          "Freezes all nearby enemies with Slowness V. Costs 30 stamina. 15-second cooldown."
+        ],
+        "power.neoorigins.gravity_mage_repulse.description": [
+          "Release a gravitational shockwave that blasts all nearby entities away. Costs 3 mana. 4-second cooldown.",
+          "Release a gravitational shockwave that blasts all nearby entities away. Costs 30 mana. 4-second cooldown."
+        ],
+        "power.neoorigins.gravity_mage_well.description": [
+          "Fire a dark orb that collapses into a black hole on impact. Nearby entities are pulled toward its center and take damage for four seconds. Costs 4 mana. 20-second cooldown.",
+          "Fire a dark orb that collapses into a black hole on impact. Nearby entities are pulled toward its center and take damage for four seconds. Costs 40 mana. 20-second cooldown."
+        ],
+        "power.neoorigins.hiveling_sting.description": [
+          "Fires a venomous bolt at your target. Costs 1 energy. 6-second cooldown.",
+          "Fires a venomous bolt at your target. Costs 10 energy. 6-second cooldown."
+        ],
+        "power.neoorigins.kraken_ink_shot.description": [
+          "Fires a bolt of concentrated ink that heavily slows enemies in a 5-block radius. Costs 2 essence. 8-second cooldown.",
+          "Fires a bolt of concentrated ink that heavily slows enemies in a 5-block radius. Costs 20 essence. 8-second cooldown."
+        ],
+        "power.neoorigins.kraken_summon_guardian.description": [
+          "Summons a guardian to fight for you. Max 2 at once. Costs 5 essence. 20-second cooldown. You take 1 damage if it dies in combat.",
+          "Summons a guardian to fight for you. Max 2 at once. 20-second cooldown. You take 1 damage if it dies in combat."
+        ],
+        "power.neoorigins.kraken_tentacle_lash.description": [
+          "Fires a shadow bolt that blinds and slows all enemies in a 6-block radius. Costs 2 essence. 6-second cooldown.",
+          "Fires a shadow bolt that blinds and slows all enemies in a 6-block radius. Costs 20 essence. 6-second cooldown."
+        ],
+        "power.neoorigins.necromancer_summon_skeleton.description": [
+          "Summons a skeleton archer to fight for you. Max 3 at once. Costs 4 essence. 20-second cooldown. You take 1 damage if it dies in combat.",
+          "Summons a skeleton archer to fight for you. Max 3 at once. 20-second cooldown. You take 1 damage if it dies in combat."
+        ],
+        "power.neoorigins.necromancer_summon_wither.description": [
+          "Summons a wither skeleton to fight for you. Max 2 at once. Costs 6 essence. 30-second cooldown. You take 1 damage if it dies in combat.",
+          "Summons a wither skeleton to fight for you. Max 2 at once. 30-second cooldown. You take 1 damage if it dies in combat."
+        ],
+        "power.neoorigins.revenant_active_bolt.description": [
+          "Fires a bolt of withering energy that explodes into an area of harmful mist. Costs 1 energy. 4-second cooldown.",
+          "Fires a bolt of withering energy that explodes into an area of harmful mist. Costs 10 energy. 4-second cooldown."
+        ],
+        "power.neoorigins.sculkborn_darkness_aura.description": [
+          "Fires a sonic pulse that leaves a lingering field of Darkness in its wake. Costs 3 stamina. 15-second cooldown.",
+          "Fires a sonic pulse that leaves a lingering field of Darkness in its wake. Costs 30 stamina. 15-second cooldown."
+        ],
+        "power.neoorigins.sculkborn_sonic_bolt.description": [
+          "Fires a devastating sonic bolt that hits in a 7-block radius. Costs 2 stamina. 6-second cooldown.",
+          "Fires a devastating sonic bolt that hits in a 7-block radius. Costs 20 stamina. 6-second cooldown."
+        ],
+        "power.neoorigins.shulk_levitation_burst.description": [
+          "Active: release a burst of levitation shells — nearby enemies float upward for 3 seconds. Costs 2 stamina. 8-second cooldown.",
+          "Active: release a burst of levitation shells — nearby enemies float upward for 3 seconds. Costs 20 stamina. 8-second cooldown."
+        ],
+        "power.neoorigins.shulk_shell_retreat.description": [
+          "Active: vanish into your shell and reappear up to 12 blocks away. Costs 3 stamina. 10-second cooldown.",
+          "Active: vanish into your shell and reappear up to 12 blocks away. Costs 30 stamina. 10-second cooldown."
+        ],
+        "power.neoorigins.sporeling_spore_cloud.description": [
+          "Fires a spore projectile that erupts into a lingering cloud of poisonous spores. Costs 3 vitality. 12-second cooldown.",
+          "Fires a spore projectile that erupts into a lingering cloud of poisonous spores. Costs 30 vitality. 12-second cooldown."
+        ],
+        "power.neoorigins.strider_stampede.description": [
+          "Charge forward on thick legs. Costs 2 stamina. 4-second cooldown.",
+          "Charge forward on thick legs. Costs 20 stamina. 4-second cooldown."
+        ],
+        "power.neoorigins.sylvan_active_root.description": [
+          "Roots all nearby creatures in place with powerful Slowness VI for 4 seconds. Costs 2 vitality. 200-tick cooldown.",
+          "Roots all nearby creatures in place with powerful Slowness VI for 4 seconds. Costs 20 vitality. 200-tick cooldown."
+        ],
+        "power.neoorigins.tamer_tame_mob.description": [
+          "Look at a hostile mob and activate to bend it to your will. It will follow you and defend you. Max 4 tamed mobs. Costs 3 essence. 10-second cooldown.",
+          "Look at a hostile mob and activate to bend it to your will. It will follow you and defend you. Max 4 tamed mobs. Costs 30 essence. 10-second cooldown."
+        ],
+        "power.neoorigins.umbral_active_dash.description": [
+          "Bursts forward at high speed in the direction you're moving. Costs 2 energy. 60-tick cooldown.",
+          "Bursts forward at high speed in the direction you're moving. Costs 20 energy. 60-tick cooldown."
+        ],
+        "power.neoorigins.umbral_shadow_orb.description": [
+          "Place an invisible orb that plunges a 28-block radius into Darkness. Up to 4 orbs active at once; placing a new one removes the oldest. Costs 2 energy. 60-tick cooldown.",
+          "Place an invisible orb that plunges a 28-block radius into Darkness. Up to 4 orbs active at once; placing a new one removes the oldest. 60-tick cooldown."
+        ],
+        "power.neoorigins.verdant_harvest_bonus.description": [
+          "Breaking mature crops or logs yields one additional set of drops.",
+          "Breaking a fully grown crop or a naturally grown log yields one additional set of drops."
+        ],
+        "power.neoorigins.voidwalker_active_phase.description": [
+          "Phase through a solid wall in the direction you're looking. Costs 3 energy. 80-tick cooldown.",
+          "Phase through a solid wall in the direction you're looking. 80-tick cooldown."
+        ],
+        "power.neoorigins.voidwalker_active_teleport.description": [
+          "Blinks to where you are looking (up to 24 blocks). Costs 2 energy. 80-tick cooldown.",
+          "Blinks to where you are looking (up to 24 blocks). 80-tick cooldown."
+        ],
+        "power.neoorigins.warden_sonic_boom.description": [
+          "Fires a devastating sonic blast (8 magic damage + Slowness III in a 10-block area). Costs 4 stamina. 20-second cooldown.",
+          "Fires a devastating sonic blast (8 magic damage + Slowness III in a 10-block area). Costs 40 stamina. 20-second cooldown."
+        ],
+        "power.neoorigins.water_mage_healing_mist.description": [
+          "Release a healing wave that restores 6 HP to you and nearby players. Costs 3 mana. 10-second cooldown.",
+          "Release a healing wave that restores 6 HP to you and nearby players. Costs 30 mana. 10-second cooldown."
+        ]
+      },
+      "removed": {},
+      "official_locales": [
+        "de_de",
+        "en_us",
+        "es_es",
+        "fr_fr",
+        "it_it",
+        "ja_jp",
+        "ko_kr",
+        "pl_pl",
+        "pt_br",
+        "ru_ru",
+        "uk_ua",
+        "zh_cn"
+      ],
+      "jar_sha256": "5c45cb32953ad56b86e4ee455ca7dfd5739a4ded1a0dacbc622bfd3ce12e4c8c"
+    },
+    "26.1": {
+      "english_old": 2536,
+      "english_new": 2778,
+      "added": {
+        "biome.neoorigins.personal_space": "Personal Space",
+        "ftbquests.reward.neoorigins.loot_pool": "NeoOrigins: Grant Loot Pool",
+        "gui.neoorigins.editor.bar_sizes_header": "Resource Bar Sizes",
+        "gui.neoorigins.info.other_powers": "Other Powers",
+        "gui.neoorigins.info.other_powers.description": "Powers that don't come from your origins, such as ones granted by a command, the server or another mod.",
+        "gui.neoorigins.picker.claimed": "Claimed",
+        "gui.neoorigins.picker.claimed_by": "Claimed by %s",
+        "message.neoorigins.build_protected": "You can't build here",
+        "neoorigins.classic_mode.hidden_class": "Your class, %s, is not part of classic mode. Reset it to choose a classic class: use an Orb of Class, or ask an admin to run %s.",
+        "neoorigins.classic_mode.hidden_origin": "Your origin, %s, is not part of classic mode. Reset it to choose a classic origin: use an Orb of Origin, or ask an admin to run %s.",
+        "neoorigins.configuration.air_mage_apex_speed": "Air Mage Apex Speed",
+        "neoorigins.configuration.air_mage_zephyr": "Air Mage Zephyr",
+        "neoorigins.configuration.armor_items": "Armor items",
+        "neoorigins.configuration.avian_apex_speed": "Avian Apex Speed",
+        "neoorigins.configuration.bonus_armor_toughness": "Bonus armor toughness",
+        "neoorigins.configuration.bonus_attack_damage": "Bonus attack damage",
+        "neoorigins.configuration.bonus_mining_speed": "Bonus mining speed",
+        "neoorigins.configuration.class_farmer": "Farmer",
+        "neoorigins.configuration.class_rancher": "Rancher",
+        "neoorigins.configuration.class_titan_heavy_steps": "Class Titan Heavy Steps",
+        "neoorigins.configuration.classic_mode": "Classic mode",
+        "neoorigins.configuration.draconic_apex_speed": "Draconic Apex Speed",
+        "neoorigins.configuration.durability_multiplier": "Durability multiplier",
+        "neoorigins.configuration.elytrian_ascended_speed": "Elytrian Ascended Speed",
+        "neoorigins.configuration.enderite_ascended_speed": "Enderite Ascended Speed",
+        "neoorigins.configuration.excluded_items": "Excluded items",
+        "neoorigins.configuration.feline_apex_speed": "Feline Apex Speed",
+        "neoorigins.configuration.gorgon_apex_speed": "Gorgon Apex Speed",
+        "neoorigins.configuration.hide_folded_wings": "Hide folded wings",
+        "neoorigins.configuration.hiveling_ascended_speed": "Hiveling Ascended Speed",
+        "neoorigins.configuration.human_ascended_speed": "Human Ascended Speed",
+        "neoorigins.configuration.inchling_ascended_speed": "Inchling Ascended Speed",
+        "neoorigins.configuration.monster_tamer_apex_speed": "Monster Tamer Apex Speed",
+        "neoorigins.configuration.phantom_ascended_speed": "Phantom Ascended Speed",
+        "neoorigins.configuration.respect_build_protection": "Respect build protection",
+        "neoorigins.configuration.show_resource_labels": "Show resource bar names",
+        "neoorigins.configuration.show_resource_values": "Show resource bar values",
+        "neoorigins.configuration.stamina_change": "Stamina change",
+        "neoorigins.configuration.strider_ascended_speed": "Strider Ascended Speed",
+        "neoorigins.configuration.sylvan_apex_speed": "Sylvan Apex Speed",
+        "neoorigins.configuration.tiny_ascended_speed": "Tiny Ascended Speed",
+        "neoorigins.configuration.tool_items": "Tool items",
+        "neoorigins.configuration.umbral_apex_speed": "Umbral Apex Speed",
+        "neoorigins.configuration.unique_origin_layers": "Unique origin layers",
+        "neoorigins.configuration.upgrade_announcements": "Upgrade announcements",
+        "neoorigins.configuration.upgrade_announcements.mode": "Announcement audience",
+        "neoorigins.configuration.upkeep_interval": "Upkeep interval (ticks)",
+        "neoorigins.configuration.vampire_evolved_speed": "Vampire Evolved Speed",
+        "neoorigins.configuration.verdant_ascended_speed": "Verdant Ascended Speed",
+        "neoorigins.configuration.weapon_items": "Weapon items",
+        "neoorigins.configuration.wings": "Wings",
+        "neoorigins.configuration.world_protection": "World protection",
+        "origins.neoorigins.class_farmer.description": "Farmers have been known to provide everyone with food for as long as anyone can remember.",
+        "origins.neoorigins.class_farmer.name": "Farmer",
+        "origins.neoorigins.class_rancher.description": "Making the most of animals, Ranchers are able to gather many useful resources.",
+        "origins.neoorigins.class_rancher.name": "Rancher",
+        "origins.neoorigins.classic.arachnid.description": "Their climbing abilities and the ability to trap their foes in spiderweb make the Arachnid perfect hunters.",
+        "origins.neoorigins.classic.arachnid.name": "Arachnid",
+        "origins.neoorigins.classic.avian.description": "The Avian race has lost their ability to fly a long time ago. Now these peaceful creatures can be seen gliding from one place to another.",
+        "origins.neoorigins.classic.avian.name": "Avian",
+        "origins.neoorigins.classic.blazeling.description": "Late descendants of the Blaze, the Blazeborn are naturally immune to the perils of the Nether.",
+        "origins.neoorigins.classic.blazeling.name": "Blazeborn",
+        "origins.neoorigins.classic.class_archer.description": "One shot, one kill.",
+        "origins.neoorigins.classic.class_archer.name": "Archer",
+        "origins.neoorigins.classic.class_beastmaster.description": "Beastmasters are solitary people who prefer the company of animals.",
+        "origins.neoorigins.classic.class_beastmaster.name": "Beastmaster",
+        "origins.neoorigins.classic.class_blacksmith.description": "Valued friends of anyone, Blacksmiths are able to create better tools, weapons and armor.",
+        "origins.neoorigins.classic.class_blacksmith.name": "Blacksmith",
+        "origins.neoorigins.classic.class_cleric.description": "They have learned how to channel the magic present in the world and use that to their advantage.",
+        "origins.neoorigins.classic.class_cleric.name": "Cleric",
+        "origins.neoorigins.classic.class_cook.description": "There is no one better to prepare your food than a Cook.",
+        "origins.neoorigins.classic.class_cook.name": "Cook",
+        "origins.neoorigins.classic.class_explorer.description": "Explorers find their way through the most difficult terrain easily and discover hidden landmarks.",
+        "origins.neoorigins.classic.class_explorer.name": "Explorer",
+        "origins.neoorigins.classic.class_lumberjack.description": "Trees should watch out when Lumberjacks are around.",
+        "origins.neoorigins.classic.class_lumberjack.name": "Lumberjack",
+        "origins.neoorigins.classic.class_merchant.description": "Always looking for an additional emerald, Merchants are proficient traders.",
+        "origins.neoorigins.classic.class_merchant.name": "Merchant",
+        "origins.neoorigins.classic.class_miner.description": "Miners are the most proficient at digging up the earth's treasures.",
+        "origins.neoorigins.classic.class_miner.name": "Miner",
+        "origins.neoorigins.classic.class_nitwit.description": "Nitwits aren't really good at anything.",
+        "origins.neoorigins.classic.class_nitwit.name": "Nitwit",
+        "origins.neoorigins.classic.class_rogue.description": "Usually known to be thieves and robbers, rogues are proficient in ambushes and stealth attacks.",
+        "origins.neoorigins.classic.class_rogue.name": "Rogue",
+        "origins.neoorigins.classic.class_warrior.description": "These honorable fighters favor the sword and shield to take down their foes.",
+        "origins.neoorigins.classic.class_warrior.name": "Warrior",
+        "origins.neoorigins.classic.elytrian.description": "Often flying around in the winds, Elytrians are uncomfortable when they don't have enough space above their head.",
+        "origins.neoorigins.classic.elytrian.name": "Elytrian",
+        "origins.neoorigins.classic.enderian.description": "Born as children of the Ender Dragon, Enderians are capable of teleporting but are vulnerable to water.",
+        "origins.neoorigins.classic.enderian.name": "Enderian",
+        "origins.neoorigins.classic.feline.description": "With their cat-like appearance, the Feline scare creepers away. With the dexterity of cats, they always land safely on their feet.",
+        "origins.neoorigins.classic.feline.name": "Feline",
+        "origins.neoorigins.classic.human.description": "A regular human. Your ordinary Minecraft experience awaits.",
+        "origins.neoorigins.classic.human.name": "Human",
+        "origins.neoorigins.classic.merling.description": "These natural inhabitants of the ocean are not used to being out of the water for too long.",
+        "origins.neoorigins.classic.merling.name": "Merling",
+        "origins.neoorigins.classic.phantom.description": "As half-human and half-phantom beings, these creatures can switch between a Phantom and a normal form.",
+        "origins.neoorigins.classic.phantom.name": "Phantom",
+        "origins.neoorigins.classic.shulk.description": "Related to Shulkers, the bodies of the Shulk are outfitted with a protective shell-like skin.",
+        "origins.neoorigins.classic.shulk.name": "Shulk",
+        "power.neoorigins.classic_arachnid_carnivore.description": "Your diet is restricted to meat, you can't eat vegetables.",
+        "power.neoorigins.classic_arachnid_carnivore.name": "Carnivore",
+        "power.neoorigins.classic_arachnid_climbing.description": "You are able to climb up any kind of wall, not just ladders. Press your ability key to turn climbing on or off.",
+        "power.neoorigins.classic_arachnid_climbing.name": "Climbing",
+        "power.neoorigins.classic_arachnid_climbing_toggle.description": "Whether climbing is on.",
+        "power.neoorigins.classic_arachnid_climbing_toggle.name": "Climbing Toggle",
+        "power.neoorigins.classic_arachnid_master_of_webs.description": "You navigate cobweb perfectly, and are able to climb in them. When you hit an enemy in melee, they get stuck in cobweb for a while. Non-arthropods stuck in cobweb will be sensed by you. You are able to craft cobweb from string.",
+        "power.neoorigins.classic_arachnid_master_of_webs.name": "Master of Webs",
+        "power.neoorigins.classic_arachnid_wall_climbing.description": "Climb walls while climbing is on.",
+        "power.neoorigins.classic_arachnid_wall_climbing.name": "Wall Climbing",
+        "power.neoorigins.classic_arachnid_web_climbing.description": "Climb inside cobweb while climbing is on.",
+        "power.neoorigins.classic_arachnid_web_climbing.name": "Web Climbing",
+        "power.neoorigins.classic_arachnid_web_sense.description": "Non-arthropods stuck in cobweb glow for you.",
+        "power.neoorigins.classic_arachnid_web_sense.name": "Web Sense",
+        "power.neoorigins.classic_arachnid_webbing.description": "When you hit an enemy in melee, they get stuck in cobweb. Six second cooldown.",
+        "power.neoorigins.classic_arachnid_webbing.name": "Webbing",
+        "power.neoorigins.classic_archer_agility.description": "You can move quicker than others while drawing your bow.",
+        "power.neoorigins.classic_archer_agility.name": "Agility",
+        "power.neoorigins.classic_avian_featherweight.description": "You fall as gently to the ground as a feather would, unless you sneak.",
+        "power.neoorigins.classic_avian_featherweight.name": "Featherweight",
+        "power.neoorigins.classic_avian_fresh_air.description": "When sleeping, your bed needs to be at an altitude of at least 86 blocks, so you can breathe fresh air.",
+        "power.neoorigins.classic_avian_fresh_air.name": "Fresh Air",
+        "power.neoorigins.classic_avian_lay_eggs.description": "Whenever you wake up in the morning, you will lay an egg.",
+        "power.neoorigins.classic_avian_lay_eggs.name": "Oviparous",
+        "power.neoorigins.classic_avian_like_air.description": "Modifiers to your walking speed also apply while you're airborne.",
+        "power.neoorigins.classic_avian_like_air.name": "Like Air",
+        "power.neoorigins.classic_avian_tailwind.description": "You are a little bit quicker on foot than others.",
+        "power.neoorigins.classic_avian_tailwind.name": "Tailwind",
+        "power.neoorigins.classic_avian_vegetarian.description": "You can't digest any meat.",
+        "power.neoorigins.classic_avian_vegetarian.name": "Vegetarian",
+        "power.neoorigins.classic_beastmaster_fauna_friends.description": "Animals you tame permanently gain +2 hearts of max health and extra movement speed.",
+        "power.neoorigins.classic_beastmaster_fauna_friends.name": "Fauna Friends",
+        "power.neoorigins.classic_blazeling_burning_wrath.description": "When on fire, you deal additional damage with your attacks.",
+        "power.neoorigins.classic_blazeling_burning_wrath.name": "Burning Wrath",
+        "power.neoorigins.classic_blazeling_flame_particles.description": "Particles drift off your body.",
+        "power.neoorigins.classic_blazeling_flame_particles.name": "Flame Particles",
+        "power.neoorigins.classic_blazeling_hotblooded.description": "Due to your hot body, venoms burn up, making you immune to poison and hunger status effects.",
+        "power.neoorigins.classic_blazeling_hotblooded.name": "Hotblooded",
+        "power.neoorigins.classic_blazeling_nether_inhabitant.description": "Your natural spawn will be in the Nether.",
+        "power.neoorigins.classic_blazeling_nether_inhabitant.name": "Nether Inhabitant",
+        "power.neoorigins.classic_blazeling_snowball_damage.description": "Snowballs hurt you.",
+        "power.neoorigins.classic_blazeling_snowball_damage.name": "Snowball Weakness",
+        "power.neoorigins.classic_damage_from_potions.description": "Drinking a potion hurts you.",
+        "power.neoorigins.classic_damage_from_potions.name": "Potion Sickness",
+        "power.neoorigins.classic_elytrian_aerial_combatant.description": "You deal substantially more damage while in Elytra flight.",
+        "power.neoorigins.classic_elytrian_aerial_combatant.name": "Aerial Combatant",
+        "power.neoorigins.classic_elytrian_brittle_bones.description": "You take more damage from falling and flying into blocks.",
+        "power.neoorigins.classic_elytrian_brittle_bones.name": "Brittle Bones",
+        "power.neoorigins.classic_elytrian_claustrophobia.description": "Being somewhere with a low ceiling will weaken you and make you slower.",
+        "power.neoorigins.classic_elytrian_claustrophobia.name": "Claustrophobia",
+        "power.neoorigins.classic_elytrian_gift_of_the_winds.description": "Every 30 seconds, you are able to launch about 20 blocks up into the air.",
+        "power.neoorigins.classic_elytrian_gift_of_the_winds.name": "Gift of the Winds",
+        "power.neoorigins.classic_elytrian_need_for_mobility.description": "You can not wear any heavy armor (armor with protection values higher than chainmail).",
+        "power.neoorigins.classic_elytrian_need_for_mobility.name": "Need for Mobility",
+        "power.neoorigins.classic_enderian_ender_particles.description": "Particles drift off your body.",
+        "power.neoorigins.classic_enderian_ender_particles.name": "Ender Particles",
+        "power.neoorigins.classic_enderian_gourd_blindness.description": "Anyone wearing a carved pumpkin is invisible to you.",
+        "power.neoorigins.classic_enderian_gourd_blindness.name": "Gourd Blindness",
+        "power.neoorigins.classic_enderian_scared_of_gourds.description": "You are afraid of pumpkins. For a good reason. You can't eat pumpkin pie, and you can't see anyone wearing a carved pumpkin.",
+        "power.neoorigins.classic_enderian_scared_of_gourds.name": "Scared of Gourds",
+        "power.neoorigins.classic_enderian_slender_body.description": "You can reach blocks and entities further away.",
+        "power.neoorigins.classic_enderian_slender_body.name": "Slender Body",
+        "power.neoorigins.classic_enderian_slender_reach.description": "You can reach entities further away.",
+        "power.neoorigins.classic_enderian_slender_reach.name": "Slender Reach",
+        "power.neoorigins.classic_enderian_teleportation.description": "Whenever you want, you may throw an ender pearl which deals no damage, allowing you to teleport.",
+        "power.neoorigins.classic_enderian_teleportation.name": "Teleportation",
+        "power.neoorigins.classic_explorer_fit.description": "Sprinting doesn't cause you to exhaust.",
+        "power.neoorigins.classic_explorer_fit.name": "Fit",
+        "power.neoorigins.classic_farmer_bountiful_harvest.description": "Breaking a fully grown crop or a naturally grown log drops its loot one extra time.",
+        "power.neoorigins.classic_farmer_bountiful_harvest.name": "Bountiful Harvest",
+        "power.neoorigins.classic_feline_catlike_appearance.description": "Creepers are scared of you and will only explode if you attack them first.",
+        "power.neoorigins.classic_feline_catlike_appearance.name": "Catlike Appearance",
+        "power.neoorigins.classic_feline_nine_lives.description": "You have 1 less heart of health than humans.",
+        "power.neoorigins.classic_feline_nine_lives.name": "Nine Lives",
+        "power.neoorigins.classic_feline_nocturnal.description": "You can slightly see in the dark when not in water. Toggle with the Night Vision key (default K).",
+        "power.neoorigins.classic_feline_nocturnal.name": "Nocturnal",
+        "power.neoorigins.classic_feline_strong_ankles.description": "You are able to jump higher by jumping while sprinting.",
+        "power.neoorigins.classic_feline_strong_ankles.name": "Strong Ankles",
+        "power.neoorigins.classic_feline_velvet_paws.description": "Your footsteps don't cause any vibrations which could otherwise be picked up by nearby lifeforms.",
+        "power.neoorigins.classic_feline_velvet_paws.name": "Velvet Paws",
+        "power.neoorigins.classic_feline_weak_arms.description": "When not under the effect of a strength potion, you can only mine natural stone if there are at most 2 other natural stone blocks adjacent to it.",
+        "power.neoorigins.classic_feline_weak_arms.name": "Weak Arms",
+        "power.neoorigins.classic_fragile.description": "You have 3 less hearts of health than humans.",
+        "power.neoorigins.classic_fragile.name": "Fragile",
+        "power.neoorigins.classic_merling_air_from_potions.description": "Drinking a potion restores some air.",
+        "power.neoorigins.classic_merling_air_from_potions.name": "Refreshing Drink",
+        "power.neoorigins.classic_merling_aquatic.description": "You count as an aquatic creature, so Impaling hurts you more.",
+        "power.neoorigins.classic_merling_aquatic.name": "Aquatic",
+        "power.neoorigins.classic_merling_conduit_power_on_land.description": "An active conduit gives you Conduit Power on land too, not only in water or rain.",
+        "power.neoorigins.classic_merling_conduit_power_on_land.name": "Conduit Power on Land",
+        "power.neoorigins.classic_merling_fins.description": "Your underwater speed is increased.",
+        "power.neoorigins.classic_merling_fins.name": "Fins",
+        "power.neoorigins.classic_merling_like_water.description": "When underwater, you do not sink to the ground unless you want to.",
+        "power.neoorigins.classic_merling_like_water.name": "Like Water",
+        "power.neoorigins.classic_merling_wet_eyes.description": "Your vision underwater is perfect.",
+        "power.neoorigins.classic_merling_wet_eyes.name": "Wet Eyes",
+        "power.neoorigins.classic_miner_experienced_excavator.description": "Breaking blocks doesn't cause you to exhaust.",
+        "power.neoorigins.classic_miner_experienced_excavator.name": "Experienced Excavator",
+        "power.neoorigins.classic_miner_mining_expert.description": "You mine material quicker than others with your pickaxe.",
+        "power.neoorigins.classic_miner_mining_expert.name": "Mining Expert",
+        "power.neoorigins.classic_phantom_fast_metabolism.description": "Being phantomized causes you to become hungry.",
+        "power.neoorigins.classic_phantom_fast_metabolism.name": "Fast Metabolism",
+        "power.neoorigins.classic_phantom_form_hunger_gate.description": "Phantom form ends when you are too hungry to sprint.",
+        "power.neoorigins.classic_phantom_form_hunger_gate.name": "Phantom Form Hunger",
+        "power.neoorigins.classic_phantom_form_state.description": "Whether you are phantomized.",
+        "power.neoorigins.classic_phantom_form_state.name": "Phantom Form State",
+        "power.neoorigins.classic_phantom_invisibility.description": "While phantomized, you are invisible.",
+        "power.neoorigins.classic_phantom_invisibility.name": "Invisibility",
+        "power.neoorigins.classic_phantom_phantom_form.description": "You can switch between human and phantom form at will, but only while you are saturated enough to sprint.",
+        "power.neoorigins.classic_phantom_phantom_form.name": "Phantom Form",
+        "power.neoorigins.classic_phantom_phasing.description": "While phantomized, you can walk through solid material, except Obsidian.",
+        "power.neoorigins.classic_phantom_phasing.name": "Phasing",
+        "power.neoorigins.classic_phantom_photoallergic.description": "You begin to burn in daylight if you are not invisible.",
+        "power.neoorigins.classic_phantom_photoallergic.name": "Photoallergic",
+        "power.neoorigins.classic_phantom_translucent.description": "Your skin is translucent.",
+        "power.neoorigins.classic_phantom_translucent.name": "Translucent",
+        "power.neoorigins.classic_rancher_scavenging.description": "Animals you kill drop twice the material.",
+        "power.neoorigins.classic_rancher_scavenging.name": "Scavenging",
+        "power.neoorigins.classic_rancher_twin_births.description": "Animals you breed always produce two babies.",
+        "power.neoorigins.classic_rancher_twin_births.name": "Twin Births",
+        "power.neoorigins.classic_rogue_stealth_descriptor.description": "Sneak for 10 seconds to turn invisible. You stay invisible while sneaking and for 2 seconds after you stand up.",
+        "power.neoorigins.classic_rogue_stealth_descriptor.name": "Vanish",
+        "power.neoorigins.classic_shulk_hoarder.description": "You have access to an additional 9 slots of inventory, which keep the items on death.",
+        "power.neoorigins.classic_shulk_hoarder.name": "Hoarder",
+        "power.neoorigins.classic_shulk_large_appetite.description": "You exhaust much quicker than others, thus requiring you to eat more.",
+        "power.neoorigins.classic_shulk_large_appetite.name": "Large Appetite",
+        "power.neoorigins.classic_shulk_strong_arms.description": "You are strong enough to break natural stones without using a pickaxe.",
+        "power.neoorigins.classic_shulk_strong_arms.name": "Strong Arms",
+        "power.neoorigins.classic_shulk_sturdy_skin.description": "Even without wearing armor, your skin provides natural protection.",
+        "power.neoorigins.classic_shulk_sturdy_skin.name": "Sturdy Skin",
+        "power.neoorigins.classic_shulk_unwieldy.description": "The way your hands are formed provide no way of holding a shield upright.",
+        "power.neoorigins.classic_shulk_unwieldy.name": "Unwieldy",
+        "power.neoorigins.classic_warrior_shield_wield.description": "You are slowed down less when protecting yourself with a shield.",
+        "power.neoorigins.classic_warrior_shield_wield.name": "Shield Wield",
+        "power.neoorigins.classic_water_vulnerability.description": "You receive damage over time while in contact with water.",
+        "power.neoorigins.classic_water_vulnerability.name": "Hydrophobia",
+        "power.neoorigins.personal_dimension.not_enough_xp": "You need %s experience levels to enter your personal space.",
+        "power.neoorigins.personal_dimension.unavailable": "The personal space dimension is not loaded on this server.",
+        "power.neoorigins.summon_minion.no_resource": "Not enough power to summon!",
+        "reward.neoorigins.loot_pool": "NeoOrigins: Grant Loot Pool",
+        "reward.neoorigins.loot_pool.loot_table": "Loot Table",
+        "reward.neoorigins.loot_pool.rolls": "Rolls"
+      },
+      "changed": {
+        "origins.neoorigins.class_cook.description": [
+          "A culinary expert whose crafted food is more nourishing and who gains bonus XP from smoking.",
+          "A culinary expert whose crafted and cooked food is more nourishing."
+        ],
+        "power.neoorigins.abyssal_summon_guardian.description": [
+          "Summons a guardian to fight for you. Max 2 at once. Costs 5 essence. 20-second cooldown. You take 1 damage if it dies in combat.",
+          "Summons a guardian to fight for you. Max 2 at once. 20-second cooldown. You take 1 damage if it dies in combat."
+        ],
+        "power.neoorigins.air_mage_whirlwind.description": [
+          "Hurl an air bolt that spawns a tornado on impact — pulls, lifts, and spins nearby entities for four seconds. Costs 4 mana.",
+          "Hurl an air bolt that spawns a tornado on impact: it pulls, lifts, and spins nearby entities for four seconds. Costs 40 mana."
+        ],
+        "power.neoorigins.arachnid_cobweb_projectile.description": [
+          "Throws a cobweb that places itself on impact, tangling anything it lands on. Costs 2 energy.",
+          "Throws a cobweb that places itself on impact, tangling anything it lands on. Costs 20 energy."
+        ],
+        "power.neoorigins.avian_keen_sight.description": [
+          "Sharpened eyes — see a little better in the dark.",
+          "Sharpened eyes — see a little better in the dark. Toggle with the Night Vision key (default K)."
+        ],
+        "power.neoorigins.blazeling_firebolt.description": [
+          "Hurl a small fireball in the direction you're looking. Costs 2 energy. 4-second cooldown.",
+          "Hurl a small fireball in the direction you're looking. Costs 20 energy. 4-second cooldown."
+        ],
+        "power.neoorigins.cinderborn_fireball.description": [
+          "Hurls a burst of 4 small fireballs in the direction you're looking. Costs 3 stamina. 5-second cooldown.",
+          "Hurls a burst of 4 small fireballs in the direction you're looking. Costs 30 stamina. 5-second cooldown."
+        ],
+        "power.neoorigins.class_archer_hawk_eye.description": [
+          "Sees more clearly in low light — the hunter's gift.",
+          "Sees more clearly in low light — the hunter's gift. Toggle with the Night Vision key (default K)."
+        ],
+        "power.neoorigins.class_beastmaster_diffusal.description": [
+          "Potion effects you receive are shared with nearby tamed animals.",
+          "Beneficial effects you receive are shared with your tamed animals within 16 blocks."
+        ],
+        "power.neoorigins.class_beastmaster_potions.description": [
+          "All potion effects last 50% longer.",
+          "Every effect on you lasts 50% longer, harmful ones included."
+        ],
+        "power.neoorigins.class_berserker_damage.description": [
+          "+3 attack damage with all weapons.",
+          "+3 melee attack damage."
+        ],
+        "power.neoorigins.class_berserker_reckless.description": [
+          "-2 natural armor — the rage forgets to guard.",
+          "-2 armor: the rage forgets to guard."
+        ],
+        "power.neoorigins.class_blacksmith_quality.description": [
+          "Equipment you craft receives bonus attributes — toughness, damage, or mining speed.",
+          "Equipment you craft is superior: weapons gain +20% attack damage, each armor piece +1 armor toughness, tools +25% mining efficiency (boosts the Efficiency enchantment), and everything +10% durability."
+        ],
+        "power.neoorigins.class_blacksmith_repairs.description": [
+          "Anvil repairs cost less and restore more durability.",
+          "Anvil work costs half the experience levels (minimum 1)."
+        ],
+        "power.neoorigins.class_cleric_divine_sight.description": [
+          "Sees more clearly in low light — a gift from above.",
+          "Sees more clearly in low light — a gift from above. Toggle with the Night Vision key (default K)."
+        ],
+        "power.neoorigins.class_cleric_potions.description": [
+          "All potion effects last twice as long.",
+          "Every effect on you lasts twice as long, harmful ones included."
+        ],
+        "power.neoorigins.class_cook_food.description": [
+          "Food you craft provides bonus hunger and saturation.",
+          "Food you craft or take out of a furnace or smoker gives +1 hunger point and +0.5 saturation."
+        ],
+        "power.neoorigins.class_cook_seasoned_palate.description": [
+          "Potion effects on you last 25% longer.",
+          "Every effect on you lasts 25% longer, harmful ones included."
+        ],
+        "power.neoorigins.class_cook_smoker_xp.description": [
+          "Gains double XP from cooking food in a smoker.",
+          "Food you take out of a furnace or smoker gives an extra +2 hunger points and +0.5 saturation."
+        ],
+        "power.neoorigins.class_fisher_swim_speed.description": [
+          "+15% movement speed while in water.",
+          "+15% swim speed."
+        ],
+        "power.neoorigins.class_herbalist_green_thumb.description": [
+          "Bone meal applications grow an extra stage.",
+          "Each use of bone meal applies twice."
+        ],
+        "power.neoorigins.class_herbalist_harvest_bonus.description": [
+          "Crops yield 50% more when harvested.",
+          "Breaking a fully grown crop or a naturally grown log drops its loot one extra time."
+        ],
+        "power.neoorigins.class_herbalist_starting_seeds.description": [
+          "Spawn with wheat seeds to start your garden.",
+          "Start with a wheat seed to begin your garden."
+        ],
+        "power.neoorigins.class_mason_block_reach.description": [
+          "+1 block placement reach — a mason's arm knows where the wall ends.",
+          "+1 block reach for breaking, placing and using blocks: a mason's arm knows where the wall ends."
+        ],
+        "power.neoorigins.class_merchant_lucky_trader.description": [
+          "+1 Luck — good fortune finds a good haggler.",
+          "+1 Luck for better fishing catches, and trades cost about 10% less: at least 1 off anything costing 2 or more."
+        ],
+        "power.neoorigins.class_merchant_rare_loot.description": [
+          "Wandering traders offer you master-tier villager trades and a chance at rare treasure.",
+          "Each wandering trader you meet adds 3 trades for you from a set list of unenchanted master-tier goods, with a 25% chance of a rare treasure trade."
+        ],
+        "power.neoorigins.class_merchant_silver_tongue.description": [
+          "Potion effects on you last 15% longer — hospitality lingers.",
+          "Every effect on you lasts 15% longer, harmful ones included: hospitality lingers."
+        ],
+        "power.neoorigins.class_merchant_trades.description": [
+          "Villager trades never deplete for you.",
+          "Every 2 seconds, villagers within 8 blocks of you restock their trades, for anyone trading with them."
+        ],
+        "power.neoorigins.class_miner_deep_sense.description": [
+          "Sees more clearly in the dark — years underground sharpen the eyes.",
+          "Sees more clearly in the dark — years underground sharpen the eyes. Toggle with the Night Vision key (default K)."
+        ],
+        "power.neoorigins.class_miner_efficiency.description": [
+          "Uses 30% less hunger while mining and exploring.",
+          "Uses 30% less hunger from every source."
+        ],
+        "power.neoorigins.class_paladin_beacon_regen.description": [
+          "Slowly regenerates while within 8 blocks of a beacon.",
+          "Slowly regenerates while within 8 blocks of an active beacon."
+        ],
+        "power.neoorigins.class_rogue_sneaky.description": [
+          "Your nameplate is never visible through walls and mobs have a much harder time detecting you.",
+          "Mobs only notice you from within 30% of their usual range."
+        ],
+        "power.neoorigins.class_scout_trail_rations.description": [
+          "Spawn with a loaf of bread for the road.",
+          "Start with a loaf of bread for the road, given once when you pick this class."
+        ],
+        "power.neoorigins.class_warrior_battle_stance.description": [
+          "+2 natural armor — a fighter's poise turns lesser blows.",
+          "+2 armor: a fighter's poise turns lesser blows."
+        ],
+        "power.neoorigins.class_warrior_battle_stance.name": [
+          "Battle Stance",
+          "Battle-Hardened"
+        ],
+        "power.neoorigins.class_warrior_damage.description": [
+          "+1 attack damage with all weapons.",
+          "+1 melee attack damage."
+        ],
+        "power.neoorigins.darkness_mage_shadow_orb.description": [
+          "Place a shadow orb at your location that inflicts Darkness and Blindness on nearby enemies. Up to 3 orbs active at once. Costs 3 mana. 5-second cooldown.",
+          "Place a shadow orb at your location that inflicts Darkness and Blindness on nearby enemies. Up to 3 orbs active at once. 5-second cooldown."
+        ],
+        "power.neoorigins.darkness_mage_shadow_step.description": [
+          "Teleport to where you're looking, up to 24 blocks away. Costs 2 mana. 4-second cooldown.",
+          "Teleport to where you're looking, up to 24 blocks away. 4-second cooldown."
+        ],
+        "power.neoorigins.draconic_active_fireball.description": [
+          "Breathes a burst of 4 small fireballs in the direction you're looking. Costs 3 stamina. 4-second cooldown.",
+          "Breathes a burst of 4 small fireballs in the direction you're looking. Costs 30 stamina. 4-second cooldown."
+        ],
+        "power.neoorigins.earth_mage_ground_slam.description": [
+          "Slam the earth, dealing 6 damage and knocking back all nearby entities. Costs 3 mana. 6-second cooldown.",
+          "Slam the earth, dealing 6 damage and knocking back all nearby entities. 6-second cooldown."
+        ],
+        "power.neoorigins.enderian_teleport.description": [
+          "Teleport to where you're looking — up to 50 blocks. Costs 2 energy. 3-second cooldown.",
+          "Teleport to where you're looking — up to 50 blocks. 3-second cooldown."
+        ],
+        "power.neoorigins.enderite_phase.description": [
+          "Phases through solid walls. Costs 3 energy. 10-second cooldown.",
+          "Phases through solid walls. 10-second cooldown."
+        ],
+        "power.neoorigins.enderite_teleport.description": [
+          "Teleports up to 32 blocks in the direction you're looking. Costs 2 energy. 3-second cooldown.",
+          "Teleports up to 32 blocks in the direction you're looking. 3-second cooldown."
+        ],
+        "power.neoorigins.feline_active_launch.description": [
+          "Pounces you powerfully in the direction you're looking. Costs 2 energy. 4-second cooldown.",
+          "Pounces you powerfully in the direction you're looking. Costs 20 energy. 4-second cooldown."
+        ],
+        "power.neoorigins.fire_mage_fireball.description": [
+          "Hurl a volley of four small fireballs in the direction you're looking. Costs 3 mana. 4-second cooldown.",
+          "Hurl a volley of four small fireballs in the direction you're looking. Costs 30 mana. 4-second cooldown."
+        ],
+        "power.neoorigins.fire_mage_inferno_burst.description": [
+          "Release a burst of flame that damages all nearby enemies. Costs 3 mana. 8-second cooldown.",
+          "Release a burst of flame that damages all nearby enemies. Costs 30 mana. 8-second cooldown."
+        ],
+        "power.neoorigins.frostborn_freeze_aura.description": [
+          "Blasts nearby enemies with extreme slowness. Costs 2 stamina. 10-second cooldown.",
+          "Blasts nearby enemies with extreme slowness. Costs 20 stamina. 10-second cooldown."
+        ],
+        "power.neoorigins.golem_ground_slam.description": [
+          "Slam the earth with iron fists — 4 damage and Slowness II for 4 seconds to all nearby enemies in a 5-block radius. Costs 3 stamina. 7-second cooldown.",
+          "Slam the earth with iron fists — 4 damage and Slowness II for 4 seconds to all nearby enemies in a 5-block radius. Costs 30 stamina. 7-second cooldown."
+        ],
+        "power.neoorigins.gorgon_petrifying_gaze.description": [
+          "Freezes all nearby enemies with Slowness V. Costs 3 stamina. 15-second cooldown.",
+          "Freezes all nearby enemies with Slowness V. Costs 30 stamina. 15-second cooldown."
+        ],
+        "power.neoorigins.gravity_mage_repulse.description": [
+          "Release a gravitational shockwave that blasts all nearby entities away. Costs 3 mana. 4-second cooldown.",
+          "Release a gravitational shockwave that blasts all nearby entities away. Costs 30 mana. 4-second cooldown."
+        ],
+        "power.neoorigins.gravity_mage_well.description": [
+          "Fire a dark orb that collapses into a black hole on impact. Nearby entities are pulled toward its center and take damage for four seconds. Costs 4 mana. 20-second cooldown.",
+          "Fire a dark orb that collapses into a black hole on impact. Nearby entities are pulled toward its center and take damage for four seconds. Costs 40 mana. 20-second cooldown."
+        ],
+        "power.neoorigins.hiveling_sting.description": [
+          "Fires a venomous bolt at your target. Costs 1 energy. 6-second cooldown.",
+          "Fires a venomous bolt at your target. Costs 10 energy. 6-second cooldown."
+        ],
+        "power.neoorigins.kraken_ink_shot.description": [
+          "Fires a bolt of concentrated ink that heavily slows enemies in a 5-block radius. Costs 2 essence. 8-second cooldown.",
+          "Fires a bolt of concentrated ink that heavily slows enemies in a 5-block radius. Costs 20 essence. 8-second cooldown."
+        ],
+        "power.neoorigins.kraken_summon_guardian.description": [
+          "Summons a guardian to fight for you. Max 2 at once. Costs 5 essence. 20-second cooldown. You take 1 damage if it dies in combat.",
+          "Summons a guardian to fight for you. Max 2 at once. 20-second cooldown. You take 1 damage if it dies in combat."
+        ],
+        "power.neoorigins.kraken_tentacle_lash.description": [
+          "Fires a shadow bolt that blinds and slows all enemies in a 6-block radius. Costs 2 essence. 6-second cooldown.",
+          "Fires a shadow bolt that blinds and slows all enemies in a 6-block radius. Costs 20 essence. 6-second cooldown."
+        ],
+        "power.neoorigins.necromancer_summon_skeleton.description": [
+          "Summons a skeleton archer to fight for you. Max 3 at once. Costs 4 essence. 20-second cooldown. You take 1 damage if it dies in combat.",
+          "Summons a skeleton archer to fight for you. Max 3 at once. 20-second cooldown. You take 1 damage if it dies in combat."
+        ],
+        "power.neoorigins.necromancer_summon_wither.description": [
+          "Summons a wither skeleton to fight for you. Max 2 at once. Costs 6 essence. 30-second cooldown. You take 1 damage if it dies in combat.",
+          "Summons a wither skeleton to fight for you. Max 2 at once. 30-second cooldown. You take 1 damage if it dies in combat."
+        ],
+        "power.neoorigins.revenant_active_bolt.description": [
+          "Fires a bolt of withering energy that explodes into an area of harmful mist. Costs 1 energy. 4-second cooldown.",
+          "Fires a bolt of withering energy that explodes into an area of harmful mist. Costs 10 energy. 4-second cooldown."
+        ],
+        "power.neoorigins.sculkborn_darkness_aura.description": [
+          "Fires a sonic pulse that leaves a lingering field of Darkness in its wake. Costs 3 stamina. 15-second cooldown.",
+          "Fires a sonic pulse that leaves a lingering field of Darkness in its wake. Costs 30 stamina. 15-second cooldown."
+        ],
+        "power.neoorigins.sculkborn_sonic_bolt.description": [
+          "Fires a devastating sonic bolt that hits in a 7-block radius. Costs 2 stamina. 6-second cooldown.",
+          "Fires a devastating sonic bolt that hits in a 7-block radius. Costs 20 stamina. 6-second cooldown."
+        ],
+        "power.neoorigins.shulk_levitation_burst.description": [
+          "Active: release a burst of levitation shells — nearby enemies float upward for 3 seconds. Costs 2 stamina. 8-second cooldown.",
+          "Active: release a burst of levitation shells — nearby enemies float upward for 3 seconds. Costs 20 stamina. 8-second cooldown."
+        ],
+        "power.neoorigins.shulk_shell_retreat.description": [
+          "Active: vanish into your shell and reappear up to 12 blocks away. Costs 3 stamina. 10-second cooldown.",
+          "Active: vanish into your shell and reappear up to 12 blocks away. Costs 30 stamina. 10-second cooldown."
+        ],
+        "power.neoorigins.sporeling_spore_cloud.description": [
+          "Fires a spore projectile that erupts into a lingering cloud of poisonous spores. Costs 3 vitality. 12-second cooldown.",
+          "Fires a spore projectile that erupts into a lingering cloud of poisonous spores. Costs 30 vitality. 12-second cooldown."
+        ],
+        "power.neoorigins.strider_stampede.description": [
+          "Charge forward on thick legs. Costs 2 stamina. 4-second cooldown.",
+          "Charge forward on thick legs. Costs 20 stamina. 4-second cooldown."
+        ],
+        "power.neoorigins.sylvan_active_root.description": [
+          "Roots all nearby creatures in place with powerful Slowness VI for 4 seconds. Costs 2 vitality. 200-tick cooldown.",
+          "Roots all nearby creatures in place with powerful Slowness VI for 4 seconds. Costs 20 vitality. 200-tick cooldown."
+        ],
+        "power.neoorigins.tamer_tame_mob.description": [
+          "Look at a hostile mob and activate to bend it to your will. It will follow you and defend you. Max 4 tamed mobs. Costs 3 essence. 10-second cooldown.",
+          "Look at a hostile mob and activate to bend it to your will. It will follow you and defend you. Max 4 tamed mobs. Costs 30 essence. 10-second cooldown."
+        ],
+        "power.neoorigins.umbral_active_dash.description": [
+          "Bursts forward at high speed in the direction you're moving. Costs 2 energy. 60-tick cooldown.",
+          "Bursts forward at high speed in the direction you're moving. Costs 20 energy. 60-tick cooldown."
+        ],
+        "power.neoorigins.umbral_shadow_orb.description": [
+          "Place an invisible orb that plunges a 28-block radius into Darkness. Up to 4 orbs active at once; placing a new one removes the oldest. Costs 2 energy. 60-tick cooldown.",
+          "Place an invisible orb that plunges a 28-block radius into Darkness. Up to 4 orbs active at once; placing a new one removes the oldest. 60-tick cooldown."
+        ],
+        "power.neoorigins.verdant_harvest_bonus.description": [
+          "Breaking mature crops or logs yields one additional set of drops.",
+          "Breaking a fully grown crop or a naturally grown log yields one additional set of drops."
+        ],
+        "power.neoorigins.voidwalker_active_phase.description": [
+          "Phase through a solid wall in the direction you're looking. Costs 3 energy. 80-tick cooldown.",
+          "Phase through a solid wall in the direction you're looking. 80-tick cooldown."
+        ],
+        "power.neoorigins.voidwalker_active_teleport.description": [
+          "Blinks to where you are looking (up to 24 blocks). Costs 2 energy. 80-tick cooldown.",
+          "Blinks to where you are looking (up to 24 blocks). 80-tick cooldown."
+        ],
+        "power.neoorigins.warden_sonic_boom.description": [
+          "Fires a devastating sonic blast (8 magic damage + Slowness III in a 10-block area). Costs 4 stamina. 20-second cooldown.",
+          "Fires a devastating sonic blast (8 magic damage + Slowness III in a 10-block area). Costs 40 stamina. 20-second cooldown."
+        ],
+        "power.neoorigins.water_mage_healing_mist.description": [
+          "Release a healing wave that restores 6 HP to you and nearby players. Costs 3 mana. 10-second cooldown.",
+          "Release a healing wave that restores 6 HP to you and nearby players. Costs 30 mana. 10-second cooldown."
+        ]
+      },
+      "removed": {},
+      "official_locales": [
+        "de_de",
+        "en_us",
+        "es_es",
+        "fr_fr",
+        "it_it",
+        "ja_jp",
+        "ko_kr",
+        "pl_pl",
+        "pt_br",
+        "ru_ru",
+        "uk_ua",
+        "zh_cn"
+      ],
+      "jar_sha256": "b2d9c7a28715157ec51402f40e8ea314c0b4ead94590143223a1635f3b886858"
+    },
+    "26.2": {
+      "english_old": 2535,
+      "english_new": 2773,
+      "added": {
+        "biome.neoorigins.personal_space": "Personal Space",
+        "gui.neoorigins.editor.bar_sizes_header": "Resource Bar Sizes",
+        "gui.neoorigins.info.other_powers": "Other Powers",
+        "gui.neoorigins.info.other_powers.description": "Powers that don't come from your origins, such as ones granted by a command, the server or another mod.",
+        "gui.neoorigins.picker.claimed": "Claimed",
+        "gui.neoorigins.picker.claimed_by": "Claimed by %s",
+        "message.neoorigins.build_protected": "You can't build here",
+        "neoorigins.classic_mode.hidden_class": "Your class, %s, is not part of classic mode. Reset it to choose a classic class: use an Orb of Class, or ask an admin to run %s.",
+        "neoorigins.classic_mode.hidden_origin": "Your origin, %s, is not part of classic mode. Reset it to choose a classic origin: use an Orb of Origin, or ask an admin to run %s.",
+        "neoorigins.configuration.air_mage_apex_speed": "Air Mage Apex Speed",
+        "neoorigins.configuration.air_mage_zephyr": "Air Mage Zephyr",
+        "neoorigins.configuration.armor_items": "Armor items",
+        "neoorigins.configuration.avian_apex_speed": "Avian Apex Speed",
+        "neoorigins.configuration.bonus_armor_toughness": "Bonus armor toughness",
+        "neoorigins.configuration.bonus_attack_damage": "Bonus attack damage",
+        "neoorigins.configuration.bonus_mining_speed": "Bonus mining speed",
+        "neoorigins.configuration.class_farmer": "Farmer",
+        "neoorigins.configuration.class_rancher": "Rancher",
+        "neoorigins.configuration.class_titan_heavy_steps": "Class Titan Heavy Steps",
+        "neoorigins.configuration.classic_mode": "Classic mode",
+        "neoorigins.configuration.draconic_apex_speed": "Draconic Apex Speed",
+        "neoorigins.configuration.durability_multiplier": "Durability multiplier",
+        "neoorigins.configuration.elytrian_ascended_speed": "Elytrian Ascended Speed",
+        "neoorigins.configuration.enderite_ascended_speed": "Enderite Ascended Speed",
+        "neoorigins.configuration.excluded_items": "Excluded items",
+        "neoorigins.configuration.feline_apex_speed": "Feline Apex Speed",
+        "neoorigins.configuration.gorgon_apex_speed": "Gorgon Apex Speed",
+        "neoorigins.configuration.hide_folded_wings": "Hide folded wings",
+        "neoorigins.configuration.hiveling_ascended_speed": "Hiveling Ascended Speed",
+        "neoorigins.configuration.human_ascended_speed": "Human Ascended Speed",
+        "neoorigins.configuration.inchling_ascended_speed": "Inchling Ascended Speed",
+        "neoorigins.configuration.monster_tamer_apex_speed": "Monster Tamer Apex Speed",
+        "neoorigins.configuration.phantom_ascended_speed": "Phantom Ascended Speed",
+        "neoorigins.configuration.respect_build_protection": "Respect build protection",
+        "neoorigins.configuration.show_resource_labels": "Show resource bar names",
+        "neoorigins.configuration.show_resource_values": "Show resource bar values",
+        "neoorigins.configuration.stamina_change": "Stamina change",
+        "neoorigins.configuration.strider_ascended_speed": "Strider Ascended Speed",
+        "neoorigins.configuration.sylvan_apex_speed": "Sylvan Apex Speed",
+        "neoorigins.configuration.tiny_ascended_speed": "Tiny Ascended Speed",
+        "neoorigins.configuration.tool_items": "Tool items",
+        "neoorigins.configuration.umbral_apex_speed": "Umbral Apex Speed",
+        "neoorigins.configuration.unique_origin_layers": "Unique origin layers",
+        "neoorigins.configuration.upgrade_announcements": "Upgrade announcements",
+        "neoorigins.configuration.upgrade_announcements.mode": "Announcement audience",
+        "neoorigins.configuration.upkeep_interval": "Upkeep interval (ticks)",
+        "neoorigins.configuration.vampire_evolved_speed": "Vampire Evolved Speed",
+        "neoorigins.configuration.verdant_ascended_speed": "Verdant Ascended Speed",
+        "neoorigins.configuration.weapon_items": "Weapon items",
+        "neoorigins.configuration.wings": "Wings",
+        "neoorigins.configuration.world_protection": "World protection",
+        "origins.neoorigins.class_farmer.description": "Farmers have been known to provide everyone with food for as long as anyone can remember.",
+        "origins.neoorigins.class_farmer.name": "Farmer",
+        "origins.neoorigins.class_rancher.description": "Making the most of animals, Ranchers are able to gather many useful resources.",
+        "origins.neoorigins.class_rancher.name": "Rancher",
+        "origins.neoorigins.classic.arachnid.description": "Their climbing abilities and the ability to trap their foes in spiderweb make the Arachnid perfect hunters.",
+        "origins.neoorigins.classic.arachnid.name": "Arachnid",
+        "origins.neoorigins.classic.avian.description": "The Avian race has lost their ability to fly a long time ago. Now these peaceful creatures can be seen gliding from one place to another.",
+        "origins.neoorigins.classic.avian.name": "Avian",
+        "origins.neoorigins.classic.blazeling.description": "Late descendants of the Blaze, the Blazeborn are naturally immune to the perils of the Nether.",
+        "origins.neoorigins.classic.blazeling.name": "Blazeborn",
+        "origins.neoorigins.classic.class_archer.description": "One shot, one kill.",
+        "origins.neoorigins.classic.class_archer.name": "Archer",
+        "origins.neoorigins.classic.class_beastmaster.description": "Beastmasters are solitary people who prefer the company of animals.",
+        "origins.neoorigins.classic.class_beastmaster.name": "Beastmaster",
+        "origins.neoorigins.classic.class_blacksmith.description": "Valued friends of anyone, Blacksmiths are able to create better tools, weapons and armor.",
+        "origins.neoorigins.classic.class_blacksmith.name": "Blacksmith",
+        "origins.neoorigins.classic.class_cleric.description": "They have learned how to channel the magic present in the world and use that to their advantage.",
+        "origins.neoorigins.classic.class_cleric.name": "Cleric",
+        "origins.neoorigins.classic.class_cook.description": "There is no one better to prepare your food than a Cook.",
+        "origins.neoorigins.classic.class_cook.name": "Cook",
+        "origins.neoorigins.classic.class_explorer.description": "Explorers find their way through the most difficult terrain easily and discover hidden landmarks.",
+        "origins.neoorigins.classic.class_explorer.name": "Explorer",
+        "origins.neoorigins.classic.class_lumberjack.description": "Trees should watch out when Lumberjacks are around.",
+        "origins.neoorigins.classic.class_lumberjack.name": "Lumberjack",
+        "origins.neoorigins.classic.class_merchant.description": "Always looking for an additional emerald, Merchants are proficient traders.",
+        "origins.neoorigins.classic.class_merchant.name": "Merchant",
+        "origins.neoorigins.classic.class_miner.description": "Miners are the most proficient at digging up the earth's treasures.",
+        "origins.neoorigins.classic.class_miner.name": "Miner",
+        "origins.neoorigins.classic.class_nitwit.description": "Nitwits aren't really good at anything.",
+        "origins.neoorigins.classic.class_nitwit.name": "Nitwit",
+        "origins.neoorigins.classic.class_rogue.description": "Usually known to be thieves and robbers, rogues are proficient in ambushes and stealth attacks.",
+        "origins.neoorigins.classic.class_rogue.name": "Rogue",
+        "origins.neoorigins.classic.class_warrior.description": "These honorable fighters favor the sword and shield to take down their foes.",
+        "origins.neoorigins.classic.class_warrior.name": "Warrior",
+        "origins.neoorigins.classic.elytrian.description": "Often flying around in the winds, Elytrians are uncomfortable when they don't have enough space above their head.",
+        "origins.neoorigins.classic.elytrian.name": "Elytrian",
+        "origins.neoorigins.classic.enderian.description": "Born as children of the Ender Dragon, Enderians are capable of teleporting but are vulnerable to water.",
+        "origins.neoorigins.classic.enderian.name": "Enderian",
+        "origins.neoorigins.classic.feline.description": "With their cat-like appearance, the Feline scare creepers away. With the dexterity of cats, they always land safely on their feet.",
+        "origins.neoorigins.classic.feline.name": "Feline",
+        "origins.neoorigins.classic.human.description": "A regular human. Your ordinary Minecraft experience awaits.",
+        "origins.neoorigins.classic.human.name": "Human",
+        "origins.neoorigins.classic.merling.description": "These natural inhabitants of the ocean are not used to being out of the water for too long.",
+        "origins.neoorigins.classic.merling.name": "Merling",
+        "origins.neoorigins.classic.phantom.description": "As half-human and half-phantom beings, these creatures can switch between a Phantom and a normal form.",
+        "origins.neoorigins.classic.phantom.name": "Phantom",
+        "origins.neoorigins.classic.shulk.description": "Related to Shulkers, the bodies of the Shulk are outfitted with a protective shell-like skin.",
+        "origins.neoorigins.classic.shulk.name": "Shulk",
+        "power.neoorigins.classic_arachnid_carnivore.description": "Your diet is restricted to meat, you can't eat vegetables.",
+        "power.neoorigins.classic_arachnid_carnivore.name": "Carnivore",
+        "power.neoorigins.classic_arachnid_climbing.description": "You are able to climb up any kind of wall, not just ladders. Press your ability key to turn climbing on or off.",
+        "power.neoorigins.classic_arachnid_climbing.name": "Climbing",
+        "power.neoorigins.classic_arachnid_climbing_toggle.description": "Whether climbing is on.",
+        "power.neoorigins.classic_arachnid_climbing_toggle.name": "Climbing Toggle",
+        "power.neoorigins.classic_arachnid_master_of_webs.description": "You navigate cobweb perfectly, and are able to climb in them. When you hit an enemy in melee, they get stuck in cobweb for a while. Non-arthropods stuck in cobweb will be sensed by you. You are able to craft cobweb from string.",
+        "power.neoorigins.classic_arachnid_master_of_webs.name": "Master of Webs",
+        "power.neoorigins.classic_arachnid_wall_climbing.description": "Climb walls while climbing is on.",
+        "power.neoorigins.classic_arachnid_wall_climbing.name": "Wall Climbing",
+        "power.neoorigins.classic_arachnid_web_climbing.description": "Climb inside cobweb while climbing is on.",
+        "power.neoorigins.classic_arachnid_web_climbing.name": "Web Climbing",
+        "power.neoorigins.classic_arachnid_web_sense.description": "Non-arthropods stuck in cobweb glow for you.",
+        "power.neoorigins.classic_arachnid_web_sense.name": "Web Sense",
+        "power.neoorigins.classic_arachnid_webbing.description": "When you hit an enemy in melee, they get stuck in cobweb. Six second cooldown.",
+        "power.neoorigins.classic_arachnid_webbing.name": "Webbing",
+        "power.neoorigins.classic_archer_agility.description": "You can move quicker than others while drawing your bow.",
+        "power.neoorigins.classic_archer_agility.name": "Agility",
+        "power.neoorigins.classic_avian_featherweight.description": "You fall as gently to the ground as a feather would, unless you sneak.",
+        "power.neoorigins.classic_avian_featherweight.name": "Featherweight",
+        "power.neoorigins.classic_avian_fresh_air.description": "When sleeping, your bed needs to be at an altitude of at least 86 blocks, so you can breathe fresh air.",
+        "power.neoorigins.classic_avian_fresh_air.name": "Fresh Air",
+        "power.neoorigins.classic_avian_lay_eggs.description": "Whenever you wake up in the morning, you will lay an egg.",
+        "power.neoorigins.classic_avian_lay_eggs.name": "Oviparous",
+        "power.neoorigins.classic_avian_like_air.description": "Modifiers to your walking speed also apply while you're airborne.",
+        "power.neoorigins.classic_avian_like_air.name": "Like Air",
+        "power.neoorigins.classic_avian_tailwind.description": "You are a little bit quicker on foot than others.",
+        "power.neoorigins.classic_avian_tailwind.name": "Tailwind",
+        "power.neoorigins.classic_avian_vegetarian.description": "You can't digest any meat.",
+        "power.neoorigins.classic_avian_vegetarian.name": "Vegetarian",
+        "power.neoorigins.classic_beastmaster_fauna_friends.description": "Animals you tame permanently gain +2 hearts of max health and extra movement speed.",
+        "power.neoorigins.classic_beastmaster_fauna_friends.name": "Fauna Friends",
+        "power.neoorigins.classic_blazeling_burning_wrath.description": "When on fire, you deal additional damage with your attacks.",
+        "power.neoorigins.classic_blazeling_burning_wrath.name": "Burning Wrath",
+        "power.neoorigins.classic_blazeling_flame_particles.description": "Particles drift off your body.",
+        "power.neoorigins.classic_blazeling_flame_particles.name": "Flame Particles",
+        "power.neoorigins.classic_blazeling_hotblooded.description": "Due to your hot body, venoms burn up, making you immune to poison and hunger status effects.",
+        "power.neoorigins.classic_blazeling_hotblooded.name": "Hotblooded",
+        "power.neoorigins.classic_blazeling_nether_inhabitant.description": "Your natural spawn will be in the Nether.",
+        "power.neoorigins.classic_blazeling_nether_inhabitant.name": "Nether Inhabitant",
+        "power.neoorigins.classic_blazeling_snowball_damage.description": "Snowballs hurt you.",
+        "power.neoorigins.classic_blazeling_snowball_damage.name": "Snowball Weakness",
+        "power.neoorigins.classic_damage_from_potions.description": "Drinking a potion hurts you.",
+        "power.neoorigins.classic_damage_from_potions.name": "Potion Sickness",
+        "power.neoorigins.classic_elytrian_aerial_combatant.description": "You deal substantially more damage while in Elytra flight.",
+        "power.neoorigins.classic_elytrian_aerial_combatant.name": "Aerial Combatant",
+        "power.neoorigins.classic_elytrian_brittle_bones.description": "You take more damage from falling and flying into blocks.",
+        "power.neoorigins.classic_elytrian_brittle_bones.name": "Brittle Bones",
+        "power.neoorigins.classic_elytrian_claustrophobia.description": "Being somewhere with a low ceiling will weaken you and make you slower.",
+        "power.neoorigins.classic_elytrian_claustrophobia.name": "Claustrophobia",
+        "power.neoorigins.classic_elytrian_gift_of_the_winds.description": "Every 30 seconds, you are able to launch about 20 blocks up into the air.",
+        "power.neoorigins.classic_elytrian_gift_of_the_winds.name": "Gift of the Winds",
+        "power.neoorigins.classic_elytrian_need_for_mobility.description": "You can not wear any heavy armor (armor with protection values higher than chainmail).",
+        "power.neoorigins.classic_elytrian_need_for_mobility.name": "Need for Mobility",
+        "power.neoorigins.classic_enderian_ender_particles.description": "Particles drift off your body.",
+        "power.neoorigins.classic_enderian_ender_particles.name": "Ender Particles",
+        "power.neoorigins.classic_enderian_gourd_blindness.description": "Anyone wearing a carved pumpkin is invisible to you.",
+        "power.neoorigins.classic_enderian_gourd_blindness.name": "Gourd Blindness",
+        "power.neoorigins.classic_enderian_scared_of_gourds.description": "You are afraid of pumpkins. For a good reason. You can't eat pumpkin pie, and you can't see anyone wearing a carved pumpkin.",
+        "power.neoorigins.classic_enderian_scared_of_gourds.name": "Scared of Gourds",
+        "power.neoorigins.classic_enderian_slender_body.description": "You can reach blocks and entities further away.",
+        "power.neoorigins.classic_enderian_slender_body.name": "Slender Body",
+        "power.neoorigins.classic_enderian_slender_reach.description": "You can reach entities further away.",
+        "power.neoorigins.classic_enderian_slender_reach.name": "Slender Reach",
+        "power.neoorigins.classic_enderian_teleportation.description": "Whenever you want, you may throw an ender pearl which deals no damage, allowing you to teleport.",
+        "power.neoorigins.classic_enderian_teleportation.name": "Teleportation",
+        "power.neoorigins.classic_explorer_fit.description": "Sprinting doesn't cause you to exhaust.",
+        "power.neoorigins.classic_explorer_fit.name": "Fit",
+        "power.neoorigins.classic_farmer_bountiful_harvest.description": "Breaking a fully grown crop or a naturally grown log drops its loot one extra time.",
+        "power.neoorigins.classic_farmer_bountiful_harvest.name": "Bountiful Harvest",
+        "power.neoorigins.classic_feline_catlike_appearance.description": "Creepers are scared of you and will only explode if you attack them first.",
+        "power.neoorigins.classic_feline_catlike_appearance.name": "Catlike Appearance",
+        "power.neoorigins.classic_feline_nine_lives.description": "You have 1 less heart of health than humans.",
+        "power.neoorigins.classic_feline_nine_lives.name": "Nine Lives",
+        "power.neoorigins.classic_feline_nocturnal.description": "You can slightly see in the dark when not in water. Toggle with the Night Vision key (default K).",
+        "power.neoorigins.classic_feline_nocturnal.name": "Nocturnal",
+        "power.neoorigins.classic_feline_strong_ankles.description": "You are able to jump higher by jumping while sprinting.",
+        "power.neoorigins.classic_feline_strong_ankles.name": "Strong Ankles",
+        "power.neoorigins.classic_feline_velvet_paws.description": "Your footsteps don't cause any vibrations which could otherwise be picked up by nearby lifeforms.",
+        "power.neoorigins.classic_feline_velvet_paws.name": "Velvet Paws",
+        "power.neoorigins.classic_feline_weak_arms.description": "When not under the effect of a strength potion, you can only mine natural stone if there are at most 2 other natural stone blocks adjacent to it.",
+        "power.neoorigins.classic_feline_weak_arms.name": "Weak Arms",
+        "power.neoorigins.classic_fragile.description": "You have 3 less hearts of health than humans.",
+        "power.neoorigins.classic_fragile.name": "Fragile",
+        "power.neoorigins.classic_merling_air_from_potions.description": "Drinking a potion restores some air.",
+        "power.neoorigins.classic_merling_air_from_potions.name": "Refreshing Drink",
+        "power.neoorigins.classic_merling_aquatic.description": "You count as an aquatic creature, so Impaling hurts you more.",
+        "power.neoorigins.classic_merling_aquatic.name": "Aquatic",
+        "power.neoorigins.classic_merling_conduit_power_on_land.description": "An active conduit gives you Conduit Power on land too, not only in water or rain.",
+        "power.neoorigins.classic_merling_conduit_power_on_land.name": "Conduit Power on Land",
+        "power.neoorigins.classic_merling_fins.description": "Your underwater speed is increased.",
+        "power.neoorigins.classic_merling_fins.name": "Fins",
+        "power.neoorigins.classic_merling_like_water.description": "When underwater, you do not sink to the ground unless you want to.",
+        "power.neoorigins.classic_merling_like_water.name": "Like Water",
+        "power.neoorigins.classic_merling_wet_eyes.description": "Your vision underwater is perfect.",
+        "power.neoorigins.classic_merling_wet_eyes.name": "Wet Eyes",
+        "power.neoorigins.classic_miner_experienced_excavator.description": "Breaking blocks doesn't cause you to exhaust.",
+        "power.neoorigins.classic_miner_experienced_excavator.name": "Experienced Excavator",
+        "power.neoorigins.classic_miner_mining_expert.description": "You mine material quicker than others with your pickaxe.",
+        "power.neoorigins.classic_miner_mining_expert.name": "Mining Expert",
+        "power.neoorigins.classic_phantom_fast_metabolism.description": "Being phantomized causes you to become hungry.",
+        "power.neoorigins.classic_phantom_fast_metabolism.name": "Fast Metabolism",
+        "power.neoorigins.classic_phantom_form_hunger_gate.description": "Phantom form ends when you are too hungry to sprint.",
+        "power.neoorigins.classic_phantom_form_hunger_gate.name": "Phantom Form Hunger",
+        "power.neoorigins.classic_phantom_form_state.description": "Whether you are phantomized.",
+        "power.neoorigins.classic_phantom_form_state.name": "Phantom Form State",
+        "power.neoorigins.classic_phantom_invisibility.description": "While phantomized, you are invisible.",
+        "power.neoorigins.classic_phantom_invisibility.name": "Invisibility",
+        "power.neoorigins.classic_phantom_phantom_form.description": "You can switch between human and phantom form at will, but only while you are saturated enough to sprint.",
+        "power.neoorigins.classic_phantom_phantom_form.name": "Phantom Form",
+        "power.neoorigins.classic_phantom_phasing.description": "While phantomized, you can walk through solid material, except Obsidian.",
+        "power.neoorigins.classic_phantom_phasing.name": "Phasing",
+        "power.neoorigins.classic_phantom_photoallergic.description": "You begin to burn in daylight if you are not invisible.",
+        "power.neoorigins.classic_phantom_photoallergic.name": "Photoallergic",
+        "power.neoorigins.classic_phantom_translucent.description": "Your skin is translucent.",
+        "power.neoorigins.classic_phantom_translucent.name": "Translucent",
+        "power.neoorigins.classic_rancher_scavenging.description": "Animals you kill drop twice the material.",
+        "power.neoorigins.classic_rancher_scavenging.name": "Scavenging",
+        "power.neoorigins.classic_rancher_twin_births.description": "Animals you breed always produce two babies.",
+        "power.neoorigins.classic_rancher_twin_births.name": "Twin Births",
+        "power.neoorigins.classic_rogue_stealth_descriptor.description": "Sneak for 10 seconds to turn invisible. You stay invisible while sneaking and for 2 seconds after you stand up.",
+        "power.neoorigins.classic_rogue_stealth_descriptor.name": "Vanish",
+        "power.neoorigins.classic_shulk_hoarder.description": "You have access to an additional 9 slots of inventory, which keep the items on death.",
+        "power.neoorigins.classic_shulk_hoarder.name": "Hoarder",
+        "power.neoorigins.classic_shulk_large_appetite.description": "You exhaust much quicker than others, thus requiring you to eat more.",
+        "power.neoorigins.classic_shulk_large_appetite.name": "Large Appetite",
+        "power.neoorigins.classic_shulk_strong_arms.description": "You are strong enough to break natural stones without using a pickaxe.",
+        "power.neoorigins.classic_shulk_strong_arms.name": "Strong Arms",
+        "power.neoorigins.classic_shulk_sturdy_skin.description": "Even without wearing armor, your skin provides natural protection.",
+        "power.neoorigins.classic_shulk_sturdy_skin.name": "Sturdy Skin",
+        "power.neoorigins.classic_shulk_unwieldy.description": "The way your hands are formed provide no way of holding a shield upright.",
+        "power.neoorigins.classic_shulk_unwieldy.name": "Unwieldy",
+        "power.neoorigins.classic_warrior_shield_wield.description": "You are slowed down less when protecting yourself with a shield.",
+        "power.neoorigins.classic_warrior_shield_wield.name": "Shield Wield",
+        "power.neoorigins.classic_water_vulnerability.description": "You receive damage over time while in contact with water.",
+        "power.neoorigins.classic_water_vulnerability.name": "Hydrophobia",
+        "power.neoorigins.personal_dimension.not_enough_xp": "You need %s experience levels to enter your personal space.",
+        "power.neoorigins.personal_dimension.unavailable": "The personal space dimension is not loaded on this server.",
+        "power.neoorigins.summon_minion.no_resource": "Not enough power to summon!"
+      },
+      "changed": {
+        "origins.neoorigins.class_cook.description": [
+          "A culinary expert whose crafted food is more nourishing and who gains bonus XP from smoking.",
+          "A culinary expert whose crafted and cooked food is more nourishing."
+        ],
+        "power.neoorigins.abyssal_summon_guardian.description": [
+          "Summons a guardian to fight for you. Max 2 at once. Costs 5 essence. 20-second cooldown. You take 1 damage if it dies in combat.",
+          "Summons a guardian to fight for you. Max 2 at once. 20-second cooldown. You take 1 damage if it dies in combat."
+        ],
+        "power.neoorigins.air_mage_whirlwind.description": [
+          "Hurl an air bolt that spawns a tornado on impact — pulls, lifts, and spins nearby entities for four seconds. Costs 4 mana.",
+          "Hurl an air bolt that spawns a tornado on impact: it pulls, lifts, and spins nearby entities for four seconds. Costs 40 mana."
+        ],
+        "power.neoorigins.arachnid_cobweb_projectile.description": [
+          "Throws a cobweb that places itself on impact, tangling anything it lands on. Costs 2 energy.",
+          "Throws a cobweb that places itself on impact, tangling anything it lands on. Costs 20 energy."
+        ],
+        "power.neoorigins.avian_keen_sight.description": [
+          "Sharpened eyes — see a little better in the dark.",
+          "Sharpened eyes — see a little better in the dark. Toggle with the Night Vision key (default K)."
+        ],
+        "power.neoorigins.blazeling_firebolt.description": [
+          "Hurl a small fireball in the direction you're looking. Costs 2 energy. 4-second cooldown.",
+          "Hurl a small fireball in the direction you're looking. Costs 20 energy. 4-second cooldown."
+        ],
+        "power.neoorigins.cinderborn_fireball.description": [
+          "Hurls a burst of 4 small fireballs in the direction you're looking. Costs 3 stamina. 5-second cooldown.",
+          "Hurls a burst of 4 small fireballs in the direction you're looking. Costs 30 stamina. 5-second cooldown."
+        ],
+        "power.neoorigins.class_archer_hawk_eye.description": [
+          "Sees more clearly in low light — the hunter's gift.",
+          "Sees more clearly in low light — the hunter's gift. Toggle with the Night Vision key (default K)."
+        ],
+        "power.neoorigins.class_beastmaster_diffusal.description": [
+          "Potion effects you receive are shared with nearby tamed animals.",
+          "Beneficial effects you receive are shared with your tamed animals within 16 blocks."
+        ],
+        "power.neoorigins.class_beastmaster_potions.description": [
+          "All potion effects last 50% longer.",
+          "Every effect on you lasts 50% longer, harmful ones included."
+        ],
+        "power.neoorigins.class_berserker_damage.description": [
+          "+3 attack damage with all weapons.",
+          "+3 melee attack damage."
+        ],
+        "power.neoorigins.class_berserker_reckless.description": [
+          "-2 natural armor — the rage forgets to guard.",
+          "-2 armor: the rage forgets to guard."
+        ],
+        "power.neoorigins.class_blacksmith_quality.description": [
+          "Equipment you craft receives bonus attributes — toughness, damage, or mining speed.",
+          "Equipment you craft is superior: weapons gain +20% attack damage, each armor piece +1 armor toughness, tools +25% mining efficiency (boosts the Efficiency enchantment), and everything +10% durability."
+        ],
+        "power.neoorigins.class_blacksmith_repairs.description": [
+          "Anvil repairs cost less and restore more durability.",
+          "Anvil work costs half the experience levels (minimum 1)."
+        ],
+        "power.neoorigins.class_cleric_divine_sight.description": [
+          "Sees more clearly in low light — a gift from above.",
+          "Sees more clearly in low light — a gift from above. Toggle with the Night Vision key (default K)."
+        ],
+        "power.neoorigins.class_cleric_potions.description": [
+          "All potion effects last twice as long.",
+          "Every effect on you lasts twice as long, harmful ones included."
+        ],
+        "power.neoorigins.class_cook_food.description": [
+          "Food you craft provides bonus hunger and saturation.",
+          "Food you craft or take out of a furnace or smoker gives +1 hunger point and +0.5 saturation."
+        ],
+        "power.neoorigins.class_cook_seasoned_palate.description": [
+          "Potion effects on you last 25% longer.",
+          "Every effect on you lasts 25% longer, harmful ones included."
+        ],
+        "power.neoorigins.class_cook_smoker_xp.description": [
+          "Gains double XP from cooking food in a smoker.",
+          "Food you take out of a furnace or smoker gives an extra +2 hunger points and +0.5 saturation."
+        ],
+        "power.neoorigins.class_fisher_swim_speed.description": [
+          "+15% movement speed while in water.",
+          "+15% swim speed."
+        ],
+        "power.neoorigins.class_herbalist_green_thumb.description": [
+          "Bone meal applications grow an extra stage.",
+          "Each use of bone meal applies twice."
+        ],
+        "power.neoorigins.class_herbalist_harvest_bonus.description": [
+          "Crops yield 50% more when harvested.",
+          "Breaking a fully grown crop or a naturally grown log drops its loot one extra time."
+        ],
+        "power.neoorigins.class_herbalist_starting_seeds.description": [
+          "Spawn with wheat seeds to start your garden.",
+          "Start with a wheat seed to begin your garden."
+        ],
+        "power.neoorigins.class_mason_block_reach.description": [
+          "+1 block placement reach — a mason's arm knows where the wall ends.",
+          "+1 block reach for breaking, placing and using blocks: a mason's arm knows where the wall ends."
+        ],
+        "power.neoorigins.class_merchant_lucky_trader.description": [
+          "+1 Luck — good fortune finds a good haggler.",
+          "+1 Luck for better fishing catches, and trades cost about 10% less: at least 1 off anything costing 2 or more."
+        ],
+        "power.neoorigins.class_merchant_rare_loot.description": [
+          "Wandering traders offer you master-tier villager trades and a chance at rare treasure.",
+          "Each wandering trader you meet adds 3 trades for you from a set list of unenchanted master-tier goods, with a 25% chance of a rare treasure trade."
+        ],
+        "power.neoorigins.class_merchant_silver_tongue.description": [
+          "Potion effects on you last 15% longer — hospitality lingers.",
+          "Every effect on you lasts 15% longer, harmful ones included: hospitality lingers."
+        ],
+        "power.neoorigins.class_merchant_trades.description": [
+          "Villager trades never deplete for you.",
+          "Every 2 seconds, villagers within 8 blocks of you restock their trades, for anyone trading with them."
+        ],
+        "power.neoorigins.class_miner_deep_sense.description": [
+          "Sees more clearly in the dark — years underground sharpen the eyes.",
+          "Sees more clearly in the dark — years underground sharpen the eyes. Toggle with the Night Vision key (default K)."
+        ],
+        "power.neoorigins.class_miner_efficiency.description": [
+          "Uses 30% less hunger while mining and exploring.",
+          "Uses 30% less hunger from every source."
+        ],
+        "power.neoorigins.class_paladin_beacon_regen.description": [
+          "Slowly regenerates while within 8 blocks of a beacon.",
+          "Slowly regenerates while within 8 blocks of an active beacon."
+        ],
+        "power.neoorigins.class_rogue_sneaky.description": [
+          "Your nameplate is never visible through walls and mobs have a much harder time detecting you.",
+          "Mobs only notice you from within 30% of their usual range."
+        ],
+        "power.neoorigins.class_scout_trail_rations.description": [
+          "Spawn with a loaf of bread for the road.",
+          "Start with a loaf of bread for the road, given once when you pick this class."
+        ],
+        "power.neoorigins.class_warrior_battle_stance.description": [
+          "+2 natural armor — a fighter's poise turns lesser blows.",
+          "+2 armor: a fighter's poise turns lesser blows."
+        ],
+        "power.neoorigins.class_warrior_battle_stance.name": [
+          "Battle Stance",
+          "Battle-Hardened"
+        ],
+        "power.neoorigins.class_warrior_damage.description": [
+          "+1 attack damage with all weapons.",
+          "+1 melee attack damage."
+        ],
+        "power.neoorigins.darkness_mage_shadow_orb.description": [
+          "Place a shadow orb at your location that inflicts Darkness and Blindness on nearby enemies. Up to 3 orbs active at once. Costs 3 mana. 5-second cooldown.",
+          "Place a shadow orb at your location that inflicts Darkness and Blindness on nearby enemies. Up to 3 orbs active at once. 5-second cooldown."
+        ],
+        "power.neoorigins.darkness_mage_shadow_step.description": [
+          "Teleport to where you're looking, up to 24 blocks away. Costs 2 mana. 4-second cooldown.",
+          "Teleport to where you're looking, up to 24 blocks away. 4-second cooldown."
+        ],
+        "power.neoorigins.draconic_active_fireball.description": [
+          "Breathes a burst of 4 small fireballs in the direction you're looking. Costs 3 stamina. 4-second cooldown.",
+          "Breathes a burst of 4 small fireballs in the direction you're looking. Costs 30 stamina. 4-second cooldown."
+        ],
+        "power.neoorigins.earth_mage_ground_slam.description": [
+          "Slam the earth, dealing 6 damage and knocking back all nearby entities. Costs 3 mana. 6-second cooldown.",
+          "Slam the earth, dealing 6 damage and knocking back all nearby entities. 6-second cooldown."
+        ],
+        "power.neoorigins.enderian_teleport.description": [
+          "Teleport to where you're looking — up to 50 blocks. Costs 2 energy. 3-second cooldown.",
+          "Teleport to where you're looking — up to 50 blocks. 3-second cooldown."
+        ],
+        "power.neoorigins.enderite_phase.description": [
+          "Phases through solid walls. Costs 3 energy. 10-second cooldown.",
+          "Phases through solid walls. 10-second cooldown."
+        ],
+        "power.neoorigins.enderite_teleport.description": [
+          "Teleports up to 32 blocks in the direction you're looking. Costs 2 energy. 3-second cooldown.",
+          "Teleports up to 32 blocks in the direction you're looking. 3-second cooldown."
+        ],
+        "power.neoorigins.feline_active_launch.description": [
+          "Pounces you powerfully in the direction you're looking. Costs 2 energy. 4-second cooldown.",
+          "Pounces you powerfully in the direction you're looking. Costs 20 energy. 4-second cooldown."
+        ],
+        "power.neoorigins.fire_mage_fireball.description": [
+          "Hurl a volley of four small fireballs in the direction you're looking. Costs 3 mana. 4-second cooldown.",
+          "Hurl a volley of four small fireballs in the direction you're looking. Costs 30 mana. 4-second cooldown."
+        ],
+        "power.neoorigins.fire_mage_inferno_burst.description": [
+          "Release a burst of flame that damages all nearby enemies. Costs 3 mana. 8-second cooldown.",
+          "Release a burst of flame that damages all nearby enemies. Costs 30 mana. 8-second cooldown."
+        ],
+        "power.neoorigins.frostborn_freeze_aura.description": [
+          "Blasts nearby enemies with extreme slowness. Costs 2 stamina. 10-second cooldown.",
+          "Blasts nearby enemies with extreme slowness. Costs 20 stamina. 10-second cooldown."
+        ],
+        "power.neoorigins.golem_ground_slam.description": [
+          "Slam the earth with iron fists — 4 damage and Slowness II for 4 seconds to all nearby enemies in a 5-block radius. Costs 3 stamina. 7-second cooldown.",
+          "Slam the earth with iron fists — 4 damage and Slowness II for 4 seconds to all nearby enemies in a 5-block radius. Costs 30 stamina. 7-second cooldown."
+        ],
+        "power.neoorigins.gorgon_petrifying_gaze.description": [
+          "Freezes all nearby enemies with Slowness V. Costs 3 stamina. 15-second cooldown.",
+          "Freezes all nearby enemies with Slowness V. Costs 30 stamina. 15-second cooldown."
+        ],
+        "power.neoorigins.gravity_mage_repulse.description": [
+          "Release a gravitational shockwave that blasts all nearby entities away. Costs 3 mana. 4-second cooldown.",
+          "Release a gravitational shockwave that blasts all nearby entities away. Costs 30 mana. 4-second cooldown."
+        ],
+        "power.neoorigins.gravity_mage_well.description": [
+          "Fire a dark orb that collapses into a black hole on impact. Nearby entities are pulled toward its center and take damage for four seconds. Costs 4 mana. 20-second cooldown.",
+          "Fire a dark orb that collapses into a black hole on impact. Nearby entities are pulled toward its center and take damage for four seconds. Costs 40 mana. 20-second cooldown."
+        ],
+        "power.neoorigins.hiveling_sting.description": [
+          "Fires a venomous bolt at your target. Costs 1 energy. 6-second cooldown.",
+          "Fires a venomous bolt at your target. Costs 10 energy. 6-second cooldown."
+        ],
+        "power.neoorigins.kraken_ink_shot.description": [
+          "Fires a bolt of concentrated ink that heavily slows enemies in a 5-block radius. Costs 2 essence. 8-second cooldown.",
+          "Fires a bolt of concentrated ink that heavily slows enemies in a 5-block radius. Costs 20 essence. 8-second cooldown."
+        ],
+        "power.neoorigins.kraken_summon_guardian.description": [
+          "Summons a guardian to fight for you. Max 2 at once. Costs 5 essence. 20-second cooldown. You take 1 damage if it dies in combat.",
+          "Summons a guardian to fight for you. Max 2 at once. 20-second cooldown. You take 1 damage if it dies in combat."
+        ],
+        "power.neoorigins.kraken_tentacle_lash.description": [
+          "Fires a shadow bolt that blinds and slows all enemies in a 6-block radius. Costs 2 essence. 6-second cooldown.",
+          "Fires a shadow bolt that blinds and slows all enemies in a 6-block radius. Costs 20 essence. 6-second cooldown."
+        ],
+        "power.neoorigins.necromancer_summon_skeleton.description": [
+          "Summons a skeleton archer to fight for you. Max 3 at once. Costs 4 essence. 20-second cooldown. You take 1 damage if it dies in combat.",
+          "Summons a skeleton archer to fight for you. Max 3 at once. 20-second cooldown. You take 1 damage if it dies in combat."
+        ],
+        "power.neoorigins.necromancer_summon_wither.description": [
+          "Summons a wither skeleton to fight for you. Max 2 at once. Costs 6 essence. 30-second cooldown. You take 1 damage if it dies in combat.",
+          "Summons a wither skeleton to fight for you. Max 2 at once. 30-second cooldown. You take 1 damage if it dies in combat."
+        ],
+        "power.neoorigins.revenant_active_bolt.description": [
+          "Fires a bolt of withering energy that explodes into an area of harmful mist. Costs 1 energy. 4-second cooldown.",
+          "Fires a bolt of withering energy that explodes into an area of harmful mist. Costs 10 energy. 4-second cooldown."
+        ],
+        "power.neoorigins.sculkborn_darkness_aura.description": [
+          "Fires a sonic pulse that leaves a lingering field of Darkness in its wake. Costs 3 stamina. 15-second cooldown.",
+          "Fires a sonic pulse that leaves a lingering field of Darkness in its wake. Costs 30 stamina. 15-second cooldown."
+        ],
+        "power.neoorigins.sculkborn_sonic_bolt.description": [
+          "Fires a devastating sonic bolt that hits in a 7-block radius. Costs 2 stamina. 6-second cooldown.",
+          "Fires a devastating sonic bolt that hits in a 7-block radius. Costs 20 stamina. 6-second cooldown."
+        ],
+        "power.neoorigins.shulk_levitation_burst.description": [
+          "Active: release a burst of levitation shells — nearby enemies float upward for 3 seconds. Costs 2 stamina. 8-second cooldown.",
+          "Active: release a burst of levitation shells — nearby enemies float upward for 3 seconds. Costs 20 stamina. 8-second cooldown."
+        ],
+        "power.neoorigins.shulk_shell_retreat.description": [
+          "Active: vanish into your shell and reappear up to 12 blocks away. Costs 3 stamina. 10-second cooldown.",
+          "Active: vanish into your shell and reappear up to 12 blocks away. Costs 30 stamina. 10-second cooldown."
+        ],
+        "power.neoorigins.sporeling_spore_cloud.description": [
+          "Fires a spore projectile that erupts into a lingering cloud of poisonous spores. Costs 3 vitality. 12-second cooldown.",
+          "Fires a spore projectile that erupts into a lingering cloud of poisonous spores. Costs 30 vitality. 12-second cooldown."
+        ],
+        "power.neoorigins.strider_stampede.description": [
+          "Charge forward on thick legs. Costs 2 stamina. 4-second cooldown.",
+          "Charge forward on thick legs. Costs 20 stamina. 4-second cooldown."
+        ],
+        "power.neoorigins.sylvan_active_root.description": [
+          "Roots all nearby creatures in place with powerful Slowness VI for 4 seconds. Costs 2 vitality. 200-tick cooldown.",
+          "Roots all nearby creatures in place with powerful Slowness VI for 4 seconds. Costs 20 vitality. 200-tick cooldown."
+        ],
+        "power.neoorigins.tamer_tame_mob.description": [
+          "Look at a hostile mob and activate to bend it to your will. It will follow you and defend you. Max 4 tamed mobs. Costs 3 essence. 10-second cooldown.",
+          "Look at a hostile mob and activate to bend it to your will. It will follow you and defend you. Max 4 tamed mobs. Costs 30 essence. 10-second cooldown."
+        ],
+        "power.neoorigins.umbral_active_dash.description": [
+          "Bursts forward at high speed in the direction you're moving. Costs 2 energy. 60-tick cooldown.",
+          "Bursts forward at high speed in the direction you're moving. Costs 20 energy. 60-tick cooldown."
+        ],
+        "power.neoorigins.umbral_shadow_orb.description": [
+          "Place an invisible orb that plunges a 28-block radius into Darkness. Up to 4 orbs active at once; placing a new one removes the oldest. Costs 2 energy. 60-tick cooldown.",
+          "Place an invisible orb that plunges a 28-block radius into Darkness. Up to 4 orbs active at once; placing a new one removes the oldest. 60-tick cooldown."
+        ],
+        "power.neoorigins.verdant_harvest_bonus.description": [
+          "Breaking mature crops or logs yields one additional set of drops.",
+          "Breaking a fully grown crop or a naturally grown log yields one additional set of drops."
+        ],
+        "power.neoorigins.voidwalker_active_phase.description": [
+          "Phase through a solid wall in the direction you're looking. Costs 3 energy. 80-tick cooldown.",
+          "Phase through a solid wall in the direction you're looking. 80-tick cooldown."
+        ],
+        "power.neoorigins.voidwalker_active_teleport.description": [
+          "Blinks to where you are looking (up to 24 blocks). Costs 2 energy. 80-tick cooldown.",
+          "Blinks to where you are looking (up to 24 blocks). 80-tick cooldown."
+        ],
+        "power.neoorigins.warden_sonic_boom.description": [
+          "Fires a devastating sonic blast (8 magic damage + Slowness III in a 10-block area). Costs 4 stamina. 20-second cooldown.",
+          "Fires a devastating sonic blast (8 magic damage + Slowness III in a 10-block area). Costs 40 stamina. 20-second cooldown."
+        ],
+        "power.neoorigins.water_mage_healing_mist.description": [
+          "Release a healing wave that restores 6 HP to you and nearby players. Costs 3 mana. 10-second cooldown.",
+          "Release a healing wave that restores 6 HP to you and nearby players. Costs 30 mana. 10-second cooldown."
+        ]
+      },
+      "removed": {},
+      "official_locales": [
+        "de_de",
+        "en_us",
+        "es_es",
+        "fr_fr",
+        "it_it",
+        "ja_jp",
+        "ko_kr",
+        "pl_pl",
+        "pt_br",
+        "ru_ru",
+        "uk_ua",
+        "zh_cn"
+      ],
+      "jar_sha256": "e5cac2469729ddc8b08dbfe94df9d035f51b86b240f58ce14145f9d1a821edf7"
+    },
+    "26.3": {
+      "english_old": 2535,
+      "english_new": 2773,
+      "added": {
+        "biome.neoorigins.personal_space": "Personal Space",
+        "gui.neoorigins.editor.bar_sizes_header": "Resource Bar Sizes",
+        "gui.neoorigins.info.other_powers": "Other Powers",
+        "gui.neoorigins.info.other_powers.description": "Powers that don't come from your origins, such as ones granted by a command, the server or another mod.",
+        "gui.neoorigins.picker.claimed": "Claimed",
+        "gui.neoorigins.picker.claimed_by": "Claimed by %s",
+        "message.neoorigins.build_protected": "You can't build here",
+        "neoorigins.classic_mode.hidden_class": "Your class, %s, is not part of classic mode. Reset it to choose a classic class: use an Orb of Class, or ask an admin to run %s.",
+        "neoorigins.classic_mode.hidden_origin": "Your origin, %s, is not part of classic mode. Reset it to choose a classic origin: use an Orb of Origin, or ask an admin to run %s.",
+        "neoorigins.configuration.air_mage_apex_speed": "Air Mage Apex Speed",
+        "neoorigins.configuration.air_mage_zephyr": "Air Mage Zephyr",
+        "neoorigins.configuration.armor_items": "Armor items",
+        "neoorigins.configuration.avian_apex_speed": "Avian Apex Speed",
+        "neoorigins.configuration.bonus_armor_toughness": "Bonus armor toughness",
+        "neoorigins.configuration.bonus_attack_damage": "Bonus attack damage",
+        "neoorigins.configuration.bonus_mining_speed": "Bonus mining speed",
+        "neoorigins.configuration.class_farmer": "Farmer",
+        "neoorigins.configuration.class_rancher": "Rancher",
+        "neoorigins.configuration.class_titan_heavy_steps": "Class Titan Heavy Steps",
+        "neoorigins.configuration.classic_mode": "Classic mode",
+        "neoorigins.configuration.draconic_apex_speed": "Draconic Apex Speed",
+        "neoorigins.configuration.durability_multiplier": "Durability multiplier",
+        "neoorigins.configuration.elytrian_ascended_speed": "Elytrian Ascended Speed",
+        "neoorigins.configuration.enderite_ascended_speed": "Enderite Ascended Speed",
+        "neoorigins.configuration.excluded_items": "Excluded items",
+        "neoorigins.configuration.feline_apex_speed": "Feline Apex Speed",
+        "neoorigins.configuration.gorgon_apex_speed": "Gorgon Apex Speed",
+        "neoorigins.configuration.hide_folded_wings": "Hide folded wings",
+        "neoorigins.configuration.hiveling_ascended_speed": "Hiveling Ascended Speed",
+        "neoorigins.configuration.human_ascended_speed": "Human Ascended Speed",
+        "neoorigins.configuration.inchling_ascended_speed": "Inchling Ascended Speed",
+        "neoorigins.configuration.monster_tamer_apex_speed": "Monster Tamer Apex Speed",
+        "neoorigins.configuration.phantom_ascended_speed": "Phantom Ascended Speed",
+        "neoorigins.configuration.respect_build_protection": "Respect build protection",
+        "neoorigins.configuration.show_resource_labels": "Show resource bar names",
+        "neoorigins.configuration.show_resource_values": "Show resource bar values",
+        "neoorigins.configuration.stamina_change": "Stamina change",
+        "neoorigins.configuration.strider_ascended_speed": "Strider Ascended Speed",
+        "neoorigins.configuration.sylvan_apex_speed": "Sylvan Apex Speed",
+        "neoorigins.configuration.tiny_ascended_speed": "Tiny Ascended Speed",
+        "neoorigins.configuration.tool_items": "Tool items",
+        "neoorigins.configuration.umbral_apex_speed": "Umbral Apex Speed",
+        "neoorigins.configuration.unique_origin_layers": "Unique origin layers",
+        "neoorigins.configuration.upgrade_announcements": "Upgrade announcements",
+        "neoorigins.configuration.upgrade_announcements.mode": "Announcement audience",
+        "neoorigins.configuration.upkeep_interval": "Upkeep interval (ticks)",
+        "neoorigins.configuration.vampire_evolved_speed": "Vampire Evolved Speed",
+        "neoorigins.configuration.verdant_ascended_speed": "Verdant Ascended Speed",
+        "neoorigins.configuration.weapon_items": "Weapon items",
+        "neoorigins.configuration.wings": "Wings",
+        "neoorigins.configuration.world_protection": "World protection",
+        "origins.neoorigins.class_farmer.description": "Farmers have been known to provide everyone with food for as long as anyone can remember.",
+        "origins.neoorigins.class_farmer.name": "Farmer",
+        "origins.neoorigins.class_rancher.description": "Making the most of animals, Ranchers are able to gather many useful resources.",
+        "origins.neoorigins.class_rancher.name": "Rancher",
+        "origins.neoorigins.classic.arachnid.description": "Their climbing abilities and the ability to trap their foes in spiderweb make the Arachnid perfect hunters.",
+        "origins.neoorigins.classic.arachnid.name": "Arachnid",
+        "origins.neoorigins.classic.avian.description": "The Avian race has lost their ability to fly a long time ago. Now these peaceful creatures can be seen gliding from one place to another.",
+        "origins.neoorigins.classic.avian.name": "Avian",
+        "origins.neoorigins.classic.blazeling.description": "Late descendants of the Blaze, the Blazeborn are naturally immune to the perils of the Nether.",
+        "origins.neoorigins.classic.blazeling.name": "Blazeborn",
+        "origins.neoorigins.classic.class_archer.description": "One shot, one kill.",
+        "origins.neoorigins.classic.class_archer.name": "Archer",
+        "origins.neoorigins.classic.class_beastmaster.description": "Beastmasters are solitary people who prefer the company of animals.",
+        "origins.neoorigins.classic.class_beastmaster.name": "Beastmaster",
+        "origins.neoorigins.classic.class_blacksmith.description": "Valued friends of anyone, Blacksmiths are able to create better tools, weapons and armor.",
+        "origins.neoorigins.classic.class_blacksmith.name": "Blacksmith",
+        "origins.neoorigins.classic.class_cleric.description": "They have learned how to channel the magic present in the world and use that to their advantage.",
+        "origins.neoorigins.classic.class_cleric.name": "Cleric",
+        "origins.neoorigins.classic.class_cook.description": "There is no one better to prepare your food than a Cook.",
+        "origins.neoorigins.classic.class_cook.name": "Cook",
+        "origins.neoorigins.classic.class_explorer.description": "Explorers find their way through the most difficult terrain easily and discover hidden landmarks.",
+        "origins.neoorigins.classic.class_explorer.name": "Explorer",
+        "origins.neoorigins.classic.class_lumberjack.description": "Trees should watch out when Lumberjacks are around.",
+        "origins.neoorigins.classic.class_lumberjack.name": "Lumberjack",
+        "origins.neoorigins.classic.class_merchant.description": "Always looking for an additional emerald, Merchants are proficient traders.",
+        "origins.neoorigins.classic.class_merchant.name": "Merchant",
+        "origins.neoorigins.classic.class_miner.description": "Miners are the most proficient at digging up the earth's treasures.",
+        "origins.neoorigins.classic.class_miner.name": "Miner",
+        "origins.neoorigins.classic.class_nitwit.description": "Nitwits aren't really good at anything.",
+        "origins.neoorigins.classic.class_nitwit.name": "Nitwit",
+        "origins.neoorigins.classic.class_rogue.description": "Usually known to be thieves and robbers, rogues are proficient in ambushes and stealth attacks.",
+        "origins.neoorigins.classic.class_rogue.name": "Rogue",
+        "origins.neoorigins.classic.class_warrior.description": "These honorable fighters favor the sword and shield to take down their foes.",
+        "origins.neoorigins.classic.class_warrior.name": "Warrior",
+        "origins.neoorigins.classic.elytrian.description": "Often flying around in the winds, Elytrians are uncomfortable when they don't have enough space above their head.",
+        "origins.neoorigins.classic.elytrian.name": "Elytrian",
+        "origins.neoorigins.classic.enderian.description": "Born as children of the Ender Dragon, Enderians are capable of teleporting but are vulnerable to water.",
+        "origins.neoorigins.classic.enderian.name": "Enderian",
+        "origins.neoorigins.classic.feline.description": "With their cat-like appearance, the Feline scare creepers away. With the dexterity of cats, they always land safely on their feet.",
+        "origins.neoorigins.classic.feline.name": "Feline",
+        "origins.neoorigins.classic.human.description": "A regular human. Your ordinary Minecraft experience awaits.",
+        "origins.neoorigins.classic.human.name": "Human",
+        "origins.neoorigins.classic.merling.description": "These natural inhabitants of the ocean are not used to being out of the water for too long.",
+        "origins.neoorigins.classic.merling.name": "Merling",
+        "origins.neoorigins.classic.phantom.description": "As half-human and half-phantom beings, these creatures can switch between a Phantom and a normal form.",
+        "origins.neoorigins.classic.phantom.name": "Phantom",
+        "origins.neoorigins.classic.shulk.description": "Related to Shulkers, the bodies of the Shulk are outfitted with a protective shell-like skin.",
+        "origins.neoorigins.classic.shulk.name": "Shulk",
+        "power.neoorigins.classic_arachnid_carnivore.description": "Your diet is restricted to meat, you can't eat vegetables.",
+        "power.neoorigins.classic_arachnid_carnivore.name": "Carnivore",
+        "power.neoorigins.classic_arachnid_climbing.description": "You are able to climb up any kind of wall, not just ladders. Press your ability key to turn climbing on or off.",
+        "power.neoorigins.classic_arachnid_climbing.name": "Climbing",
+        "power.neoorigins.classic_arachnid_climbing_toggle.description": "Whether climbing is on.",
+        "power.neoorigins.classic_arachnid_climbing_toggle.name": "Climbing Toggle",
+        "power.neoorigins.classic_arachnid_master_of_webs.description": "You navigate cobweb perfectly, and are able to climb in them. When you hit an enemy in melee, they get stuck in cobweb for a while. Non-arthropods stuck in cobweb will be sensed by you. You are able to craft cobweb from string.",
+        "power.neoorigins.classic_arachnid_master_of_webs.name": "Master of Webs",
+        "power.neoorigins.classic_arachnid_wall_climbing.description": "Climb walls while climbing is on.",
+        "power.neoorigins.classic_arachnid_wall_climbing.name": "Wall Climbing",
+        "power.neoorigins.classic_arachnid_web_climbing.description": "Climb inside cobweb while climbing is on.",
+        "power.neoorigins.classic_arachnid_web_climbing.name": "Web Climbing",
+        "power.neoorigins.classic_arachnid_web_sense.description": "Non-arthropods stuck in cobweb glow for you.",
+        "power.neoorigins.classic_arachnid_web_sense.name": "Web Sense",
+        "power.neoorigins.classic_arachnid_webbing.description": "When you hit an enemy in melee, they get stuck in cobweb. Six second cooldown.",
+        "power.neoorigins.classic_arachnid_webbing.name": "Webbing",
+        "power.neoorigins.classic_archer_agility.description": "You can move quicker than others while drawing your bow.",
+        "power.neoorigins.classic_archer_agility.name": "Agility",
+        "power.neoorigins.classic_avian_featherweight.description": "You fall as gently to the ground as a feather would, unless you sneak.",
+        "power.neoorigins.classic_avian_featherweight.name": "Featherweight",
+        "power.neoorigins.classic_avian_fresh_air.description": "When sleeping, your bed needs to be at an altitude of at least 86 blocks, so you can breathe fresh air.",
+        "power.neoorigins.classic_avian_fresh_air.name": "Fresh Air",
+        "power.neoorigins.classic_avian_lay_eggs.description": "Whenever you wake up in the morning, you will lay an egg.",
+        "power.neoorigins.classic_avian_lay_eggs.name": "Oviparous",
+        "power.neoorigins.classic_avian_like_air.description": "Modifiers to your walking speed also apply while you're airborne.",
+        "power.neoorigins.classic_avian_like_air.name": "Like Air",
+        "power.neoorigins.classic_avian_tailwind.description": "You are a little bit quicker on foot than others.",
+        "power.neoorigins.classic_avian_tailwind.name": "Tailwind",
+        "power.neoorigins.classic_avian_vegetarian.description": "You can't digest any meat.",
+        "power.neoorigins.classic_avian_vegetarian.name": "Vegetarian",
+        "power.neoorigins.classic_beastmaster_fauna_friends.description": "Animals you tame permanently gain +2 hearts of max health and extra movement speed.",
+        "power.neoorigins.classic_beastmaster_fauna_friends.name": "Fauna Friends",
+        "power.neoorigins.classic_blazeling_burning_wrath.description": "When on fire, you deal additional damage with your attacks.",
+        "power.neoorigins.classic_blazeling_burning_wrath.name": "Burning Wrath",
+        "power.neoorigins.classic_blazeling_flame_particles.description": "Particles drift off your body.",
+        "power.neoorigins.classic_blazeling_flame_particles.name": "Flame Particles",
+        "power.neoorigins.classic_blazeling_hotblooded.description": "Due to your hot body, venoms burn up, making you immune to poison and hunger status effects.",
+        "power.neoorigins.classic_blazeling_hotblooded.name": "Hotblooded",
+        "power.neoorigins.classic_blazeling_nether_inhabitant.description": "Your natural spawn will be in the Nether.",
+        "power.neoorigins.classic_blazeling_nether_inhabitant.name": "Nether Inhabitant",
+        "power.neoorigins.classic_blazeling_snowball_damage.description": "Snowballs hurt you.",
+        "power.neoorigins.classic_blazeling_snowball_damage.name": "Snowball Weakness",
+        "power.neoorigins.classic_damage_from_potions.description": "Drinking a potion hurts you.",
+        "power.neoorigins.classic_damage_from_potions.name": "Potion Sickness",
+        "power.neoorigins.classic_elytrian_aerial_combatant.description": "You deal substantially more damage while in Elytra flight.",
+        "power.neoorigins.classic_elytrian_aerial_combatant.name": "Aerial Combatant",
+        "power.neoorigins.classic_elytrian_brittle_bones.description": "You take more damage from falling and flying into blocks.",
+        "power.neoorigins.classic_elytrian_brittle_bones.name": "Brittle Bones",
+        "power.neoorigins.classic_elytrian_claustrophobia.description": "Being somewhere with a low ceiling will weaken you and make you slower.",
+        "power.neoorigins.classic_elytrian_claustrophobia.name": "Claustrophobia",
+        "power.neoorigins.classic_elytrian_gift_of_the_winds.description": "Every 30 seconds, you are able to launch about 20 blocks up into the air.",
+        "power.neoorigins.classic_elytrian_gift_of_the_winds.name": "Gift of the Winds",
+        "power.neoorigins.classic_elytrian_need_for_mobility.description": "You can not wear any heavy armor (armor with protection values higher than chainmail).",
+        "power.neoorigins.classic_elytrian_need_for_mobility.name": "Need for Mobility",
+        "power.neoorigins.classic_enderian_ender_particles.description": "Particles drift off your body.",
+        "power.neoorigins.classic_enderian_ender_particles.name": "Ender Particles",
+        "power.neoorigins.classic_enderian_gourd_blindness.description": "Anyone wearing a carved pumpkin is invisible to you.",
+        "power.neoorigins.classic_enderian_gourd_blindness.name": "Gourd Blindness",
+        "power.neoorigins.classic_enderian_scared_of_gourds.description": "You are afraid of pumpkins. For a good reason. You can't eat pumpkin pie, and you can't see anyone wearing a carved pumpkin.",
+        "power.neoorigins.classic_enderian_scared_of_gourds.name": "Scared of Gourds",
+        "power.neoorigins.classic_enderian_slender_body.description": "You can reach blocks and entities further away.",
+        "power.neoorigins.classic_enderian_slender_body.name": "Slender Body",
+        "power.neoorigins.classic_enderian_slender_reach.description": "You can reach entities further away.",
+        "power.neoorigins.classic_enderian_slender_reach.name": "Slender Reach",
+        "power.neoorigins.classic_enderian_teleportation.description": "Whenever you want, you may throw an ender pearl which deals no damage, allowing you to teleport.",
+        "power.neoorigins.classic_enderian_teleportation.name": "Teleportation",
+        "power.neoorigins.classic_explorer_fit.description": "Sprinting doesn't cause you to exhaust.",
+        "power.neoorigins.classic_explorer_fit.name": "Fit",
+        "power.neoorigins.classic_farmer_bountiful_harvest.description": "Breaking a fully grown crop or a naturally grown log drops its loot one extra time.",
+        "power.neoorigins.classic_farmer_bountiful_harvest.name": "Bountiful Harvest",
+        "power.neoorigins.classic_feline_catlike_appearance.description": "Creepers are scared of you and will only explode if you attack them first.",
+        "power.neoorigins.classic_feline_catlike_appearance.name": "Catlike Appearance",
+        "power.neoorigins.classic_feline_nine_lives.description": "You have 1 less heart of health than humans.",
+        "power.neoorigins.classic_feline_nine_lives.name": "Nine Lives",
+        "power.neoorigins.classic_feline_nocturnal.description": "You can slightly see in the dark when not in water. Toggle with the Night Vision key (default K).",
+        "power.neoorigins.classic_feline_nocturnal.name": "Nocturnal",
+        "power.neoorigins.classic_feline_strong_ankles.description": "You are able to jump higher by jumping while sprinting.",
+        "power.neoorigins.classic_feline_strong_ankles.name": "Strong Ankles",
+        "power.neoorigins.classic_feline_velvet_paws.description": "Your footsteps don't cause any vibrations which could otherwise be picked up by nearby lifeforms.",
+        "power.neoorigins.classic_feline_velvet_paws.name": "Velvet Paws",
+        "power.neoorigins.classic_feline_weak_arms.description": "When not under the effect of a strength potion, you can only mine natural stone if there are at most 2 other natural stone blocks adjacent to it.",
+        "power.neoorigins.classic_feline_weak_arms.name": "Weak Arms",
+        "power.neoorigins.classic_fragile.description": "You have 3 less hearts of health than humans.",
+        "power.neoorigins.classic_fragile.name": "Fragile",
+        "power.neoorigins.classic_merling_air_from_potions.description": "Drinking a potion restores some air.",
+        "power.neoorigins.classic_merling_air_from_potions.name": "Refreshing Drink",
+        "power.neoorigins.classic_merling_aquatic.description": "You count as an aquatic creature, so Impaling hurts you more.",
+        "power.neoorigins.classic_merling_aquatic.name": "Aquatic",
+        "power.neoorigins.classic_merling_conduit_power_on_land.description": "An active conduit gives you Conduit Power on land too, not only in water or rain.",
+        "power.neoorigins.classic_merling_conduit_power_on_land.name": "Conduit Power on Land",
+        "power.neoorigins.classic_merling_fins.description": "Your underwater speed is increased.",
+        "power.neoorigins.classic_merling_fins.name": "Fins",
+        "power.neoorigins.classic_merling_like_water.description": "When underwater, you do not sink to the ground unless you want to.",
+        "power.neoorigins.classic_merling_like_water.name": "Like Water",
+        "power.neoorigins.classic_merling_wet_eyes.description": "Your vision underwater is perfect.",
+        "power.neoorigins.classic_merling_wet_eyes.name": "Wet Eyes",
+        "power.neoorigins.classic_miner_experienced_excavator.description": "Breaking blocks doesn't cause you to exhaust.",
+        "power.neoorigins.classic_miner_experienced_excavator.name": "Experienced Excavator",
+        "power.neoorigins.classic_miner_mining_expert.description": "You mine material quicker than others with your pickaxe.",
+        "power.neoorigins.classic_miner_mining_expert.name": "Mining Expert",
+        "power.neoorigins.classic_phantom_fast_metabolism.description": "Being phantomized causes you to become hungry.",
+        "power.neoorigins.classic_phantom_fast_metabolism.name": "Fast Metabolism",
+        "power.neoorigins.classic_phantom_form_hunger_gate.description": "Phantom form ends when you are too hungry to sprint.",
+        "power.neoorigins.classic_phantom_form_hunger_gate.name": "Phantom Form Hunger",
+        "power.neoorigins.classic_phantom_form_state.description": "Whether you are phantomized.",
+        "power.neoorigins.classic_phantom_form_state.name": "Phantom Form State",
+        "power.neoorigins.classic_phantom_invisibility.description": "While phantomized, you are invisible.",
+        "power.neoorigins.classic_phantom_invisibility.name": "Invisibility",
+        "power.neoorigins.classic_phantom_phantom_form.description": "You can switch between human and phantom form at will, but only while you are saturated enough to sprint.",
+        "power.neoorigins.classic_phantom_phantom_form.name": "Phantom Form",
+        "power.neoorigins.classic_phantom_phasing.description": "While phantomized, you can walk through solid material, except Obsidian.",
+        "power.neoorigins.classic_phantom_phasing.name": "Phasing",
+        "power.neoorigins.classic_phantom_photoallergic.description": "You begin to burn in daylight if you are not invisible.",
+        "power.neoorigins.classic_phantom_photoallergic.name": "Photoallergic",
+        "power.neoorigins.classic_phantom_translucent.description": "Your skin is translucent.",
+        "power.neoorigins.classic_phantom_translucent.name": "Translucent",
+        "power.neoorigins.classic_rancher_scavenging.description": "Animals you kill drop twice the material.",
+        "power.neoorigins.classic_rancher_scavenging.name": "Scavenging",
+        "power.neoorigins.classic_rancher_twin_births.description": "Animals you breed always produce two babies.",
+        "power.neoorigins.classic_rancher_twin_births.name": "Twin Births",
+        "power.neoorigins.classic_rogue_stealth_descriptor.description": "Sneak for 10 seconds to turn invisible. You stay invisible while sneaking and for 2 seconds after you stand up.",
+        "power.neoorigins.classic_rogue_stealth_descriptor.name": "Vanish",
+        "power.neoorigins.classic_shulk_hoarder.description": "You have access to an additional 9 slots of inventory, which keep the items on death.",
+        "power.neoorigins.classic_shulk_hoarder.name": "Hoarder",
+        "power.neoorigins.classic_shulk_large_appetite.description": "You exhaust much quicker than others, thus requiring you to eat more.",
+        "power.neoorigins.classic_shulk_large_appetite.name": "Large Appetite",
+        "power.neoorigins.classic_shulk_strong_arms.description": "You are strong enough to break natural stones without using a pickaxe.",
+        "power.neoorigins.classic_shulk_strong_arms.name": "Strong Arms",
+        "power.neoorigins.classic_shulk_sturdy_skin.description": "Even without wearing armor, your skin provides natural protection.",
+        "power.neoorigins.classic_shulk_sturdy_skin.name": "Sturdy Skin",
+        "power.neoorigins.classic_shulk_unwieldy.description": "The way your hands are formed provide no way of holding a shield upright.",
+        "power.neoorigins.classic_shulk_unwieldy.name": "Unwieldy",
+        "power.neoorigins.classic_warrior_shield_wield.description": "You are slowed down less when protecting yourself with a shield.",
+        "power.neoorigins.classic_warrior_shield_wield.name": "Shield Wield",
+        "power.neoorigins.classic_water_vulnerability.description": "You receive damage over time while in contact with water.",
+        "power.neoorigins.classic_water_vulnerability.name": "Hydrophobia",
+        "power.neoorigins.personal_dimension.not_enough_xp": "You need %s experience levels to enter your personal space.",
+        "power.neoorigins.personal_dimension.unavailable": "The personal space dimension is not loaded on this server.",
+        "power.neoorigins.summon_minion.no_resource": "Not enough power to summon!"
+      },
+      "changed": {
+        "origins.neoorigins.class_cook.description": [
+          "A culinary expert whose crafted food is more nourishing and who gains bonus XP from smoking.",
+          "A culinary expert whose crafted and cooked food is more nourishing."
+        ],
+        "power.neoorigins.abyssal_summon_guardian.description": [
+          "Summons a guardian to fight for you. Max 2 at once. Costs 5 essence. 20-second cooldown. You take 1 damage if it dies in combat.",
+          "Summons a guardian to fight for you. Max 2 at once. 20-second cooldown. You take 1 damage if it dies in combat."
+        ],
+        "power.neoorigins.air_mage_whirlwind.description": [
+          "Hurl an air bolt that spawns a tornado on impact — pulls, lifts, and spins nearby entities for four seconds. Costs 4 mana.",
+          "Hurl an air bolt that spawns a tornado on impact: it pulls, lifts, and spins nearby entities for four seconds. Costs 40 mana."
+        ],
+        "power.neoorigins.arachnid_cobweb_projectile.description": [
+          "Throws a cobweb that places itself on impact, tangling anything it lands on. Costs 2 energy.",
+          "Throws a cobweb that places itself on impact, tangling anything it lands on. Costs 20 energy."
+        ],
+        "power.neoorigins.avian_keen_sight.description": [
+          "Sharpened eyes — see a little better in the dark.",
+          "Sharpened eyes — see a little better in the dark. Toggle with the Night Vision key (default K)."
+        ],
+        "power.neoorigins.blazeling_firebolt.description": [
+          "Hurl a small fireball in the direction you're looking. Costs 2 energy. 4-second cooldown.",
+          "Hurl a small fireball in the direction you're looking. Costs 20 energy. 4-second cooldown."
+        ],
+        "power.neoorigins.cinderborn_fireball.description": [
+          "Hurls a burst of 4 small fireballs in the direction you're looking. Costs 3 stamina. 5-second cooldown.",
+          "Hurls a burst of 4 small fireballs in the direction you're looking. Costs 30 stamina. 5-second cooldown."
+        ],
+        "power.neoorigins.class_archer_hawk_eye.description": [
+          "Sees more clearly in low light — the hunter's gift.",
+          "Sees more clearly in low light — the hunter's gift. Toggle with the Night Vision key (default K)."
+        ],
+        "power.neoorigins.class_beastmaster_diffusal.description": [
+          "Potion effects you receive are shared with nearby tamed animals.",
+          "Beneficial effects you receive are shared with your tamed animals within 16 blocks."
+        ],
+        "power.neoorigins.class_beastmaster_potions.description": [
+          "All potion effects last 50% longer.",
+          "Every effect on you lasts 50% longer, harmful ones included."
+        ],
+        "power.neoorigins.class_berserker_damage.description": [
+          "+3 attack damage with all weapons.",
+          "+3 melee attack damage."
+        ],
+        "power.neoorigins.class_berserker_reckless.description": [
+          "-2 natural armor — the rage forgets to guard.",
+          "-2 armor: the rage forgets to guard."
+        ],
+        "power.neoorigins.class_blacksmith_quality.description": [
+          "Equipment you craft receives bonus attributes — toughness, damage, or mining speed.",
+          "Equipment you craft is superior: weapons gain +20% attack damage, each armor piece +1 armor toughness, tools +25% mining efficiency (boosts the Efficiency enchantment), and everything +10% durability."
+        ],
+        "power.neoorigins.class_blacksmith_repairs.description": [
+          "Anvil repairs cost less and restore more durability.",
+          "Anvil work costs half the experience levels (minimum 1)."
+        ],
+        "power.neoorigins.class_cleric_divine_sight.description": [
+          "Sees more clearly in low light — a gift from above.",
+          "Sees more clearly in low light — a gift from above. Toggle with the Night Vision key (default K)."
+        ],
+        "power.neoorigins.class_cleric_potions.description": [
+          "All potion effects last twice as long.",
+          "Every effect on you lasts twice as long, harmful ones included."
+        ],
+        "power.neoorigins.class_cook_food.description": [
+          "Food you craft provides bonus hunger and saturation.",
+          "Food you craft or take out of a furnace or smoker gives +1 hunger point and +0.5 saturation."
+        ],
+        "power.neoorigins.class_cook_seasoned_palate.description": [
+          "Potion effects on you last 25% longer.",
+          "Every effect on you lasts 25% longer, harmful ones included."
+        ],
+        "power.neoorigins.class_cook_smoker_xp.description": [
+          "Gains double XP from cooking food in a smoker.",
+          "Food you take out of a furnace or smoker gives an extra +2 hunger points and +0.5 saturation."
+        ],
+        "power.neoorigins.class_fisher_swim_speed.description": [
+          "+15% movement speed while in water.",
+          "+15% swim speed."
+        ],
+        "power.neoorigins.class_herbalist_green_thumb.description": [
+          "Bone meal applications grow an extra stage.",
+          "Each use of bone meal applies twice."
+        ],
+        "power.neoorigins.class_herbalist_harvest_bonus.description": [
+          "Crops yield 50% more when harvested.",
+          "Breaking a fully grown crop or a naturally grown log drops its loot one extra time."
+        ],
+        "power.neoorigins.class_herbalist_starting_seeds.description": [
+          "Spawn with wheat seeds to start your garden.",
+          "Start with a wheat seed to begin your garden."
+        ],
+        "power.neoorigins.class_mason_block_reach.description": [
+          "+1 block placement reach — a mason's arm knows where the wall ends.",
+          "+1 block reach for breaking, placing and using blocks: a mason's arm knows where the wall ends."
+        ],
+        "power.neoorigins.class_merchant_lucky_trader.description": [
+          "+1 Luck — good fortune finds a good haggler.",
+          "+1 Luck for better fishing catches, and trades cost about 10% less: at least 1 off anything costing 2 or more."
+        ],
+        "power.neoorigins.class_merchant_rare_loot.description": [
+          "Wandering traders offer you master-tier villager trades and a chance at rare treasure.",
+          "Each wandering trader you meet adds 3 trades for you from a set list of unenchanted master-tier goods, with a 25% chance of a rare treasure trade."
+        ],
+        "power.neoorigins.class_merchant_silver_tongue.description": [
+          "Potion effects on you last 15% longer — hospitality lingers.",
+          "Every effect on you lasts 15% longer, harmful ones included: hospitality lingers."
+        ],
+        "power.neoorigins.class_merchant_trades.description": [
+          "Villager trades never deplete for you.",
+          "Every 2 seconds, villagers within 8 blocks of you restock their trades, for anyone trading with them."
+        ],
+        "power.neoorigins.class_miner_deep_sense.description": [
+          "Sees more clearly in the dark — years underground sharpen the eyes.",
+          "Sees more clearly in the dark — years underground sharpen the eyes. Toggle with the Night Vision key (default K)."
+        ],
+        "power.neoorigins.class_miner_efficiency.description": [
+          "Uses 30% less hunger while mining and exploring.",
+          "Uses 30% less hunger from every source."
+        ],
+        "power.neoorigins.class_paladin_beacon_regen.description": [
+          "Slowly regenerates while within 8 blocks of a beacon.",
+          "Slowly regenerates while within 8 blocks of an active beacon."
+        ],
+        "power.neoorigins.class_rogue_sneaky.description": [
+          "Your nameplate is never visible through walls and mobs have a much harder time detecting you.",
+          "Mobs only notice you from within 30% of their usual range."
+        ],
+        "power.neoorigins.class_scout_trail_rations.description": [
+          "Spawn with a loaf of bread for the road.",
+          "Start with a loaf of bread for the road, given once when you pick this class."
+        ],
+        "power.neoorigins.class_warrior_battle_stance.description": [
+          "+2 natural armor — a fighter's poise turns lesser blows.",
+          "+2 armor: a fighter's poise turns lesser blows."
+        ],
+        "power.neoorigins.class_warrior_battle_stance.name": [
+          "Battle Stance",
+          "Battle-Hardened"
+        ],
+        "power.neoorigins.class_warrior_damage.description": [
+          "+1 attack damage with all weapons.",
+          "+1 melee attack damage."
+        ],
+        "power.neoorigins.darkness_mage_shadow_orb.description": [
+          "Place a shadow orb at your location that inflicts Darkness and Blindness on nearby enemies. Up to 3 orbs active at once. Costs 3 mana. 5-second cooldown.",
+          "Place a shadow orb at your location that inflicts Darkness and Blindness on nearby enemies. Up to 3 orbs active at once. 5-second cooldown."
+        ],
+        "power.neoorigins.darkness_mage_shadow_step.description": [
+          "Teleport to where you're looking, up to 24 blocks away. Costs 2 mana. 4-second cooldown.",
+          "Teleport to where you're looking, up to 24 blocks away. 4-second cooldown."
+        ],
+        "power.neoorigins.draconic_active_fireball.description": [
+          "Breathes a burst of 4 small fireballs in the direction you're looking. Costs 3 stamina. 4-second cooldown.",
+          "Breathes a burst of 4 small fireballs in the direction you're looking. Costs 30 stamina. 4-second cooldown."
+        ],
+        "power.neoorigins.earth_mage_ground_slam.description": [
+          "Slam the earth, dealing 6 damage and knocking back all nearby entities. Costs 3 mana. 6-second cooldown.",
+          "Slam the earth, dealing 6 damage and knocking back all nearby entities. 6-second cooldown."
+        ],
+        "power.neoorigins.enderian_teleport.description": [
+          "Teleport to where you're looking — up to 50 blocks. Costs 2 energy. 3-second cooldown.",
+          "Teleport to where you're looking — up to 50 blocks. 3-second cooldown."
+        ],
+        "power.neoorigins.enderite_phase.description": [
+          "Phases through solid walls. Costs 3 energy. 10-second cooldown.",
+          "Phases through solid walls. 10-second cooldown."
+        ],
+        "power.neoorigins.enderite_teleport.description": [
+          "Teleports up to 32 blocks in the direction you're looking. Costs 2 energy. 3-second cooldown.",
+          "Teleports up to 32 blocks in the direction you're looking. 3-second cooldown."
+        ],
+        "power.neoorigins.feline_active_launch.description": [
+          "Pounces you powerfully in the direction you're looking. Costs 2 energy. 4-second cooldown.",
+          "Pounces you powerfully in the direction you're looking. Costs 20 energy. 4-second cooldown."
+        ],
+        "power.neoorigins.fire_mage_fireball.description": [
+          "Hurl a volley of four small fireballs in the direction you're looking. Costs 3 mana. 4-second cooldown.",
+          "Hurl a volley of four small fireballs in the direction you're looking. Costs 30 mana. 4-second cooldown."
+        ],
+        "power.neoorigins.fire_mage_inferno_burst.description": [
+          "Release a burst of flame that damages all nearby enemies. Costs 3 mana. 8-second cooldown.",
+          "Release a burst of flame that damages all nearby enemies. Costs 30 mana. 8-second cooldown."
+        ],
+        "power.neoorigins.frostborn_freeze_aura.description": [
+          "Blasts nearby enemies with extreme slowness. Costs 2 stamina. 10-second cooldown.",
+          "Blasts nearby enemies with extreme slowness. Costs 20 stamina. 10-second cooldown."
+        ],
+        "power.neoorigins.golem_ground_slam.description": [
+          "Slam the earth with iron fists — 4 damage and Slowness II for 4 seconds to all nearby enemies in a 5-block radius. Costs 3 stamina. 7-second cooldown.",
+          "Slam the earth with iron fists — 4 damage and Slowness II for 4 seconds to all nearby enemies in a 5-block radius. Costs 30 stamina. 7-second cooldown."
+        ],
+        "power.neoorigins.gorgon_petrifying_gaze.description": [
+          "Freezes all nearby enemies with Slowness V. Costs 3 stamina. 15-second cooldown.",
+          "Freezes all nearby enemies with Slowness V. Costs 30 stamina. 15-second cooldown."
+        ],
+        "power.neoorigins.gravity_mage_repulse.description": [
+          "Release a gravitational shockwave that blasts all nearby entities away. Costs 3 mana. 4-second cooldown.",
+          "Release a gravitational shockwave that blasts all nearby entities away. Costs 30 mana. 4-second cooldown."
+        ],
+        "power.neoorigins.gravity_mage_well.description": [
+          "Fire a dark orb that collapses into a black hole on impact. Nearby entities are pulled toward its center and take damage for four seconds. Costs 4 mana. 20-second cooldown.",
+          "Fire a dark orb that collapses into a black hole on impact. Nearby entities are pulled toward its center and take damage for four seconds. Costs 40 mana. 20-second cooldown."
+        ],
+        "power.neoorigins.hiveling_sting.description": [
+          "Fires a venomous bolt at your target. Costs 1 energy. 6-second cooldown.",
+          "Fires a venomous bolt at your target. Costs 10 energy. 6-second cooldown."
+        ],
+        "power.neoorigins.kraken_ink_shot.description": [
+          "Fires a bolt of concentrated ink that heavily slows enemies in a 5-block radius. Costs 2 essence. 8-second cooldown.",
+          "Fires a bolt of concentrated ink that heavily slows enemies in a 5-block radius. Costs 20 essence. 8-second cooldown."
+        ],
+        "power.neoorigins.kraken_summon_guardian.description": [
+          "Summons a guardian to fight for you. Max 2 at once. Costs 5 essence. 20-second cooldown. You take 1 damage if it dies in combat.",
+          "Summons a guardian to fight for you. Max 2 at once. 20-second cooldown. You take 1 damage if it dies in combat."
+        ],
+        "power.neoorigins.kraken_tentacle_lash.description": [
+          "Fires a shadow bolt that blinds and slows all enemies in a 6-block radius. Costs 2 essence. 6-second cooldown.",
+          "Fires a shadow bolt that blinds and slows all enemies in a 6-block radius. Costs 20 essence. 6-second cooldown."
+        ],
+        "power.neoorigins.necromancer_summon_skeleton.description": [
+          "Summons a skeleton archer to fight for you. Max 3 at once. Costs 4 essence. 20-second cooldown. You take 1 damage if it dies in combat.",
+          "Summons a skeleton archer to fight for you. Max 3 at once. 20-second cooldown. You take 1 damage if it dies in combat."
+        ],
+        "power.neoorigins.necromancer_summon_wither.description": [
+          "Summons a wither skeleton to fight for you. Max 2 at once. Costs 6 essence. 30-second cooldown. You take 1 damage if it dies in combat.",
+          "Summons a wither skeleton to fight for you. Max 2 at once. 30-second cooldown. You take 1 damage if it dies in combat."
+        ],
+        "power.neoorigins.revenant_active_bolt.description": [
+          "Fires a bolt of withering energy that explodes into an area of harmful mist. Costs 1 energy. 4-second cooldown.",
+          "Fires a bolt of withering energy that explodes into an area of harmful mist. Costs 10 energy. 4-second cooldown."
+        ],
+        "power.neoorigins.sculkborn_darkness_aura.description": [
+          "Fires a sonic pulse that leaves a lingering field of Darkness in its wake. Costs 3 stamina. 15-second cooldown.",
+          "Fires a sonic pulse that leaves a lingering field of Darkness in its wake. Costs 30 stamina. 15-second cooldown."
+        ],
+        "power.neoorigins.sculkborn_sonic_bolt.description": [
+          "Fires a devastating sonic bolt that hits in a 7-block radius. Costs 2 stamina. 6-second cooldown.",
+          "Fires a devastating sonic bolt that hits in a 7-block radius. Costs 20 stamina. 6-second cooldown."
+        ],
+        "power.neoorigins.shulk_levitation_burst.description": [
+          "Active: release a burst of levitation shells — nearby enemies float upward for 3 seconds. Costs 2 stamina. 8-second cooldown.",
+          "Active: release a burst of levitation shells — nearby enemies float upward for 3 seconds. Costs 20 stamina. 8-second cooldown."
+        ],
+        "power.neoorigins.shulk_shell_retreat.description": [
+          "Active: vanish into your shell and reappear up to 12 blocks away. Costs 3 stamina. 10-second cooldown.",
+          "Active: vanish into your shell and reappear up to 12 blocks away. Costs 30 stamina. 10-second cooldown."
+        ],
+        "power.neoorigins.sporeling_spore_cloud.description": [
+          "Fires a spore projectile that erupts into a lingering cloud of poisonous spores. Costs 3 vitality. 12-second cooldown.",
+          "Fires a spore projectile that erupts into a lingering cloud of poisonous spores. Costs 30 vitality. 12-second cooldown."
+        ],
+        "power.neoorigins.strider_stampede.description": [
+          "Charge forward on thick legs. Costs 2 stamina. 4-second cooldown.",
+          "Charge forward on thick legs. Costs 20 stamina. 4-second cooldown."
+        ],
+        "power.neoorigins.sylvan_active_root.description": [
+          "Roots all nearby creatures in place with powerful Slowness VI for 4 seconds. Costs 2 vitality. 200-tick cooldown.",
+          "Roots all nearby creatures in place with powerful Slowness VI for 4 seconds. Costs 20 vitality. 200-tick cooldown."
+        ],
+        "power.neoorigins.tamer_tame_mob.description": [
+          "Look at a hostile mob and activate to bend it to your will. It will follow you and defend you. Max 4 tamed mobs. Costs 3 essence. 10-second cooldown.",
+          "Look at a hostile mob and activate to bend it to your will. It will follow you and defend you. Max 4 tamed mobs. Costs 30 essence. 10-second cooldown."
+        ],
+        "power.neoorigins.umbral_active_dash.description": [
+          "Bursts forward at high speed in the direction you're moving. Costs 2 energy. 60-tick cooldown.",
+          "Bursts forward at high speed in the direction you're moving. Costs 20 energy. 60-tick cooldown."
+        ],
+        "power.neoorigins.umbral_shadow_orb.description": [
+          "Place an invisible orb that plunges a 28-block radius into Darkness. Up to 4 orbs active at once; placing a new one removes the oldest. Costs 2 energy. 60-tick cooldown.",
+          "Place an invisible orb that plunges a 28-block radius into Darkness. Up to 4 orbs active at once; placing a new one removes the oldest. 60-tick cooldown."
+        ],
+        "power.neoorigins.verdant_harvest_bonus.description": [
+          "Breaking mature crops or logs yields one additional set of drops.",
+          "Breaking a fully grown crop or a naturally grown log yields one additional set of drops."
+        ],
+        "power.neoorigins.voidwalker_active_phase.description": [
+          "Phase through a solid wall in the direction you're looking. Costs 3 energy. 80-tick cooldown.",
+          "Phase through a solid wall in the direction you're looking. 80-tick cooldown."
+        ],
+        "power.neoorigins.voidwalker_active_teleport.description": [
+          "Blinks to where you are looking (up to 24 blocks). Costs 2 energy. 80-tick cooldown.",
+          "Blinks to where you are looking (up to 24 blocks). 80-tick cooldown."
+        ],
+        "power.neoorigins.warden_sonic_boom.description": [
+          "Fires a devastating sonic blast (8 magic damage + Slowness III in a 10-block area). Costs 4 stamina. 20-second cooldown.",
+          "Fires a devastating sonic blast (8 magic damage + Slowness III in a 10-block area). Costs 40 stamina. 20-second cooldown."
+        ],
+        "power.neoorigins.water_mage_healing_mist.description": [
+          "Release a healing wave that restores 6 HP to you and nearby players. Costs 3 mana. 10-second cooldown.",
+          "Release a healing wave that restores 6 HP to you and nearby players. Costs 30 mana. 10-second cooldown."
+        ]
+      },
+      "removed": {},
+      "official_locales": [
+        "de_de",
+        "en_us",
+        "es_es",
+        "fr_fr",
+        "it_it",
+        "ja_jp",
+        "ko_kr",
+        "pl_pl",
+        "pt_br",
+        "ru_ru",
+        "uk_ua",
+        "zh_cn"
+      ],
+      "jar_sha256": "f3f60b6f7c1fc532232c732b6ef681e169b9c7e13af1be07630c8db0f57e2287"
+    }
+  },
+  "runtime_tested": false,
+  "publication_ready": false
+}

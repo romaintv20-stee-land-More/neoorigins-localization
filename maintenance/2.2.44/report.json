@@ -1,0 +1,630 @@
+{
+  "active_resources_modified": false,
+  "targets": {
+    "1.21.1": {
+      "ar_sa": {
+        "non_english": 308,
+        "pending": 0,
+        "prepared": 308,
+        "required": 308,
+        "untranslated_or_same": 0
+      },
+      "cs_cz": {
+        "non_english": 282,
+        "pending": 0,
+        "prepared": 308,
+        "required": 308,
+        "untranslated_or_same": 26
+      },
+      "de_de": {
+        "non_english": 219,
+        "pending": 0,
+        "prepared": 229,
+        "required": 229,
+        "untranslated_or_same": 10
+      },
+      "el_gr": {
+        "non_english": 281,
+        "pending": 0,
+        "prepared": 308,
+        "required": 308,
+        "untranslated_or_same": 27
+      },
+      "es_es": {
+        "non_english": 226,
+        "pending": 0,
+        "prepared": 229,
+        "required": 229,
+        "untranslated_or_same": 3
+      },
+      "fi_fi": {
+        "non_english": 275,
+        "pending": 0,
+        "prepared": 308,
+        "required": 308,
+        "untranslated_or_same": 33
+      },
+      "fr_fr": {
+        "non_english": 224,
+        "pending": 0,
+        "prepared": 229,
+        "required": 229,
+        "untranslated_or_same": 5
+      },
+      "hu_hu": {
+        "non_english": 276,
+        "pending": 0,
+        "prepared": 308,
+        "required": 308,
+        "untranslated_or_same": 32
+      },
+      "id_id": {
+        "non_english": 304,
+        "pending": 0,
+        "prepared": 308,
+        "required": 308,
+        "untranslated_or_same": 4
+      },
+      "it_it": {
+        "non_english": 223,
+        "pending": 0,
+        "prepared": 229,
+        "required": 229,
+        "untranslated_or_same": 6
+      },
+      "ja_jp": {
+        "non_english": 230,
+        "pending": 0,
+        "prepared": 230,
+        "required": 230,
+        "untranslated_or_same": 0
+      },
+      "ko_kr": {
+        "non_english": 230,
+        "pending": 0,
+        "prepared": 230,
+        "required": 230,
+        "untranslated_or_same": 0
+      },
+      "nl_nl": {
+        "non_english": 303,
+        "pending": 0,
+        "prepared": 308,
+        "required": 308,
+        "untranslated_or_same": 5
+      },
+      "pl_pl": {
+        "non_english": 219,
+        "pending": 0,
+        "prepared": 230,
+        "required": 230,
+        "untranslated_or_same": 11
+      },
+      "pt_br": {
+        "non_english": 226,
+        "pending": 0,
+        "prepared": 229,
+        "required": 229,
+        "untranslated_or_same": 3
+      },
+      "ru_ru": {
+        "non_english": 230,
+        "pending": 0,
+        "prepared": 230,
+        "required": 230,
+        "untranslated_or_same": 0
+      },
+      "sv_se": {
+        "non_english": 274,
+        "pending": 0,
+        "prepared": 308,
+        "required": 308,
+        "untranslated_or_same": 34
+      },
+      "tr_tr": {
+        "non_english": 302,
+        "pending": 0,
+        "prepared": 308,
+        "required": 308,
+        "untranslated_or_same": 6
+      },
+      "uk_ua": {
+        "non_english": 208,
+        "pending": 0,
+        "prepared": 230,
+        "required": 230,
+        "untranslated_or_same": 22
+      },
+      "vi_vn": {
+        "non_english": 301,
+        "pending": 0,
+        "prepared": 308,
+        "required": 308,
+        "untranslated_or_same": 7
+      },
+      "zh_cn": {
+        "non_english": 230,
+        "pending": 0,
+        "prepared": 230,
+        "required": 230,
+        "untranslated_or_same": 0
+      },
+      "zh_tw": {
+        "non_english": 306,
+        "pending": 0,
+        "prepared": 308,
+        "required": 308,
+        "untranslated_or_same": 2
+      }
+    },
+    "26.1": {
+      "ar_sa": {
+        "non_english": 315,
+        "pending": 0,
+        "prepared": 315,
+        "required": 315,
+        "untranslated_or_same": 0
+      },
+      "cs_cz": {
+        "non_english": 286,
+        "pending": 0,
+        "prepared": 315,
+        "required": 315,
+        "untranslated_or_same": 29
+      },
+      "de_de": {
+        "non_english": 222,
+        "pending": 0,
+        "prepared": 232,
+        "required": 232,
+        "untranslated_or_same": 10
+      },
+      "el_gr": {
+        "non_english": 286,
+        "pending": 0,
+        "prepared": 315,
+        "required": 315,
+        "untranslated_or_same": 29
+      },
+      "es_es": {
+        "non_english": 229,
+        "pending": 0,
+        "prepared": 232,
+        "required": 232,
+        "untranslated_or_same": 3
+      },
+      "fi_fi": {
+        "non_english": 280,
+        "pending": 0,
+        "prepared": 315,
+        "required": 315,
+        "untranslated_or_same": 35
+      },
+      "fr_fr": {
+        "non_english": 227,
+        "pending": 0,
+        "prepared": 232,
+        "required": 232,
+        "untranslated_or_same": 5
+      },
+      "hu_hu": {
+        "non_english": 279,
+        "pending": 0,
+        "prepared": 315,
+        "required": 315,
+        "untranslated_or_same": 36
+      },
+      "id_id": {
+        "non_english": 311,
+        "pending": 0,
+        "prepared": 315,
+        "required": 315,
+        "untranslated_or_same": 4
+      },
+      "it_it": {
+        "non_english": 226,
+        "pending": 0,
+        "prepared": 232,
+        "required": 232,
+        "untranslated_or_same": 6
+      },
+      "ja_jp": {
+        "non_english": 233,
+        "pending": 0,
+        "prepared": 233,
+        "required": 233,
+        "untranslated_or_same": 0
+      },
+      "ko_kr": {
+        "non_english": 233,
+        "pending": 0,
+        "prepared": 233,
+        "required": 233,
+        "untranslated_or_same": 0
+      },
+      "nl_nl": {
+        "non_english": 308,
+        "pending": 0,
+        "prepared": 315,
+        "required": 315,
+        "untranslated_or_same": 7
+      },
+      "pl_pl": {
+        "non_english": 222,
+        "pending": 0,
+        "prepared": 233,
+        "required": 233,
+        "untranslated_or_same": 11
+      },
+      "pt_br": {
+        "non_english": 229,
+        "pending": 0,
+        "prepared": 232,
+        "required": 232,
+        "untranslated_or_same": 3
+      },
+      "ru_ru": {
+        "non_english": 233,
+        "pending": 0,
+        "prepared": 233,
+        "required": 233,
+        "untranslated_or_same": 0
+      },
+      "sv_se": {
+        "non_english": 279,
+        "pending": 0,
+        "prepared": 315,
+        "required": 315,
+        "untranslated_or_same": 36
+      },
+      "tr_tr": {
+        "non_english": 309,
+        "pending": 0,
+        "prepared": 315,
+        "required": 315,
+        "untranslated_or_same": 6
+      },
+      "uk_ua": {
+        "non_english": 211,
+        "pending": 0,
+        "prepared": 233,
+        "required": 233,
+        "untranslated_or_same": 22
+      },
+      "vi_vn": {
+        "non_english": 306,
+        "pending": 0,
+        "prepared": 315,
+        "required": 315,
+        "untranslated_or_same": 9
+      },
+      "zh_cn": {
+        "non_english": 233,
+        "pending": 0,
+        "prepared": 233,
+        "required": 233,
+        "untranslated_or_same": 0
+      },
+      "zh_tw": {
+        "non_english": 313,
+        "pending": 0,
+        "prepared": 315,
+        "required": 315,
+        "untranslated_or_same": 2
+      }
+    },
+    "26.2": {
+      "ar_sa": {
+        "non_english": 311,
+        "pending": 0,
+        "prepared": 311,
+        "required": 311,
+        "untranslated_or_same": 0
+      },
+      "cs_cz": {
+        "non_english": 285,
+        "pending": 0,
+        "prepared": 311,
+        "required": 311,
+        "untranslated_or_same": 26
+      },
+      "de_de": {
+        "non_english": 222,
+        "pending": 0,
+        "prepared": 232,
+        "required": 232,
+        "untranslated_or_same": 10
+      },
+      "el_gr": {
+        "non_english": 284,
+        "pending": 0,
+        "prepared": 311,
+        "required": 311,
+        "untranslated_or_same": 27
+      },
+      "es_es": {
+        "non_english": 229,
+        "pending": 0,
+        "prepared": 232,
+        "required": 232,
+        "untranslated_or_same": 3
+      },
+      "fi_fi": {
+        "non_english": 278,
+        "pending": 0,
+        "prepared": 311,
+        "required": 311,
+        "untranslated_or_same": 33
+      },
+      "fr_fr": {
+        "non_english": 227,
+        "pending": 0,
+        "prepared": 232,
+        "required": 232,
+        "untranslated_or_same": 5
+      },
+      "hu_hu": {
+        "non_english": 279,
+        "pending": 0,
+        "prepared": 311,
+        "required": 311,
+        "untranslated_or_same": 32
+      },
+      "id_id": {
+        "non_english": 307,
+        "pending": 0,
+        "prepared": 311,
+        "required": 311,
+        "untranslated_or_same": 4
+      },
+      "it_it": {
+        "non_english": 226,
+        "pending": 0,
+        "prepared": 232,
+        "required": 232,
+        "untranslated_or_same": 6
+      },
+      "ja_jp": {
+        "non_english": 233,
+        "pending": 0,
+        "prepared": 233,
+        "required": 233,
+        "untranslated_or_same": 0
+      },
+      "ko_kr": {
+        "non_english": 233,
+        "pending": 0,
+        "prepared": 233,
+        "required": 233,
+        "untranslated_or_same": 0
+      },
+      "nl_nl": {
+        "non_english": 306,
+        "pending": 0,
+        "prepared": 311,
+        "required": 311,
+        "untranslated_or_same": 5
+      },
+      "pl_pl": {
+        "non_english": 222,
+        "pending": 0,
+        "prepared": 233,
+        "required": 233,
+        "untranslated_or_same": 11
+      },
+      "pt_br": {
+        "non_english": 229,
+        "pending": 0,
+        "prepared": 232,
+        "required": 232,
+        "untranslated_or_same": 3
+      },
+      "ru_ru": {
+        "non_english": 233,
+        "pending": 0,
+        "prepared": 233,
+        "required": 233,
+        "untranslated_or_same": 0
+      },
+      "sv_se": {
+        "non_english": 277,
+        "pending": 0,
+        "prepared": 311,
+        "required": 311,
+        "untranslated_or_same": 34
+      },
+      "tr_tr": {
+        "non_english": 305,
+        "pending": 0,
+        "prepared": 311,
+        "required": 311,
+        "untranslated_or_same": 6
+      },
+      "uk_ua": {
+        "non_english": 211,
+        "pending": 0,
+        "prepared": 233,
+        "required": 233,
+        "untranslated_or_same": 22
+      },
+      "vi_vn": {
+        "non_english": 304,
+        "pending": 0,
+        "prepared": 311,
+        "required": 311,
+        "untranslated_or_same": 7
+      },
+      "zh_cn": {
+        "non_english": 233,
+        "pending": 0,
+        "prepared": 233,
+        "required": 233,
+        "untranslated_or_same": 0
+      },
+      "zh_tw": {
+        "non_english": 309,
+        "pending": 0,
+        "prepared": 311,
+        "required": 311,
+        "untranslated_or_same": 2
+      }
+    },
+    "26.3": {
+      "ar_sa": {
+        "non_english": 311,
+        "pending": 0,
+        "prepared": 311,
+        "required": 311,
+        "untranslated_or_same": 0
+      },
+      "cs_cz": {
+        "non_english": 285,
+        "pending": 0,
+        "prepared": 311,
+        "required": 311,
+        "untranslated_or_same": 26
+      },
+      "de_de": {
+        "non_english": 222,
+        "pending": 0,
+        "prepared": 232,
+        "required": 232,
+        "untranslated_or_same": 10
+      },
+      "el_gr": {
+        "non_english": 284,
+        "pending": 0,
+        "prepared": 311,
+        "required": 311,
+        "untranslated_or_same": 27
+      },
+      "es_es": {
+        "non_english": 229,
+        "pending": 0,
+        "prepared": 232,
+        "required": 232,
+        "untranslated_or_same": 3
+      },
+      "fi_fi": {
+        "non_english": 278,
+        "pending": 0,
+        "prepared": 311,
+        "required": 311,
+        "untranslated_or_same": 33
+      },
+      "fr_fr": {
+        "non_english": 227,
+        "pending": 0,
+        "prepared": 232,
+        "required": 232,
+        "untranslated_or_same": 5
+      },
+      "hu_hu": {
+        "non_english": 279,
+        "pending": 0,
+        "prepared": 311,
+        "required": 311,
+        "untranslated_or_same": 32
+      },
+      "id_id": {
+        "non_english": 307,
+        "pending": 0,
+        "prepared": 311,
+        "required": 311,
+        "untranslated_or_same": 4
+      },
+      "it_it": {
+        "non_english": 226,
+        "pending": 0,
+        "prepared": 232,
+        "required": 232,
+        "untranslated_or_same": 6
+      },
+      "ja_jp": {
+        "non_english": 233,
+        "pending": 0,
+        "prepared": 233,
+        "required": 233,
+        "untranslated_or_same": 0
+      },
+      "ko_kr": {
+        "non_english": 233,
+        "pending": 0,
+        "prepared": 233,
+        "required": 233,
+        "untranslated_or_same": 0
+      },
+      "nl_nl": {
+        "non_english": 306,
+        "pending": 0,
+        "prepared": 311,
+        "required": 311,
+        "untranslated_or_same": 5
+      },
+      "pl_pl": {
+        "non_english": 222,
+        "pending": 0,
+        "prepared": 233,
+        "required": 233,
+        "untranslated_or_same": 11
+      },
+      "pt_br": {
+        "non_english": 229,
+        "pending": 0,
+        "prepared": 232,
+        "required": 232,
+        "untranslated_or_same": 3
+      },
+      "ru_ru": {
+        "non_english": 233,
+        "pending": 0,
+        "prepared": 233,
+        "required": 233,
+        "untranslated_or_same": 0
+      },
+      "sv_se": {
+        "non_english": 277,
+        "pending": 0,
+        "prepared": 311,
+        "required": 311,
+        "untranslated_or_same": 34
+      },
+      "tr_tr": {
+        "non_english": 305,
+        "pending": 0,
+        "prepared": 311,
+        "required": 311,
+        "untranslated_or_same": 6
+      },
+      "uk_ua": {
+        "non_english": 211,
+        "pending": 0,
+        "prepared": 233,
+        "required": 233,
+        "untranslated_or_same": 22
+      },
+      "vi_vn": {
+        "non_english": 304,
+        "pending": 0,
+        "prepared": 311,
+        "required": 311,
+        "untranslated_or_same": 7
+      },
+      "zh_cn": {
+        "non_english": 233,
+        "pending": 0,
+        "prepared": 233,
+        "required": 233,
+        "untranslated_or_same": 0
+      },
+      "zh_tw": {
+        "non_english": 309,
+        "pending": 0,
+        "prepared": 311,
+        "required": 311,
+        "untranslated_or_same": 2
+      }
+    }
+  },
+  "translation_method": "machine-assisted; placeholder validation; native linguistic QA pending"
+}

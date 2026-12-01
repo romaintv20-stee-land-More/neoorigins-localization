@@ -1,0 +1,28 @@
+{
+  "jar": "neoorigins_localization-1.2.1-beta+26.3.jar",
+  "sha256": "9056dadc50a135188e978ffd1961f7dc8ef78ac9dc708563757232f4f4183bff",
+  "locales_in_new_delta": 54,
+  "new_entries": 15931,
+  "exact_translation_match": true,
+  "no_official_delta_overrides": true,
+  "marathi_keys": 8559,
+  "marathi_exact_keyset": true,
+  "pack_format": "97.1",
+  "build_passed": true,
+  "runtime_tested": true,
+  "publication_ready": true,
+  "moddevgradle": "2.0.148",
+  "neoforge": "26.3.0.118",
+  "client_startup_passed": true,
+  "marathi_native_search_and_selection_passed": true,
+  "marathi_english_search_passed": false,
+  "release_stage": "beta",
+  "curseforge_status": "submitted; uploading",
+  "curseforge_project_id": 1683757,
+  "known_limitations": [
+    "Linguistic review pending",
+    "Marathi glyph rendering imperfect",
+    "English search alias Marathi not found in native 26.3 language search",
+    "OpenAL device unavailable in test environment"
+  ]
+}

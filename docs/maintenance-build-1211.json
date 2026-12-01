@@ -1,22 +1,24 @@
 {
   "jar": "neoorigins_localization-1.2.1-beta+1.21.1.jar",
-  "sha256": "affff2f78f26800d3e66c6fede51d7a2a4f9e737c884f64f0e708882bca1d3b9",
-  "locales_in_new_delta": 32,
-  "new_entries": 8993,
+  "sha256": "8685df65bcc1c67dcffc1690355d287bced184d8a931ed340dc391513437ecef",
+  "locales_in_new_delta": 54,
+  "new_entries": 15769,
+  "exact_translation_match": true,
   "no_stale_delta_keys": true,
   "no_official_delta_overrides": true,
   "marathi_retained": true,
+  "pack_format": 34,
   "build_passed": true,
   "runtime_tested": true,
-  "publication_ready": false,
-  "runtime_checks": [
-    "Minecraft 1.21.1 NeoForge 21.1.248 reached main menu with NeoOrigins 2.2.44 and the addon",
-    "Fallback resource pack loaded",
-    "Language search displayed",
-    "mr query includes Marathi"
-  ],
-  "runtime_limitations": [
-    "No world or individual translated origin text tested",
-    "Audio device unavailable in test session"
+  "publication_ready": true,
+  "client_startup_passed": true,
+  "marathi_search_and_selection_passed": true,
+  "release_stage": "beta",
+  "curseforge_status": "approved",
+  "curseforge_project_id": 1683757,
+  "known_limitations": [
+    "Native linguistic review pending",
+    "Marathi glyph rendering imperfect",
+    "OpenAL device unavailable in test environment"
   ]
 }

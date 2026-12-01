@@ -1,0 +1,173 @@
+{
+  "status": "partial; technical checks only; not packaged",
+  "targets": {
+    "1.21.1": {
+      "bs_ba": {
+        "pending": 69,
+        "prepared": 239,
+        "required": 308
+      },
+      "cy_gb": {
+        "pending": 14,
+        "prepared": 294,
+        "required": 308
+      },
+      "ga_ie": {
+        "pending": 16,
+        "prepared": 292,
+        "required": 308
+      },
+      "so_so": {
+        "pending": 22,
+        "prepared": 286,
+        "required": 308
+      },
+      "sq_al": {
+        "pending": 12,
+        "prepared": 296,
+        "required": 308
+      },
+      "sr_cs": {
+        "pending": 41,
+        "prepared": 267,
+        "required": 308
+      },
+      "sr_sp": {
+        "pending": 3,
+        "prepared": 305,
+        "required": 308
+      },
+      "ta_in": {
+        "pending": 0,
+        "prepared": 308,
+        "required": 308
+      }
+    },
+    "26.1": {
+      "bs_ba": {
+        "pending": 73,
+        "prepared": 242,
+        "required": 315
+      },
+      "cy_gb": {
+        "pending": 16,
+        "prepared": 299,
+        "required": 315
+      },
+      "ga_ie": {
+        "pending": 16,
+        "prepared": 299,
+        "required": 315
+      },
+      "so_so": {
+        "pending": 23,
+        "prepared": 292,
+        "required": 315
+      },
+      "sq_al": {
+        "pending": 14,
+        "prepared": 301,
+        "required": 315
+      },
+      "sr_cs": {
+        "pending": 46,
+        "prepared": 269,
+        "required": 315
+      },
+      "sr_sp": {
+        "pending": 4,
+        "prepared": 311,
+        "required": 315
+      },
+      "ta_in": {
+        "pending": 0,
+        "prepared": 315,
+        "required": 315
+      }
+    },
+    "26.2": {
+      "bs_ba": {
+        "pending": 69,
+        "prepared": 242,
+        "required": 311
+      },
+      "cy_gb": {
+        "pending": 14,
+        "prepared": 297,
+        "required": 311
+      },
+      "ga_ie": {
+        "pending": 16,
+        "prepared": 295,
+        "required": 311
+      },
+      "so_so": {
+        "pending": 22,
+        "prepared": 289,
+        "required": 311
+      },
+      "sq_al": {
+        "pending": 12,
+        "prepared": 299,
+        "required": 311
+      },
+      "sr_cs": {
+        "pending": 42,
+        "prepared": 269,
+        "required": 311
+      },
+      "sr_sp": {
+        "pending": 4,
+        "prepared": 307,
+        "required": 311
+      },
+      "ta_in": {
+        "pending": 0,
+        "prepared": 311,
+        "required": 311
+      }
+    },
+    "26.3": {
+      "bs_ba": {
+        "pending": 69,
+        "prepared": 242,
+        "required": 311
+      },
+      "cy_gb": {
+        "pending": 14,
+        "prepared": 297,
+        "required": 311
+      },
+      "ga_ie": {
+        "pending": 16,
+        "prepared": 295,
+        "required": 311
+      },
+      "so_so": {
+        "pending": 22,
+        "prepared": 289,
+        "required": 311
+      },
+      "sq_al": {
+        "pending": 12,
+        "prepared": 299,
+        "required": 311
+      },
+      "sr_cs": {
+        "pending": 42,
+        "prepared": 269,
+        "required": 311
+      },
+      "sr_sp": {
+        "pending": 4,
+        "prepared": 307,
+        "required": 311
+      },
+      "ta_in": {
+        "pending": 0,
+        "prepared": 311,
+        "required": 311
+      }
+    }
+  }
+}

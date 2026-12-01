@@ -17,12 +17,14 @@
   "marathi_native_search_and_selection_passed": true,
   "marathi_english_search_passed": false,
   "release_stage": "beta",
-  "curseforge_status": "submitted; uploading",
+  "curseforge_status": "approved",
   "curseforge_project_id": 1683757,
   "known_limitations": [
     "Linguistic review pending",
     "Marathi glyph rendering imperfect",
     "English search alias Marathi not found in native 26.3 language search",
     "OpenAL device unavailable in test environment"
-  ]
+  ],
+  "tested_minecraft": "26.3",
+  "tested_neoforge": "26.3.0.118"
 }

@@ -1,0 +1,19 @@
+{
+  "candidate": "neoorigins_localization-1.2.1+26.3.jar",
+  "sha256": "f1f5d03bf72699a71b6e3a312fb6447de40554227cfe596f19b3f06b0827cc34",
+  "version": "1.2.1+26.3",
+  "prior_beta_report": "maintenance-build-26.3.json",
+  "prior_beta_runtime_tested": true,
+  "resources_unchanged": true,
+  "new_entries": 15931,
+  "locales_in_new_delta": 54,
+  "stable_runtime_tested": false,
+  "publication_ready": false,
+  "known_limitations": [
+    "Linguistic review pending",
+    "Marathi glyph rendering imperfect",
+    "English search alias Marathi not found in native 26.3 language search",
+    "OpenAL device unavailable in test environment",
+    "English search for Marathi failed in beta QA"
+  ]
+}

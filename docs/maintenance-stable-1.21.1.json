@@ -1,0 +1,17 @@
+{
+  "candidate": "neoorigins_localization-1.2.1+1.21.1.jar",
+  "sha256": "287b431f9804476619af802c234d964ccbaeaa955300bb58360027993d4207bf",
+  "version": "1.2.1+1.21.1",
+  "prior_beta_report": "maintenance-build-1211.json",
+  "prior_beta_runtime_tested": true,
+  "resources_unchanged": true,
+  "new_entries": 15769,
+  "locales_in_new_delta": 54,
+  "stable_runtime_tested": false,
+  "publication_ready": false,
+  "known_limitations": [
+    "Native linguistic review pending",
+    "Marathi glyph rendering imperfect",
+    "OpenAL device unavailable in test environment"
+  ]
+}

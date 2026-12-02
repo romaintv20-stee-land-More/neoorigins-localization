@@ -1,0 +1,13 @@
+{
+  "candidate": "neoorigins_localization-1.2.1+26.1.jar",
+  "sha256": "97ad24b2775b0e84f0aea64d97ee3ccdc1a4d6d2c494bdb1efb0a8650ecd0337",
+  "version": "1.2.1+26.1",
+  "prior_beta_report": "maintenance-build-26.1.json",
+  "prior_beta_runtime_tested": true,
+  "resources_unchanged": true,
+  "new_entries": 16103,
+  "locales_in_new_delta": 54,
+  "stable_runtime_tested": false,
+  "publication_ready": false,
+  "known_limitations": []
+}

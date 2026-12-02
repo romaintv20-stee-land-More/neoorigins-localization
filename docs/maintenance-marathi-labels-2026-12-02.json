@@ -1,0 +1,98 @@
+{
+  "targets": {
+    "1.21.1": {
+      "candidate": "neo-stable-marathi-qa/1.21.1/neoorigins_localization-1.2.1+1.21.1.jar",
+      "sha256": "ac3e978160d12df315d6f0dbba53450b2e759c44821b3a01ce78ce9efe1468ce",
+      "original_sha256": "287b431f9804476619af802c234d964ccbaeaa955300bb58360027993d4207bf",
+      "assets_verified_against_beta": 2824,
+      "language_json_files_checked": 2822,
+      "corrected_keys": 8,
+      "modified_files": 6,
+      "stable_runtime_tested": false,
+      "publication_ready": false
+    },
+    "26.1": {
+      "candidate": "neo-stable-marathi-qa/26.1/neoorigins_localization-1.2.1+26.1.jar",
+      "sha256": "9ddaaa844d7a636cb55f80e451d11d459092a87cebee8d975e1e6941e488b997",
+      "original_sha256": "97ad24b2775b0e84f0aea64d97ee3ccdc1a4d6d2c494bdb1efb0a8650ecd0337",
+      "assets_verified_against_beta": 1680,
+      "language_json_files_checked": 1679,
+      "corrected_keys": 8,
+      "modified_files": 6,
+      "stable_runtime_tested": false,
+      "publication_ready": false
+    },
+    "26.2": {
+      "candidate": "neo-stable-marathi-qa/26.2/neoorigins_localization-1.2.1+26.2.jar",
+      "sha256": "c053d045dd3c5fffe34763f919df505c9c3d0a2b727d58cced06295757e4d003",
+      "original_sha256": "1c1b4b8fc4e0586a9517434155c3e087eb949179f4fb1fd20bfd49f8ead30441",
+      "assets_verified_against_beta": 1588,
+      "language_json_files_checked": 1587,
+      "corrected_keys": 8,
+      "modified_files": 6,
+      "stable_runtime_tested": false,
+      "publication_ready": false
+    },
+    "26.3": {
+      "candidate": "neo-stable-marathi-qa/26.3/neoorigins_localization-1.2.1+26.3.jar",
+      "sha256": "4dc098b010e26752701ba4bb270021505138a9f6b99d55a918b13c04c16bf699",
+      "original_sha256": "f1f5d03bf72699a71b6e3a312fb6447de40554227cfe596f19b3f06b0827cc34",
+      "assets_verified_against_beta": 1495,
+      "language_json_files_checked": 1494,
+      "corrected_keys": 8,
+      "modified_files": 6,
+      "stable_runtime_tested": false,
+      "publication_ready": false
+    }
+  },
+  "source_files": [
+    "src\\main\\resources\\resourcepacks\\fallback_localizations\\assets\\neoorigins_mr_common_06\\lang\\mr_in.json",
+    "src\\main\\resources\\resourcepacks\\fallback_localizations\\assets\\neoorigins_mr_common_08\\lang\\mr_in.json",
+    "src\\main\\resources\\resourcepacks\\fallback_localizations\\assets\\neoorigins_mr_common_09\\lang\\mr_in.json",
+    "src\\main\\resources\\resourcepacks\\fallback_localizations\\assets\\neoorigins_mr_common_12\\lang\\mr_in.json",
+    "src\\main\\resources\\resourcepacks\\fallback_localizations\\assets\\neoorigins_mr_common_14\\lang\\mr_in.json",
+    "maintenance\\2.2.44\\1.21.1\\lang\\mr_in.json",
+    "maintenance\\2.2.44\\26.1\\lang\\mr_in.json",
+    "maintenance\\2.2.44\\26.2\\lang\\mr_in.json",
+    "maintenance\\2.2.44\\26.3\\lang\\mr_in.json"
+  ],
+  "patch": {
+    "origins.neoorigins.elytrian.name": [
+      "Elytrian",
+      "एलिट्रियन"
+    ],
+    "origins.neoorigins.classic.elytrian.name": [
+      "Elytrian",
+      "एलिट्रियन"
+    ],
+    "power.neoorigins.cave_dragon_evolved_hp.name": [
+      "Hardened Scales",
+      "कठीण खवले"
+    ],
+    "power.neoorigins.forest_dragon_evolved_hp.name": [
+      "Bark Hide",
+      "सालीसारखी कातडी"
+    ],
+    "power.neoorigins.sea_dragon_evolved_hp.name": [
+      "Tidal Hide",
+      "भरतीची कातडी"
+    ],
+    "power.neoorigins.class_archer_starting_bow.name": [
+      "Starting Bow",
+      "सुरुवातीचे धनुष्य"
+    ],
+    "power.neoorigins.class_archer_starting_arrows.name": [
+      "Starting Arrows",
+      "सुरुवातीचे बाण"
+    ],
+    "power.neoorigins.class_explorer_kit.name": [
+      "Starting Compass",
+      "सुरुवातीचे होकायंत्र"
+    ]
+  },
+  "remaining": [
+    "Devanagari shaping requires a separate renderer-level solution or upstream fix",
+    "Visual review and actual stable runtime tests pending",
+    "No native speaker validation claimed"
+  ]
+}

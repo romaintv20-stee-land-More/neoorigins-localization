@@ -1,0 +1,184 @@
+{
+  "native_review_pending": true,
+  "note": "Previously staged machine-assisted translations integrated; exact English source, format tokens and upstream exclusion checked. No exhaustive linguistic or runtime validation claimed.",
+  "targets": {
+    "1.21.1": {
+      "candidate": "neo-stable-expanded-qa/1.21.1/neoorigins_localization-1.2.1+1.21.1.jar",
+      "entries_integrated": 2287,
+      "locales": {
+        "bs_ba": {
+          "integrated": 239,
+          "remaining": 69
+        },
+        "cy_gb": {
+          "integrated": 294,
+          "remaining": 14
+        },
+        "ga_ie": {
+          "integrated": 292,
+          "remaining": 16
+        },
+        "so_so": {
+          "integrated": 286,
+          "remaining": 22
+        },
+        "sq_al": {
+          "integrated": 296,
+          "remaining": 12
+        },
+        "sr_cs": {
+          "integrated": 267,
+          "remaining": 41
+        },
+        "sr_sp": {
+          "integrated": 305,
+          "remaining": 3
+        },
+        "ta_in": {
+          "integrated": 308,
+          "remaining": 0
+        }
+      },
+      "publication_ready": false,
+      "remaining": 177,
+      "runtime_tested": false,
+      "sha256": "9cb97441124bcbbecd3d53c6d2d6fc902f49556375a2736280f509d75b1ea97e"
+    },
+    "26.1": {
+      "candidate": "neo-stable-expanded-qa/26.1/neoorigins_localization-1.2.1+26.1.jar",
+      "entries_integrated": 2328,
+      "locales": {
+        "bs_ba": {
+          "integrated": 242,
+          "remaining": 73
+        },
+        "cy_gb": {
+          "integrated": 299,
+          "remaining": 16
+        },
+        "ga_ie": {
+          "integrated": 299,
+          "remaining": 16
+        },
+        "so_so": {
+          "integrated": 292,
+          "remaining": 23
+        },
+        "sq_al": {
+          "integrated": 301,
+          "remaining": 14
+        },
+        "sr_cs": {
+          "integrated": 269,
+          "remaining": 46
+        },
+        "sr_sp": {
+          "integrated": 311,
+          "remaining": 4
+        },
+        "ta_in": {
+          "integrated": 315,
+          "remaining": 0
+        }
+      },
+      "publication_ready": false,
+      "remaining": 192,
+      "runtime_tested": false,
+      "sha256": "ca03e5a412231fdec02096dcb4c7694190e3e253da3e25cbf100855fe6572093"
+    },
+    "26.2": {
+      "candidate": "neo-stable-expanded-qa/26.2/neoorigins_localization-1.2.1+26.2.jar",
+      "entries_integrated": 2309,
+      "locales": {
+        "bs_ba": {
+          "integrated": 242,
+          "remaining": 69
+        },
+        "cy_gb": {
+          "integrated": 297,
+          "remaining": 14
+        },
+        "ga_ie": {
+          "integrated": 295,
+          "remaining": 16
+        },
+        "so_so": {
+          "integrated": 289,
+          "remaining": 22
+        },
+        "sq_al": {
+          "integrated": 299,
+          "remaining": 12
+        },
+        "sr_cs": {
+          "integrated": 269,
+          "remaining": 42
+        },
+        "sr_sp": {
+          "integrated": 307,
+          "remaining": 4
+        },
+        "ta_in": {
+          "integrated": 311,
+          "remaining": 0
+        }
+      },
+      "publication_ready": false,
+      "remaining": 179,
+      "runtime_tested": false,
+      "sha256": "d98564db3175da69de42135577af600570988cc5403380394187807abebc1d5b"
+    },
+    "26.3": {
+      "candidate": "neo-stable-expanded-qa/26.3/neoorigins_localization-1.2.1+26.3.jar",
+      "entries_integrated": 2309,
+      "locales": {
+        "bs_ba": {
+          "integrated": 242,
+          "remaining": 69
+        },
+        "cy_gb": {
+          "integrated": 297,
+          "remaining": 14
+        },
+        "ga_ie": {
+          "integrated": 295,
+          "remaining": 16
+        },
+        "so_so": {
+          "integrated": 289,
+          "remaining": 22
+        },
+        "sq_al": {
+          "integrated": 299,
+          "remaining": 12
+        },
+        "sr_cs": {
+          "integrated": 269,
+          "remaining": 42
+        },
+        "sr_sp": {
+          "integrated": 307,
+          "remaining": 4
+        },
+        "ta_in": {
+          "integrated": 311,
+          "remaining": 0
+        }
+      },
+      "publication_ready": false,
+      "remaining": 179,
+      "runtime_tested": false,
+      "sha256": "faf7ac5142ed69eebcd2f0335537f209775107c9a267bbe63c17157c731e8b31"
+    }
+  },
+  "unique_remaining_by_locale": {
+    "bs_ba": 71,
+    "cy_gb": 14,
+    "ga_ie": 15,
+    "so_so": 23,
+    "sq_al": 13,
+    "sr_cs": 44,
+    "sr_sp": 4
+  },
+  "unique_translated_values_integrated": 2296
+}

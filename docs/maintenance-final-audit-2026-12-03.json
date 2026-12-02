@@ -1,0 +1,46 @@
+{
+  "1.21.1": {
+    "jar": "neo-stable-complete-qa/1.21.1/neoorigins_localization-1.2.1+1.21.1.jar",
+    "sha256": "8aa53bcfc5fc11209ede60e8b94d5cf618077e94bfe344df28f5ab14614783d8",
+    "locales": 62,
+    "entries": 18233,
+    "identical_english": 747,
+    "missing": [],
+    "official_overlap": [],
+    "duplicate_delta_keys": [],
+    "placeholder_mismatches": []
+  },
+  "26.1": {
+    "jar": "neo-stable-complete-qa/26.1/neoorigins_localization-1.2.1+26.1.jar",
+    "sha256": "562ac200cfb3550fb5b606c70a16e31325fccaf9363ff9242b27fc3876854931",
+    "locales": 62,
+    "entries": 18623,
+    "identical_english": 806,
+    "missing": [],
+    "official_overlap": [],
+    "duplicate_delta_keys": [],
+    "placeholder_mismatches": []
+  },
+  "26.2": {
+    "jar": "neo-stable-complete-qa/26.2/neoorigins_localization-1.2.1+26.2.jar",
+    "sha256": "3130c50c92845554905afdc45519d51942ddab48da3bc393fa1b74edf3008843",
+    "locales": 62,
+    "entries": 18419,
+    "identical_english": 748,
+    "missing": [],
+    "official_overlap": [],
+    "duplicate_delta_keys": [],
+    "placeholder_mismatches": []
+  },
+  "26.3": {
+    "jar": "neo-stable-complete-qa/26.3/neoorigins_localization-1.2.1+26.3.jar",
+    "sha256": "bd10606c81d8427402b1f5badbb794365de81b0766229a0cf246a4e2018cd687",
+    "locales": 62,
+    "entries": 18419,
+    "identical_english": 748,
+    "missing": [],
+    "official_overlap": [],
+    "duplicate_delta_keys": [],
+    "placeholder_mismatches": []
+  }
+}

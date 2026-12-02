@@ -1,0 +1,43 @@
+{
+  "native_review_pending": true,
+  "note": "Complete coverage of new/changed keys for the eight staged locales, not all historical translations. Runtime test pending.",
+  "targets": {
+    "1.21.1": {
+      "candidate": "neo-stable-complete-qa/1.21.1/neoorigins_localization-1.2.1+1.21.1.jar",
+      "new_entries": 177,
+      "publication_ready": false,
+      "remaining_in_eight_locales": 0,
+      "runtime_tested": false,
+      "sha256": "8aa53bcfc5fc11209ede60e8b94d5cf618077e94bfe344df28f5ab14614783d8",
+      "total_entries_in_eight_locales": 2464
+    },
+    "26.1": {
+      "candidate": "neo-stable-complete-qa/26.1/neoorigins_localization-1.2.1+26.1.jar",
+      "new_entries": 192,
+      "publication_ready": false,
+      "remaining_in_eight_locales": 0,
+      "runtime_tested": false,
+      "sha256": "562ac200cfb3550fb5b606c70a16e31325fccaf9363ff9242b27fc3876854931",
+      "total_entries_in_eight_locales": 2520
+    },
+    "26.2": {
+      "candidate": "neo-stable-complete-qa/26.2/neoorigins_localization-1.2.1+26.2.jar",
+      "new_entries": 179,
+      "publication_ready": false,
+      "remaining_in_eight_locales": 0,
+      "runtime_tested": false,
+      "sha256": "3130c50c92845554905afdc45519d51942ddab48da3bc393fa1b74edf3008843",
+      "total_entries_in_eight_locales": 2488
+    },
+    "26.3": {
+      "candidate": "neo-stable-complete-qa/26.3/neoorigins_localization-1.2.1+26.3.jar",
+      "new_entries": 179,
+      "publication_ready": false,
+      "remaining_in_eight_locales": 0,
+      "runtime_tested": false,
+      "sha256": "bd10606c81d8427402b1f5badbb794365de81b0766229a0cf246a4e2018cd687",
+      "total_entries_in_eight_locales": 2488
+    }
+  },
+  "unique_manual_translations": 184
+}

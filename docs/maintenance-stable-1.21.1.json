@@ -7,11 +7,27 @@
   "resources_unchanged": true,
   "new_entries": 15769,
   "locales_in_new_delta": 54,
-  "stable_runtime_tested": false,
+  "stable_runtime_tested": true,
   "publication_ready": false,
   "known_limitations": [
     "Native linguistic review pending",
     "Marathi glyph rendering imperfect",
-    "OpenAL device unavailable in test environment"
-  ]
+    "OpenAL device unavailable in test environment",
+    "Devanagari combining characters appear separated in menus and descriptions",
+    "Several Marathi labels overflow the origin and class selection buttons",
+    "Some names and labels remain English (e.g. Elytrian and Evolved)"
+  ],
+  "client_startup_passed": true,
+  "accent_insensitive_french_search_passed": true,
+  "language_search_marathi_passed": true,
+  "marathi_language_switch_passed": true,
+  "world_creation_passed": true,
+  "origin_selection_passed": true,
+  "class_selection_passed": true,
+  "origin_info_screen_passed": true,
+  "tested_loader": "NeoForge 21.1.248",
+  "tested_java": 21,
+  "tested_upstream": "NeoOrigins 2.2.44",
+  "curseforge_status": "not submitted; functional tests passed, rendering QA pending",
+  "last_check": "2026-12-02"
 }
